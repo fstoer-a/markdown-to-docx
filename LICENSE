@@ -1,6 +1,13 @@
 markdown-to-docx
 Copyright (C) 2026 fstoer
 
+This project is a derivative work of Pandoc's docx writer.
+Portions of src/to-docx.ts, src/inline.ts and src/image.ts are adapted from
+  pandoc  src/Text/Pandoc/Writers/Docx/OpenXML.hs
+  Copyright (C) 2006-2026 John MacFarlane and contributors
+  Licensed under the GNU General Public License, version 2 or later.
+See THIRD_PARTY.md for the full attribution list.
+
 This program is free software; you can redistribute it and/or modify
 it under the terms of the GNU General Public License as published by
 the Free Software Foundation; either version 2 of the License, or
