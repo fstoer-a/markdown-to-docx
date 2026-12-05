@@ -61,16 +61,26 @@ ziminDocx.convert(md, opts?)                 // → Uint8Array
 ziminDocx.export(md, filename, opts?)        // → 宿主落盘
 ```
 
-## 已支持（本轮最小闭环）
+## 已支持
 
-标题 h1–h6（Word 原生 Heading 样式，可进大纲）、段落、**粗体** / *斜体* / ~~删除线~~ /
-`行内代码`（等宽）、[链接](https://example.com)（ExternalHyperlink）、无序 / 有序 / **嵌套**列表
-（Numbering 定义，层级缩进 720 twips 递增）、图片（ImageRun，按原图或 `"width x height"` 缩放）、
-引用（左缩进 + 左边框）、分割线（段落底边框）、围栏代码块。
+标题 h1–h6、段落、**粗体** / *斜体* / ~~删除线~~ / `行内代码` / [链接](https://example.com)、
+无序 / 有序 / **嵌套**列表、图片（ImageRun）、引用、分割线、围栏代码块、**表格**（套 `Table` 样式，表头加粗）。
+
+### 样式表（dev.3 · F 批）
+
+生成文档时用 pandoc 3.14 的 `styles.xml`（81 个样式）**整份替换** docx 的默认样式：
+
+```ts
+new Document({ externalStyles: stylesXml /* src/assets/styles.xml.ts */, ... })
+```
+
+docx 的 `Styles` 会按 `w:styleId` 去重并保留后者，所以同 id 的 pandoc 样式覆盖默认样式，不会重复。
+段落改为**样式 ID 引用**：`Heading1`–`Heading6`、`BodyText`、`FirstParagraph`、`SourceCode`、
+`BlockText`、`Compact`、`Table`，行内用 `VerbatimChar` / `Hyperlink`。
 
 ## 未支持（下一步）
 
-表格、脚注、数学公式（W4 接 `temml`）、书签、目录、页眉页脚、样式映射（`StyleMap`）。
+脚注、数学公式（W4 接 `temml`）、书签、目录、页眉页脚、样式映射（`StyleMap`）。
 
 ## 开发
 

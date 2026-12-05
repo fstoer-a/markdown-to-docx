@@ -5,23 +5,33 @@
  * 改编自 pandoc src/Text/Pandoc/Writers/Docx/OpenXML.hs 的 blockToOpenXML' / getParaProps /
  * listItemToOpenXML（参考其「列表项首个块带编号、后续块仅缩进」「首个子块是列表时补空段落，
  * 否则外层项目符号会消失」等处理）。
+ *
+ * 样式表直接套用 pandoc 的 styles.xml（见 src/assets/styles.xml.ts），
+ * 段落用样式 ID 引用（Heading1 / BodyText / FirstParagraph / SourceCode / BlockText / Table），
+ * 这对应 pandoc blockToOpenXML' 里 pStyleM "Heading n" / "Body Text" / "First Paragraph" /
+ * "Source Code" / "Block Text" 的用法。
  */
 import {
   AlignmentType,
   BorderStyle,
   Document,
-  HeadingLevel,
   LevelFormat,
   Packer,
   Paragraph,
+  Table,
+  TableCell,
+  TableRow,
   TextRun,
+  WidthType,
+  type FileChild,
   type IParagraphOptions,
   type NumberingDefinition,
   type ParagraphChild,
 } from 'docx'
-import type { Block, ListBlock, MdDocument } from './ast.js'
+import type { Block, ListBlock, MdDocument, TableBlock } from './ast.js'
 import { inlinesToRuns, type InlineContext } from './inline.js'
 import type { ImageLoader } from './image.js'
+import { stylesXml } from './assets/styles.xml.js'
 
 /** 列表缩进单位：Word 里一级 = 720 twips（0.5 英寸），与 pandoc 的 mkLvl 一致 */
 const INDENT_STEP = 720
@@ -36,10 +46,12 @@ export interface RenderContext {
   listSeq: number
   /** 引用块嵌套深度 */
   quoteDepth: number
+  /** 是否处于「标题/列表/引用之后的第一段」——pandoc 用 First Paragraph 样式 */
+  firstPara: boolean
 }
 
 export function createContext(loadImage: ImageLoader): RenderContext {
-  return { loadImage, numbering: [], listSeq: 0, quoteDepth: 0 }
+  return { loadImage, numbering: [], listSeq: 0, quoteDepth: 0, firstPara: true }
 }
 
 /** 行内上下文：继承引用/列表带来的样式 */
@@ -47,7 +59,7 @@ function inlineCtx(ctx: RenderContext): InlineContext {
   return { loadImage: ctx.loadImage }
 }
 
-/** 引用块样式：左缩进 + 左边框（Word 里比整段斜体更常见） */
+/** 引用块样式：左缩进 + 左边框（Word 里比整段斜体更常见）；段落样式用 pandoc 的 BlockText */
 function quoteProps(depth: number): IParagraphOptions {
   if (depth <= 0) return {}
   return {
@@ -58,9 +70,11 @@ function quoteProps(depth: number): IParagraphOptions {
   }
 }
 
-/** 段落构造：统一叠加引用样式 */
+/** 段落构造：统一叠加引用样式；引用块内默认引用 pandoc 的 BlockText 样式 */
 function para(children: ParagraphChild[], ctx: RenderContext, extra: IParagraphOptions = {}): Paragraph {
-  return new Paragraph({ ...quoteProps(ctx.quoteDepth), ...extra, children })
+  const quote = quoteProps(ctx.quoteDepth)
+  const style = ctx.quoteDepth > 0 && !extra.style ? { style: 'BlockText' } : {}
+  return new Paragraph({ ...style, ...quote, ...extra, children })
 }
 
 /**
@@ -124,9 +138,7 @@ async function renderItem(
   }
   for (const child of blocks) {
     if (!numbered && child.type !== 'list') {
-      const children = child.type === 'paragraph'
-        ? await inlinesToRuns(child.children, inlineCtx(ctx))
-        : await renderBlocksToRuns([child], ctx)
+      const children = await blockToRuns(child, ctx)
       out.push(para(children, ctx, { numbering: { reference: ref, level } }))
       numbered = true
       continue
@@ -135,26 +147,18 @@ async function renderItem(
       out.push(...(await renderList(child, ctx, Math.min(level + 1, 8))))
       continue
     }
-    const children = child.type === 'paragraph'
-      ? await inlinesToRuns(child.children, inlineCtx(ctx))
-      : await renderBlocksToRuns([child], ctx)
+    const children = await blockToRuns(child, ctx)
     // 列表项内的续段：只缩进对齐，不带编号（对应 pandoc 的 w:ind 分支）
     out.push(para(children, ctx, { indent: { left: INDENT_STEP * (level + 1) } }))
   }
   return out
 }
 
-/** 把若干块压平成一个段落的行内内容（列表项内嵌代码块等场景） */
-async function renderBlocksToRuns(blocks: Block[], ctx: RenderContext): Promise<ParagraphChild[]> {
-  const runs: ParagraphChild[] = []
-  for (const b of blocks) {
-    if (b.type === 'paragraph') {
-      runs.push(...(await inlinesToRuns(b.children, inlineCtx(ctx))))
-    } else if (b.type === 'code') {
-      runs.push(...codeRuns(b.value))
-    }
-  }
-  return runs
+/** 把单个块压成行内内容（段落 / 代码块） */
+async function blockToRuns(block: Block, ctx: RenderContext): Promise<ParagraphChild[]> {
+  if (block.type === 'paragraph') return inlinesToRuns(block.children, inlineCtx(ctx))
+  if (block.type === 'code') return codeRuns(block.value)
+  return []
 }
 
 /** 代码块：等宽字体，逐行用软换行分隔 */
@@ -177,50 +181,92 @@ function rule(): Paragraph {
 }
 
 /**
+ * 表格：引用 pandoc 的 Table 样式。
+ * 改编自 pandoc src/Text/Pandoc/Writers/Docx/Table.hs 的 tableToOpenXML（表头行加粗、整表套 Table 样式）。
+ */
+async function renderTable(block: TableBlock, ctx: RenderContext): Promise<Table> {
+  const rows: TableRow[] = []
+  const buildRow = async (cells: import('./ast.js').Inline[][], header: boolean): Promise<TableRow> => {
+    const children: TableCell[] = []
+    for (const cell of cells) {
+      const runs = await inlinesToRuns(cell, { ...inlineCtx(ctx), bold: header || undefined })
+      children.push(new TableCell({ children: [new Paragraph({ style: 'Compact', children: runs })] }))
+    }
+    return new TableRow({ tableHeader: header, children })
+  }
+  rows.push(await buildRow(block.head, true))
+  for (const row of block.rows) rows.push(await buildRow(row, false))
+  return new Table({
+    style: 'Table',
+    width: { size: 100, type: WidthType.PERCENTAGE },
+    rows,
+  })
+}
+
+/**
  * 块级分派。
  * 改编自 pandoc src/Text/Pandoc/Writers/Docx/OpenXML.hs 的 blockToOpenXML'（按块类型分派）。
  */
-export async function renderBlock(block: Block, ctx: RenderContext): Promise<Paragraph[]> {
+export async function renderBlock(block: Block, ctx: RenderContext): Promise<FileChild[]> {
   switch (block.type) {
     case 'heading': {
-      const level = `HEADING_${block.level}` as keyof typeof HeadingLevel
       const children = await inlinesToRuns(block.children, inlineCtx(ctx))
-      return [para(children, ctx, { heading: HeadingLevel[level] })]
+      ctx.firstPara = true
+      return [para(children, ctx, { style: `Heading${block.level}` })]
     }
     case 'paragraph': {
       const children = await inlinesToRuns(block.children, inlineCtx(ctx))
-      return children.length ? [para(children, ctx)] : []
+      if (!children.length) return []
+      const style = ctx.quoteDepth > 0 ? 'BlockText' : ctx.firstPara ? 'FirstParagraph' : 'BodyText'
+      ctx.firstPara = false
+      return [para(children, ctx, { style })]
     }
-    case 'list':
-      return renderList(block, ctx, 0)
+    case 'list': {
+      const list = await renderList(block, ctx, 0)
+      ctx.firstPara = true
+      return list
+    }
     case 'quote': {
       ctx.quoteDepth += 1
       const inner = await renderBlocks(block.children, ctx)
       ctx.quoteDepth -= 1
+      ctx.firstPara = true
       return inner
     }
     case 'rule':
+      ctx.firstPara = true
       return [rule()]
-    case 'code':
-      return [para(codeRuns(block.value), ctx)]
+    case 'code': {
+      ctx.firstPara = true
+      return [para(codeRuns(block.value), ctx, { style: 'SourceCode' })]
+    }
+    case 'table': {
+      ctx.firstPara = true
+      return [await renderTable(block, ctx)]
+    }
     default:
       return []
   }
 }
 
 /** 块级列表批量渲染 */
-export async function renderBlocks(blocks: Block[], ctx: RenderContext): Promise<Paragraph[]> {
-  const out: Paragraph[] = []
+export async function renderBlocks(blocks: Block[], ctx: RenderContext): Promise<FileChild[]> {
+  const out: FileChild[] = []
   for (const block of blocks) {
     out.push(...(await renderBlock(block, ctx)))
   }
   return out
 }
 
-/** AST → Document（含 numbering 定义） */
+/**
+ * AST → Document。
+ * styles.xml 用 externalStyles 整份替换：docx 的 Styles 会按 styleId 去重并保留后者，
+ * 因此 externalStyles 里同 id 的样式覆盖 docx 默认样式（避免重复 styleId）。
+ */
 export async function buildDocument(ast: MdDocument, ctx: RenderContext): Promise<Document> {
   const children = await renderBlocks(ast.children, ctx)
   return new Document({
+    externalStyles: stylesXml,
     ...(ctx.numbering.length ? { numbering: { config: ctx.numbering } } : {}),
     sections: [{ properties: {}, children }],
   })

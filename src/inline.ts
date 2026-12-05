@@ -22,6 +22,8 @@ export interface InlineContext {
   strike?: boolean
   /** 代码等宽字体 */
   font?: string
+  /** 字符样式 ID（如 pandoc styles.xml 的 VerbatimChar / Hyperlink） */
+  charStyle?: string
 }
 
 const MONO_FONT = 'Consolas'
@@ -60,6 +62,7 @@ export async function inlineToRuns(
       return [
         new TextRun({
           text: node.value,
+          style: 'VerbatimChar',
           font: MONO_FONT,
           size: CODE_SIZE,
           bold: ctx.bold,
@@ -74,11 +77,12 @@ export async function inlineToRuns(
     case 'del':
       return inlinesToRuns(node.children, { ...ctx, strike: true })
     case 'link': {
-      const children = await inlinesToRuns(node.children, ctx)
+      const linkCtx = { ...ctx, charStyle: 'Hyperlink' }
+      const children = await inlinesToRuns(node.children, linkCtx)
       return [
         new ExternalHyperlink({
           link: node.href,
-          children: children.length ? children : [run(node.href, ctx)],
+          children: children.length ? children : [run(node.href, linkCtx)],
         }),
       ]
     }
@@ -96,6 +100,7 @@ export async function inlineToRuns(
 function run(text: string, ctx: InlineContext): TextRun {
   return new TextRun({
     text,
+    style: ctx.charStyle,
     bold: ctx.bold,
     italics: ctx.italics,
     strike: ctx.strike,

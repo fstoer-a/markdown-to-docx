@@ -140,6 +140,46 @@ export function fromMarkdown(md: string): MdDocument {
         continue
       }
 
+      if (t.type === 'table_open') {
+        cursor.i++
+        let head: Inline[][] = []
+        const rows: Inline[][][] = []
+        let row: Inline[][] = []
+        let section: 'head' | 'body' = 'head'
+        while (cursor.i < tokens.length && tokens[cursor.i].type !== 'table_close') {
+          const tk = tokens[cursor.i]
+          if (tk.type === 'thead_open' || tk.type === 'tbody_open') {
+            section = tk.type === 'thead_open' ? 'head' : 'body'
+            cursor.i++
+            continue
+          }
+          if (tk.type === 'tr_open') {
+            row = []
+            cursor.i++
+            continue
+          }
+          if (tk.type === 'tr_close') {
+            if (section === 'head') head = row
+            else rows.push(row)
+            cursor.i++
+            continue
+          }
+          if (tk.type === 'th_open' || tk.type === 'td_open') {
+            const close = tk.type === 'th_open' ? 'th_close' : 'td_close'
+            cursor.i++
+            const inline = tokens[cursor.i]
+            cursor.i++
+            if (tokens[cursor.i]?.type === close) cursor.i++
+            row.push(parseInlines(inline?.children ?? []))
+            continue
+          }
+          cursor.i++
+        }
+        if (tokens[cursor.i]?.type === 'table_close') cursor.i++
+        out.push({ type: 'table', head, rows })
+        continue
+      }
+
       if (t.type === 'hr') {
         cursor.i++
         out.push({ type: 'rule' })

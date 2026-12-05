@@ -101,6 +101,13 @@ export interface CodeBlock {
   lang?: string
 }
 
+/** 表格：表头行 + 数据行，单元格是行内节点数组 */
+export interface TableBlock {
+  type: 'table'
+  head: Inline[][]
+  rows: Inline[][][]
+}
+
 export type Block =
   | HeadingBlock
   | ParagraphBlock
@@ -108,6 +115,7 @@ export type Block =
   | QuoteBlock
   | RuleBlock
   | CodeBlock
+  | TableBlock
 
 export interface MdDocument {
   type: 'document'

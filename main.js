@@ -243,7 +243,7 @@ function _asyncToGenerator(n) {
     });
   };
 }
-var __commonJSMin, BaseXmlComponent, isXmlComponent, elementOf, EMPTY_OBJECT, addChild, XmlComponent, IgnoreIfEmptyXmlComponent, XmlAttributeComponent, NextAttributeComponent, Attributes, _excluded$4, PREDEFINED_ENTITIES, ENTITY_REFERENCE, decodeEntities, isWhitespace, DECLARATION_ATTRIBUTE, parseDeclarationAttributes, parseXml, parseStartTag, ESCAPES, escapeAll, escapeText2, escapeValue, writeText, write, stringifyXmlable, stringifyAttributes, stringifyNode, stringifyElement, convertToXmlComponent, ImportedXmlComponentAttributes, ImportedXmlComponent, ImportedRootElementAttributes, InitializableXmlComponent, decimalNumber, unsignedDecimalNumber, hexBinary, uCharHexNumber, universalMeasureValue, TWIPS_PER_UNIT, universalMeasureToTwips, positiveUniversalMeasureValue, hexColorValue, signedTwipsMeasureValue, hpsMeasureValue, twipsMeasureValue, percentageValue, measurementOrPercentValue, eighthPointMeasureValue, pointMeasureValue, dateTimeValue, OnOffElement, HpsMeasureElement, EmptyElement, StringValueElement, createStringElement, NumberValueElement, StringContainer, BuilderElement, AlignmentType, createAlignment, COLOR_OOXML_NAMES, OFFICE_COLORS, OFFICE_SYSTEM_COLORS, rgbColorValue, themeColorValues, createRgbColor, createColor, createColorScheme, THEME_COLOR_NAMES, THEME_COLOR_SUGGESTIONS, changeValue, themeColorChange, toHsl, toHex, applyChange, hexByte, checkColor, colorValues, OFFICE_THEME_COLORS, ColorAttributeComponent, ColorElement, createColorElement, COLOR_ATTRIBUTES, createBorderElement, BorderStyle, Border, ThematicBreak, createIndent, createBreak, FieldCharacterType, createFieldChar, createBegin, dirtyWithoutPageNumbers, BeginDirtyWithoutPageNumbers, createBeginDirtyWithoutPageNumbers, isDirtyWithoutPageNumbers, createSeparate, createEnd, SpaceType, TextAttributes, Page, NumberOfPages, NumberOfPagesSection, CurrentSection, createShading, ShadingType, ChangeAttributes, DeletionTrackChange, InsertionTrackChange, createEastAsianLayout, EmphasisMarkType, createEmphasisMark, urlAlphabet, customAlphabet, nanoid, paddedWords, bytesOfWords, rotateLeft, rotateRight, SHA1_INITIAL_HASH, SHA1_ROUND_CONSTANTS, sha1Schedule, sha1, SHA256_ROUND_CONSTANTS, SHA256_INITIAL_HASH, sha256Schedule, sha256, convertInchesToTwip, uniqueNumericIdCreator, abstractNumUniqueNumericIdGen, concreteNumUniqueNumericIdGen, docPropertiesUniqueNumericIdGen, docPropertiesUniqueNumericId, bookmarkUniqueNumericIdGen, bookmarkUniqueNumericId, fitTextUniqueNumericIdGen, fitTextUniqueNumericId, uniqueId, hashedId, generateUuidPart, uniqueUuid, encodeUtf8, createFitText, CharacterSpacing, Color, Highlight, createLanguageComponent, createRunFonts, createVerticalAlignRun, createSuperScript, createSubScript, UnderlineType, createUnderline, RunProperties, ParagraphRunProperties, RunPropertiesChange, Text, PageNumber, pageNumberFieldOf, Run, TextRun, HorizontalPositionRelativeFrom, VerticalPositionRelativeFrom, createSimplePos, createAlign, createPositionOffset, createHorizontalPosition, createVerticalPosition, ExtentsAttributes, Extents, OffsetAttributes, Offset, FormAttributes, Form, createNoFill, createSolidRgbColor, createSchemeColor, createSolidFill$1, LineCap, CompoundLine, PenAlignment, createOutline, AdjustmentValues, PresetGeometryAttributes, PresetGeometry, ShapePropertiesAttributes, ShapeProperties, createBodyProperties, createNonVisualShapeProperties, createTextBoxContent, createWpsTextBox, createWpsShape, GraphicDataAttributes, createSvgBlip, createExtention, createExtentionList, createBlip, SourceRectangleAttributes, cropValue, SourceRectangle, FillRectangle, Stretch, BlipFill, PicLocksAttributes, PicLocks, ChildNonVisualProperties, NonVisualPropertiesAttributes, NonVisualProperties, NonVisualPicProperties, PicAttributes, Pic, createGroupTransform, createNonVisualGroupProperties, createWpgGroup, GraphicData, GraphicAttributes, Graphic, TextWrappingType, TextWrappingSide, createWrapNone, createWrapSquare, WRAP_POLYGON_SIZE, createPoint, createWrapPolygon, createPolygonWrap, createWrapTight, createWrapThrough, createWrapTopAndBottom, TargetModeType, createRelationship, createHyperlinkClick, DECORATIVE_EXTENSION_URI, createDecorativeExtensionList, DrawingLink, DocProperties, createEffectExtent, MAX_EXTENT, EMUS_PER_PIXEL$1, checkExtent, createExtent, GraphicFrameLockAttributes, GraphicFrameLocks, createGraphicFrameProperties, AnchorAttributes, Anchor, createInline, Drawing, convertDataURIToBinary, standardizeData, SIGNATURES, imageTypeOf, createImageData, createRegularImageData, createDeletion, ImageRun, LARGEST_ROMAN, LARGEST_LETTERS, ROMAN, roman, letters, ordinal, numberWriterOf, PLAIN_FORMATS, CASE_FORMATS, isNumberPicture, inNumberPicture, inCapitals, numberFieldOf, prefixesPageNumbers, resultFrom, placeIn, fillFields, sectionPropertiesIn, endsSection, partPageCountsOf, fillBodyFields, fillPartFields, fillSequenceFields, FieldInstruction, StructuredDocumentTagContent, beginOf, writtenTables, HeadingBookmarkIds, nameOf$4, childrenOf$1, childOf$2, attributeOf, numberAttributeOf, BLOCK_CONTAINERS, blocksOf, TEXT_CONTAINERS, textOfRunContent, textOf$1, bookmarkMarksOf, bookmarksOf, paragraphDetailsOf, stylesOf, parseRange, isWithin, headingLevelOf, styleOutlineLevelOf, headingLevels, outlineLevelOf, levelIn, titleRunsOf, numberRunsOf, numberTabStopOf, entryStyleOf, contentOf, bookmark, fillTablesOfContents, IDENTIFIER, sequenceOf, sequenceFieldOf, isSequenceField, identifiersIn, identifiersInCommentsOf, sequenceNumbering, nameOf$3, textElement, FORMATTED, estimates, fillSequenceNumbers, fillPageNumbers, fillPartPageNumbers, RelationshipsAttributes, Relationships, CommentAttributes, RootCommentsAttributes, Comment, commentIdToParaId, Comments, CommentsExtendedAttributes, CommentExAttributes, CommentEx, CommentsExtended, CommentIdAttributes, CommentId, CommentsIdsAttributes, CommentsIds, EndnoteReference, Tab, PageBreakBefore, LineRuleType, createSpacing, HeadingLevel, createParagraphStyle, TabStopType, createTabStopItem, createTabStop, NumberProperties, IndentLevel, NumberId, FileChild, HyperlinkAttributes, ConcreteHyperlink, InternalHyperlink, ExternalHyperlink, BookmarkStartAttributes, BookmarkEndAttributes, Bookmark, BookmarkStart, BookmarkEnd, createOutlineLevel, PageReferenceFieldInstruction, PageReference, MAX_ANCHOR_LENGTH, externalHyperlinkTarget, listKey, createFontRelationship, createFont, createEmbeddedFont, createFontTable, FACES, FontWrapper, createWordWrap, createFrameProperties, currentRestartedLists, restartedListIds, RIGHT_TO_LEFT_ALIGNMENTS, ParagraphProperties, ParagraphPropertiesChange, Paragraph, VerticalAlignTable, VerticalAlignSection, createVerticalAlign, createColumns, createDocumentGrid, HeaderFooterReferenceType, HeaderFooterType, createHeaderFooterReference, createLineNumberType, createNoteProperties, createFootnoteProperties, createEndnoteProperties, PageBordersAttributes, PageBorders, createPageMargin, PageNumberSeparator, createPageNumberType, PageOrientation, createPageSize, PageTextDirectionAttributes, PageTextDirection, createSectionType, sectionMarginDefaults, sectionPageSizeDefaults, SectionProperties, SectionPropertiesChange, Body, WidthType, createTableWidthElement, DEFAULT_AVAILABLE_WIDTH, buildMarginChildren, createTableCellMargin, createOnOffOnlyElement, CellSpacingType, createTableCellSpacing, NONE_BORDER, DEFAULT_BORDER, TableBorders, RelativeHorizontalPosition, RelativeVerticalPosition, createTableFloatProperties, createTableLayout, createTableLook, createTableOverlap, INLINE_ALIGNMENTS, TableProperties, TablePropertiesChange, AppPropertiesAttributes, AppProperties, ContentTypeAttributes, createDefault, createOverride, ContentTypes, DocumentAttributeNamespaces, DocumentAttributes, CoreProperties, TimestampElementProperties, TimestampElement, CustomPropertiesAttributes, CustomPropertyAttributes, CustomProperty, CustomPropertyValue, CustomProperties, createSourcesProperties, EVENT_ELEMENTS, createMacroEvents, DocumentBackground, Document, DocumentWrapper, ContinuationSeperator, ContinuationSeperatorRun, Seperator, SeperatorRun, FirstNoteParagraph, EndnoteAttributes, EndnoteRefRun, EndnoteType, Endnote, EndnotesAttributes, Endnotes, EndnotesWrapper, FooterAttributes, Footer$1, FooterWrapper, FootnoteAttributes, FootnoteRef, FootnoteRefRun, FootnoteType, Footnote, FootnotesAttributes, FootNotes, FootnotesWrapper, HeaderAttributes, Header$1, HeaderWrapper, sequentialMediaPaths, Media, LevelFormat, LevelAttributes, NumberFormat$1, LevelText, levelAlignment, LevelJc, Suffix, IsLegalNumberingStyle, LevelBase, Level, MultiLevelType, AbstractNumberingAttributes, AbstractNumbering, AbstractNumId, NumAttributes, ConcreteNumbering, LevelOverrideAttributes, LevelOverride, StartOverrideAttributes, StartOverride, Numbering, PackageParts, createCompatibilitySetting, Compatibility, PROTECTION_PASSWORD_SPIN_COUNT, MAX_PASSWORD_LENGTH, INITIAL_CODES, ENCRYPTION_MATRIX, rotateLeft15, legacyPasswordKey, hashProtectionPassword, randomSalt, DocumentProtectionAttributes, toBase64, DocumentProtection, SettingsAttributes, Settings, ComponentAttributes, Name, UiPriority, StyleAttributes, Style, StyleForParagraph, StyleForCharacter, HeadingStyle, TitleStyle, Heading1Style, Heading2Style, Heading3Style, Heading4Style, Heading5Style, Heading6Style, StrongStyle, ListParagraph, CaptionStyle, BibliographyStyle, tableOfContentsStyles, isDefaultTableOfContentsStyle, TableOfContentsStyle, FootnoteText, FootnoteReferenceStyle, FootnoteTextChar, EndnoteText, EndnoteReferenceStyle, EndnoteTextChar, HyperlinkStyle, LineNumberStyle, NormalTableStyle, nameOf$1, attributesOf, styleIdOf, styleNameOf, isParagraphStyle, isDefaultParagraphStyle, markedAsDefault, Styles, ParagraphPropertiesDefaults, RunPropertiesDefaults, DocumentDefaults, ExternalStylesFactory, tableOfContentsLevelIndentOf, createTableOfContentsStyles, createDefaultStyles, DefaultStylesFactory, OFFICE_FONTS, OFFICE_SCRIPT_FONTS, createTextFont, themeLatinFont, themeScriptFonts, createFontCollection, createFontScheme, createStyleColor, createSolidFill, createGradientFill, createLine, createEffectStyle, createShadow, createFormatScheme, Theme, relationshipsPathOf, sourceOfRelationships, folderOf, resolveTarget, relativeTarget, isSamePart, u8, u16, i32, fleb, fdeb, clim, freb, _a2, fl, revfl, _b, fd, revfd, rev, x, i, hMap, flt, i, i, i, i, fdt, i, flm, flrm, fdm, fdrm, max, bits, bits16, shft, slc, ec, err, inflt, wbits, wbits16, hTree, ln, lc, clen, wfblk, wblk, deo, et, dflt, crct, crc, dopt, mrg, b2, b4, b8, wbytes, fltn, te, td, dutf8, slzh, zh, z64hs, exfl, wzh, wzf, bytesOf$2, zipFiles, MAX_DEFLATE_RATIO, wrongSize, unzipFiles, binaryStringOf, unsupported, OUTPUTS, zipOutput, COLOR_NAMES, DEFAULT_SYSTEM_COLORS, THEME_TYPES, localName$1, childElements, child, attribute2, decode$1, relatedPart, themePathOf, colorValue, readColors, readThemeColorValues, COMPOUND_FILE_SIGNATURE, File, obfuscatedStartOffset, obfuscatedEndOffset, guidSize, obfuscate, Formatter, TAG$2, ID$2, createBookmarkNumbering, TAG$1, ID$1, createDrawingNumbering, TAG, ID, createFitTextNumbering, PLACEHOLDER, replacePlaceholders, findPlaceholders, ImageReplacer, NumberingReplacer, formatter$4, xmlifyPart, xmlifyPackagePart, xmlifyPackageParts, _excluded, Compiler, import_events, Stream, PrettifyType, convertPrettifyType, mimeTypeOf, Packer, bookmarkIdOf, findBookmarkIds, renumberBookmarksAvoiding, formatter$3, decodeUtf8, toJson, createTextElementContents, patchSpaceAttribute, getFirstLevelElements, checkPlaceholderDelimiters, appendContentType, appendContentTypeOverride, removeContentTypeOverride, getIdFromRelationshipId, getNextRelationshipIndex, appendRelationship, createRelationshipFile, CORE_PROPERTIES_RELATIONSHIP_TYPE, CORE_PROPERTIES_CONTENT_TYPE, PACKAGE_RELATIONSHIPS_PATH, CORE_PROPERTIES_PATH, NAMESPACES, ELEMENTS, textOf, localName, prefixOf, decode3, readPart, corePropertiesPathOf, patchCoreProperties, DRAWINGS, ID_ELEMENTS, REFERENCE_ELEMENTS, idOf$1, findDrawingIds, ownIdsOf, renumberDrawingsAvoiding, PatchType, DRAWING_PROPERTIES, findDrawings, altTextOf, CONTENT_TYPES$1, relationshipsIn, RELATIONSHIPS_NAMESPACE, relationshipPrefixesIn, relationshipIdsIn, contentsOf, createTemplatePackage, patchDrawings, fitTextIdOf, findFitTextIds, renumberFitTextAvoiding, isStream, isZipArchive, isBlob, readStream, bytesOf$1, loadZip, formatter$2, DOCUMENT_PATH$1, FOOTNOTES, ENDNOTES, formatElement$1, findIds, withMark, patchNotesOfKind, patchNotes, formatter$1, DOCUMENT_PATH, NUMBERING_PATH, NUMBERING_CONTENT_TYPE, NUMBERING_RELATIONSHIP, BULLET_REFERENCE, BULLET_NUM_ID, formatElement, highestOf, patchNumbering, PARSED, DOCUMENT, IMPORT, ZIP, readPackage, readImportedDocuments, rootOf, fillTemplatePageNumbers, RUN_CONTAINERS, runsIn, elementAtPath, renderParagraphNode, renderRunNode, buildNodePath, TokenNotFoundError, findRunElementPathWithToken, splitRunElement, ReplaceMode, replaceTokenInParagraphElement, patchTextElement, elementsToWrapper, traverse, findLocationOfText, SPLIT_TOKEN, replacer, formatChildren, replaceOccurrenceInParagraph, propertiesOfContentControl, isShowingPlaceholder, runPropertiesOfContentControl, PLAIN_TEXT_RUN_CONTENT, isPlainText, fillContentControl, NOT_IN_TRACKED_CHANGES, NOT_IN_CONTAINER, liftOutOfContainers, withRunPropertiesOnRuns, withRunProperties, RUN_PROPERTY_ORDER, runPropertyRank, childElementsOf, highestIdIn, isInsideElementAtPath, withoutNestedParagraphs, goToElementFromPath, goToParentElementFromPath, getLastElementIndexFromPath, formatter, STYLES_PATH, REFERENCES, idOf, nameOf, childOf$1, sizeIn, normalSizeOf, formatDefaultStyles, patchStyles, EMPTY, patchTableRows, findRowsToRepeat, rowHolding, isInside, hasRows, fieldsIn, copyOf, ATTRIBUTES_TO_REMOVE, ELEMENTS_TO_REMOVE, withoutIds, isUtf16, readThemeColors, findSpacedPlaceholder, trimInText, paragraphsIn, trimInParagraph, trimPlaceholders, shapeTypeIdOf, findShapeTypeIds, removeShapeTypesIn, assertValidPatch, imageReplacer, UTF16LE, UTF16BE, PATCHED_PART_ROOTS, compareByteArrays, patchDocument, isSearched, patchDetector, escapeRegExp, placeholderPattern;
+var __commonJSMin, BaseXmlComponent, isXmlComponent, elementOf, EMPTY_OBJECT, addChild, XmlComponent, IgnoreIfEmptyXmlComponent, XmlAttributeComponent, NextAttributeComponent, Attributes, _excluded$4, PREDEFINED_ENTITIES, ENTITY_REFERENCE, decodeEntities, isWhitespace, DECLARATION_ATTRIBUTE, parseDeclarationAttributes, parseXml, parseStartTag, ESCAPES, escapeAll, escapeText2, escapeValue, writeText, write, stringifyXmlable, stringifyAttributes, stringifyNode, stringifyElement, convertToXmlComponent, ImportedXmlComponentAttributes, ImportedXmlComponent, ImportedRootElementAttributes, InitializableXmlComponent, decimalNumber, unsignedDecimalNumber, hexBinary, uCharHexNumber, universalMeasureValue, TWIPS_PER_UNIT, universalMeasureToTwips, positiveUniversalMeasureValue, hexColorValue, signedTwipsMeasureValue, hpsMeasureValue, twipsMeasureValue, percentageValue, measurementOrPercentValue, eighthPointMeasureValue, pointMeasureValue, dateTimeValue, OnOffElement, HpsMeasureElement, EmptyElement, StringValueElement, createStringElement, NumberValueElement, StringContainer, BuilderElement, AlignmentType, createAlignment, COLOR_OOXML_NAMES, OFFICE_COLORS, OFFICE_SYSTEM_COLORS, rgbColorValue, themeColorValues, createRgbColor, createColor, createColorScheme, THEME_COLOR_NAMES, THEME_COLOR_SUGGESTIONS, changeValue, themeColorChange, toHsl, toHex, applyChange, hexByte, checkColor, colorValues, OFFICE_THEME_COLORS, ColorAttributeComponent, ColorElement, createColorElement, COLOR_ATTRIBUTES, createBorderElement, BorderStyle, Border, ThematicBreak, createIndent, createBreak, FieldCharacterType, createFieldChar, createBegin, dirtyWithoutPageNumbers, BeginDirtyWithoutPageNumbers, createBeginDirtyWithoutPageNumbers, isDirtyWithoutPageNumbers, createSeparate, createEnd, SpaceType, TextAttributes, Page, NumberOfPages, NumberOfPagesSection, CurrentSection, createShading, ShadingType, ChangeAttributes, DeletionTrackChange, InsertionTrackChange, createEastAsianLayout, EmphasisMarkType, createEmphasisMark, urlAlphabet, customAlphabet, nanoid, paddedWords, bytesOfWords, rotateLeft, rotateRight, SHA1_INITIAL_HASH, SHA1_ROUND_CONSTANTS, sha1Schedule, sha1, SHA256_ROUND_CONSTANTS, SHA256_INITIAL_HASH, sha256Schedule, sha256, convertInchesToTwip, uniqueNumericIdCreator, abstractNumUniqueNumericIdGen, concreteNumUniqueNumericIdGen, docPropertiesUniqueNumericIdGen, docPropertiesUniqueNumericId, bookmarkUniqueNumericIdGen, bookmarkUniqueNumericId, fitTextUniqueNumericIdGen, fitTextUniqueNumericId, uniqueId, hashedId, generateUuidPart, uniqueUuid, encodeUtf8, createFitText, CharacterSpacing, Color, Highlight, createLanguageComponent, createRunFonts, createVerticalAlignRun, createSuperScript, createSubScript, UnderlineType, createUnderline, RunProperties, ParagraphRunProperties, RunPropertiesChange, Text, PageNumber, pageNumberFieldOf, Run, TextRun, HorizontalPositionRelativeFrom, VerticalPositionRelativeFrom, createSimplePos, createAlign, createPositionOffset, createHorizontalPosition, createVerticalPosition, ExtentsAttributes, Extents, OffsetAttributes, Offset, FormAttributes, Form, createNoFill, createSolidRgbColor, createSchemeColor, createSolidFill$1, LineCap, CompoundLine, PenAlignment, createOutline, AdjustmentValues, PresetGeometryAttributes, PresetGeometry, ShapePropertiesAttributes, ShapeProperties, createBodyProperties, createNonVisualShapeProperties, createTextBoxContent, createWpsTextBox, createWpsShape, GraphicDataAttributes, createSvgBlip, createExtention, createExtentionList, createBlip, SourceRectangleAttributes, cropValue, SourceRectangle, FillRectangle, Stretch, BlipFill, PicLocksAttributes, PicLocks, ChildNonVisualProperties, NonVisualPropertiesAttributes, NonVisualProperties, NonVisualPicProperties, PicAttributes, Pic, createGroupTransform, createNonVisualGroupProperties, createWpgGroup, GraphicData, GraphicAttributes, Graphic, TextWrappingType, TextWrappingSide, createWrapNone, createWrapSquare, WRAP_POLYGON_SIZE, createPoint, createWrapPolygon, createPolygonWrap, createWrapTight, createWrapThrough, createWrapTopAndBottom, TargetModeType, createRelationship, createHyperlinkClick, DECORATIVE_EXTENSION_URI, createDecorativeExtensionList, DrawingLink, DocProperties, createEffectExtent, MAX_EXTENT, EMUS_PER_PIXEL$1, checkExtent, createExtent, GraphicFrameLockAttributes, GraphicFrameLocks, createGraphicFrameProperties, AnchorAttributes, Anchor, createInline, Drawing, convertDataURIToBinary, standardizeData, SIGNATURES, imageTypeOf, createImageData, createRegularImageData, createDeletion, ImageRun, LARGEST_ROMAN, LARGEST_LETTERS, ROMAN, roman, letters, ordinal, numberWriterOf, PLAIN_FORMATS, CASE_FORMATS, isNumberPicture, inNumberPicture, inCapitals, numberFieldOf, prefixesPageNumbers, resultFrom, placeIn, fillFields, sectionPropertiesIn, endsSection, partPageCountsOf, fillBodyFields, fillPartFields, fillSequenceFields, FieldInstruction, StructuredDocumentTagContent, beginOf, writtenTables, HeadingBookmarkIds, nameOf$4, childrenOf$1, childOf$2, attributeOf, numberAttributeOf, BLOCK_CONTAINERS, blocksOf, TEXT_CONTAINERS, textOfRunContent, textOf$1, bookmarkMarksOf, bookmarksOf, paragraphDetailsOf, stylesOf, parseRange, isWithin, headingLevelOf, styleOutlineLevelOf, headingLevels, outlineLevelOf, levelIn, titleRunsOf, numberRunsOf, numberTabStopOf, entryStyleOf, contentOf, bookmark, fillTablesOfContents, IDENTIFIER, sequenceOf, sequenceFieldOf, isSequenceField, identifiersIn, identifiersInCommentsOf, sequenceNumbering, nameOf$3, textElement, FORMATTED, estimates, fillSequenceNumbers, fillPageNumbers, fillPartPageNumbers, RelationshipsAttributes, Relationships, CommentAttributes, RootCommentsAttributes, Comment, commentIdToParaId, Comments, CommentsExtendedAttributes, CommentExAttributes, CommentEx, CommentsExtended, CommentIdAttributes, CommentId, CommentsIdsAttributes, CommentsIds, EndnoteReference, Tab, PageBreakBefore, LineRuleType, createSpacing, createParagraphStyle, TabStopType, createTabStopItem, createTabStop, NumberProperties, IndentLevel, NumberId, FileChild, HyperlinkAttributes, ConcreteHyperlink, InternalHyperlink, ExternalHyperlink, BookmarkStartAttributes, BookmarkEndAttributes, Bookmark, BookmarkStart, BookmarkEnd, createOutlineLevel, PageReferenceFieldInstruction, PageReference, MAX_ANCHOR_LENGTH, externalHyperlinkTarget, listKey, createFontRelationship, createFont, createEmbeddedFont, createFontTable, FACES, FontWrapper, createWordWrap, createFrameProperties, currentRestartedLists, restartedListIds, RIGHT_TO_LEFT_ALIGNMENTS, ParagraphProperties, ParagraphPropertiesChange, Paragraph, VerticalAlignTable, VerticalAlignSection, createVerticalAlign, createColumns, createDocumentGrid, HeaderFooterReferenceType, HeaderFooterType, createHeaderFooterReference, createLineNumberType, createNoteProperties, createFootnoteProperties, createEndnoteProperties, PageBordersAttributes, PageBorders, createPageMargin, PageNumberSeparator, createPageNumberType, PageOrientation, createPageSize, PageTextDirectionAttributes, PageTextDirection, createSectionType, sectionMarginDefaults, sectionPageSizeDefaults, SectionProperties, SectionPropertiesChange, Body, WidthType, createTableWidthElement, DEFAULT_AVAILABLE_WIDTH, columnSpanOf, resolvePreferredWidth, resolveTableWidth, countGridColumns, resolveColumnWidths, createGridCol, TableGrid, TableGridChangeAttributes, TableGridChange, InsertedTableRow, DeletedTableRow, InsertedTableCell, DeletedTableCell, CellMergeAttributes, CellMerge, buildMarginChildren, createTableCellMargin, createCellMargin, TableCellBorders, GridSpanAttributes, GridSpan, VerticalMergeType, VerticalMergeAttributes, VerticalMerge, TDirectionAttributes, TDirection, TableCellProperties, TableCellPropertiesChange, TableCell, createOnOffOnlyElement, CellSpacingType, createTableCellSpacing, NONE_BORDER, DEFAULT_BORDER, TableBorders, RelativeHorizontalPosition, RelativeVerticalPosition, createTableFloatProperties, createTableLayout, createTableLook, createTableOverlap, INLINE_ALIGNMENTS, TableProperties, TablePropertiesChange, createTableRowHeight, TableRowProperties, TableRowPropertiesChange, childrenOf, nameOf$2, withKeepNext, TableRow, Table, AppPropertiesAttributes, AppProperties, ContentTypeAttributes, createDefault, createOverride, ContentTypes, DocumentAttributeNamespaces, DocumentAttributes, CoreProperties, TimestampElementProperties, TimestampElement, CustomPropertiesAttributes, CustomPropertyAttributes, CustomProperty, CustomPropertyValue, CustomProperties, createSourcesProperties, EVENT_ELEMENTS, createMacroEvents, DocumentBackground, Document, DocumentWrapper, ContinuationSeperator, ContinuationSeperatorRun, Seperator, SeperatorRun, FirstNoteParagraph, EndnoteAttributes, EndnoteRefRun, EndnoteType, Endnote, EndnotesAttributes, Endnotes, EndnotesWrapper, FooterAttributes, Footer$1, FooterWrapper, FootnoteAttributes, FootnoteRef, FootnoteRefRun, FootnoteType, Footnote, FootnotesAttributes, FootNotes, FootnotesWrapper, HeaderAttributes, Header$1, HeaderWrapper, sequentialMediaPaths, Media, LevelFormat, LevelAttributes, NumberFormat$1, LevelText, levelAlignment, LevelJc, Suffix, IsLegalNumberingStyle, LevelBase, Level, MultiLevelType, AbstractNumberingAttributes, AbstractNumbering, AbstractNumId, NumAttributes, ConcreteNumbering, LevelOverrideAttributes, LevelOverride, StartOverrideAttributes, StartOverride, Numbering, PackageParts, createCompatibilitySetting, Compatibility, PROTECTION_PASSWORD_SPIN_COUNT, MAX_PASSWORD_LENGTH, INITIAL_CODES, ENCRYPTION_MATRIX, rotateLeft15, legacyPasswordKey, hashProtectionPassword, randomSalt, DocumentProtectionAttributes, toBase64, DocumentProtection, SettingsAttributes, Settings, ComponentAttributes, Name, UiPriority, StyleAttributes, Style, StyleForParagraph, StyleForCharacter, HeadingStyle, TitleStyle, Heading1Style, Heading2Style, Heading3Style, Heading4Style, Heading5Style, Heading6Style, StrongStyle, ListParagraph, CaptionStyle, BibliographyStyle, tableOfContentsStyles, isDefaultTableOfContentsStyle, TableOfContentsStyle, FootnoteText, FootnoteReferenceStyle, FootnoteTextChar, EndnoteText, EndnoteReferenceStyle, EndnoteTextChar, HyperlinkStyle, LineNumberStyle, NormalTableStyle, nameOf$1, attributesOf, styleIdOf, styleNameOf, isParagraphStyle, isDefaultParagraphStyle, markedAsDefault, Styles, ParagraphPropertiesDefaults, RunPropertiesDefaults, DocumentDefaults, ExternalStylesFactory, tableOfContentsLevelIndentOf, createTableOfContentsStyles, createDefaultStyles, DefaultStylesFactory, OFFICE_FONTS, OFFICE_SCRIPT_FONTS, createTextFont, themeLatinFont, themeScriptFonts, createFontCollection, createFontScheme, createStyleColor, createSolidFill, createGradientFill, createLine, createEffectStyle, createShadow, createFormatScheme, Theme, relationshipsPathOf, sourceOfRelationships, folderOf, resolveTarget, relativeTarget, isSamePart, u8, u16, i32, fleb, fdeb, clim, freb, _a2, fl, revfl, _b, fd, revfd, rev, x, i, hMap, flt, i, i, i, i, fdt, i, flm, flrm, fdm, fdrm, max, bits, bits16, shft, slc, ec, err, inflt, wbits, wbits16, hTree, ln, lc, clen, wfblk, wblk, deo, et, dflt, crct, crc, dopt, mrg, b2, b4, b8, wbytes, fltn, te, td, dutf8, slzh, zh, z64hs, exfl, wzh, wzf, bytesOf$2, zipFiles, MAX_DEFLATE_RATIO, wrongSize, unzipFiles, binaryStringOf, unsupported, OUTPUTS, zipOutput, COLOR_NAMES, DEFAULT_SYSTEM_COLORS, THEME_TYPES, localName$1, childElements, child, attribute2, decode$1, relatedPart, themePathOf, colorValue, readColors, readThemeColorValues, COMPOUND_FILE_SIGNATURE, File, obfuscatedStartOffset, obfuscatedEndOffset, guidSize, obfuscate, Formatter, TAG$2, ID$2, createBookmarkNumbering, TAG$1, ID$1, createDrawingNumbering, TAG, ID, createFitTextNumbering, PLACEHOLDER, replacePlaceholders, findPlaceholders, ImageReplacer, NumberingReplacer, formatter$4, xmlifyPart, xmlifyPackagePart, xmlifyPackageParts, _excluded, Compiler, import_events, Stream, PrettifyType, convertPrettifyType, mimeTypeOf, Packer, bookmarkIdOf, findBookmarkIds, renumberBookmarksAvoiding, formatter$3, decodeUtf8, toJson, createTextElementContents, patchSpaceAttribute, getFirstLevelElements, checkPlaceholderDelimiters, appendContentType, appendContentTypeOverride, removeContentTypeOverride, getIdFromRelationshipId, getNextRelationshipIndex, appendRelationship, createRelationshipFile, CORE_PROPERTIES_RELATIONSHIP_TYPE, CORE_PROPERTIES_CONTENT_TYPE, PACKAGE_RELATIONSHIPS_PATH, CORE_PROPERTIES_PATH, NAMESPACES, ELEMENTS, textOf, localName, prefixOf, decode3, readPart, corePropertiesPathOf, patchCoreProperties, DRAWINGS, ID_ELEMENTS, REFERENCE_ELEMENTS, idOf$1, findDrawingIds, ownIdsOf, renumberDrawingsAvoiding, PatchType, DRAWING_PROPERTIES, findDrawings, altTextOf, CONTENT_TYPES$1, relationshipsIn, RELATIONSHIPS_NAMESPACE, relationshipPrefixesIn, relationshipIdsIn, contentsOf, createTemplatePackage, patchDrawings, fitTextIdOf, findFitTextIds, renumberFitTextAvoiding, isStream, isZipArchive, isBlob, readStream, bytesOf$1, loadZip, formatter$2, DOCUMENT_PATH$1, FOOTNOTES, ENDNOTES, formatElement$1, findIds, withMark, patchNotesOfKind, patchNotes, formatter$1, DOCUMENT_PATH, NUMBERING_PATH, NUMBERING_CONTENT_TYPE, NUMBERING_RELATIONSHIP, BULLET_REFERENCE, BULLET_NUM_ID, formatElement, highestOf, patchNumbering, PARSED, DOCUMENT, IMPORT, ZIP, readPackage, readImportedDocuments, rootOf, fillTemplatePageNumbers, RUN_CONTAINERS, runsIn, elementAtPath, renderParagraphNode, renderRunNode, buildNodePath, TokenNotFoundError, findRunElementPathWithToken, splitRunElement, ReplaceMode, replaceTokenInParagraphElement, patchTextElement, elementsToWrapper, traverse, findLocationOfText, SPLIT_TOKEN, replacer, formatChildren, replaceOccurrenceInParagraph, propertiesOfContentControl, isShowingPlaceholder, runPropertiesOfContentControl, PLAIN_TEXT_RUN_CONTENT, isPlainText, fillContentControl, NOT_IN_TRACKED_CHANGES, NOT_IN_CONTAINER, liftOutOfContainers, withRunPropertiesOnRuns, withRunProperties, RUN_PROPERTY_ORDER, runPropertyRank, childElementsOf, highestIdIn, isInsideElementAtPath, withoutNestedParagraphs, goToElementFromPath, goToParentElementFromPath, getLastElementIndexFromPath, formatter, STYLES_PATH, REFERENCES, idOf, nameOf, childOf$1, sizeIn, normalSizeOf, formatDefaultStyles, patchStyles, EMPTY, patchTableRows, findRowsToRepeat, rowHolding, isInside, hasRows, fieldsIn, copyOf, ATTRIBUTES_TO_REMOVE, ELEMENTS_TO_REMOVE, withoutIds, isUtf16, readThemeColors, findSpacedPlaceholder, trimInText, paragraphsIn, trimInParagraph, trimPlaceholders, shapeTypeIdOf, findShapeTypeIds, removeShapeTypesIn, assertValidPatch, imageReplacer, UTF16LE, UTF16BE, PATCHED_PART_ROOTS, compareByteArrays, patchDocument, isSearched, patchDetector, escapeRegExp, placeholderPattern;
 var init_dist = __esm({
   "node_modules/docx/dist/index.mjs"() {
     __commonJSMin = (cb, mod) => () => (mod || (cb((mod = { exports: {} }).exports, mod, mod.exports), cb = null), mod.exports);
@@ -4543,22 +4543,6 @@ var init_dist = __esm({
         }
       }
     });
-    HeadingLevel = {
-      /** Heading 1 style */
-      HEADING_1: "Heading1",
-      /** Heading 2 style */
-      HEADING_2: "Heading2",
-      /** Heading 3 style */
-      HEADING_3: "Heading3",
-      /** Heading 4 style */
-      HEADING_4: "Heading4",
-      /** Heading 5 style */
-      HEADING_5: "Heading5",
-      /** Heading 6 style */
-      HEADING_6: "Heading6",
-      /** Title style */
-      TITLE: "Title"
-    };
     createParagraphStyle = (styleId) => new BuilderElement({
       name: "w:pStyle",
       attributes: { val: {
@@ -5894,6 +5878,145 @@ var init_dist = __esm({
       });
     };
     DEFAULT_AVAILABLE_WIDTH = sectionPageSizeDefaults.WIDTH - sectionMarginDefaults.LEFT - sectionMarginDefaults.RIGHT - sectionMarginDefaults.GUTTER;
+    columnSpanOf = (cell) => cell.options.columnSpan || 1;
+    resolvePreferredWidth = (width, referenceWidth) => {
+      if (!width) return;
+      const { type = WidthType.AUTO, size } = width;
+      if (type !== WidthType.PERCENTAGE && type !== WidthType.DXA) return;
+      const twips = typeof size === "number" ? type === WidthType.PERCENTAGE ? size / 100 * referenceWidth : size : size.endsWith("%") ? Number(size.slice(0, -1)) / 100 * referenceWidth : universalMeasureToTwips(size);
+      return twips > 0 ? twips : void 0;
+    };
+    resolveTableWidth = (width, availableWidth) => {
+      var _resolvePreferredWidt;
+      return (_resolvePreferredWidt = resolvePreferredWidth(width, availableWidth)) !== null && _resolvePreferredWidt !== void 0 ? _resolvePreferredWidt : availableWidth;
+    };
+    countGridColumns = (rows) => Math.max(0, ...rows.map((row) => row.cells.reduce((count, cell) => count + columnSpanOf(cell), 0)));
+    resolveColumnWidths = ({ rows, width, availableWidth }) => {
+      const columnCount = countGridColumns(rows);
+      if (columnCount === 0) return [];
+      const tableWidth = resolveTableWidth(width, availableWidth);
+      const widths = Array.from({ length: columnCount }, () => void 0);
+      const spanningCells = [];
+      for (const row of rows) {
+        let column = 0;
+        for (const cell of row.cells) {
+          const span = columnSpanOf(cell);
+          const cellWidth = resolvePreferredWidth(cell.options.width, tableWidth);
+          if (cellWidth !== void 0) {
+            if (span === 1) {
+              var _column, _widths$_column;
+              (_widths$_column = widths[_column = column]) !== null && _widths$_column !== void 0 || (widths[_column] = cellWidth);
+            } else spanningCells.push({
+              start: column,
+              span,
+              width: cellWidth
+            });
+          }
+          column += span;
+        }
+      }
+      for (const { start, span, width: cellWidth } of spanningCells) {
+        const columns = Array.from({ length: span }, (_, i) => start + i).filter((column) => column < columnCount);
+        const unresolvedSpanColumns = columns.filter((column) => widths[column] === void 0);
+        const remaining = cellWidth - columns.reduce((sum, column) => {
+          var _widths$column;
+          return sum + ((_widths$column = widths[column]) !== null && _widths$column !== void 0 ? _widths$column : 0);
+        }, 0);
+        if (unresolvedSpanColumns.length > 0 && remaining > 0) for (const column of unresolvedSpanColumns) widths[column] = remaining / unresolvedSpanColumns.length;
+      }
+      const unresolvedColumns = widths.flatMap((columnWidth, column) => columnWidth === void 0 ? [column] : []);
+      if (unresolvedColumns.length > 0) {
+        const remaining = tableWidth - widths.reduce((sum, columnWidth) => sum + (columnWidth !== null && columnWidth !== void 0 ? columnWidth : 0), 0);
+        const share = remaining > 0 ? remaining / unresolvedColumns.length : tableWidth / columnCount;
+        for (const column of unresolvedColumns) widths[column] = share;
+      }
+      return widths.map((columnWidth) => Math.round(columnWidth));
+    };
+    createGridCol = (width) => new BuilderElement({
+      name: "w:gridCol",
+      attributes: width !== void 0 ? { width: {
+        key: "w:w",
+        value: twipsMeasureValue(width)
+      } } : void 0
+    });
+    TableGrid = class extends XmlComponent {
+      constructor(widths, revision) {
+        super("w:tblGrid");
+        for (const width of widths) this.root.push(createGridCol(width));
+        if (revision) this.root.push(new TableGridChange(revision));
+      }
+    };
+    TableGridChangeAttributes = class extends XmlAttributeComponent {
+      constructor(..._args) {
+        super(..._args);
+        _defineProperty(this, "xmlKeys", { id: "w:id" });
+      }
+    };
+    TableGridChange = class extends XmlComponent {
+      constructor(options) {
+        super("w:tblGridChange");
+        this.root.push(new TableGridChangeAttributes({ id: options.id }));
+        this.root.push(new TableGrid(options.columnWidths));
+      }
+    };
+    InsertedTableRow = class extends XmlComponent {
+      constructor(options) {
+        super("w:ins");
+        this.root.push(new ChangeAttributes({
+          id: options.id,
+          author: options.author,
+          date: options.date
+        }));
+      }
+    };
+    DeletedTableRow = class extends XmlComponent {
+      constructor(options) {
+        super("w:del");
+        this.root.push(new ChangeAttributes({
+          id: options.id,
+          author: options.author,
+          date: options.date
+        }));
+      }
+    };
+    InsertedTableCell = class extends XmlComponent {
+      constructor(options) {
+        super("w:cellIns");
+        this.root.push(new ChangeAttributes({
+          id: options.id,
+          author: options.author,
+          date: options.date
+        }));
+      }
+    };
+    DeletedTableCell = class extends XmlComponent {
+      constructor(options) {
+        super("w:cellDel");
+        this.root.push(new ChangeAttributes({
+          id: options.id,
+          author: options.author,
+          date: options.date
+        }));
+      }
+    };
+    CellMergeAttributes = class extends XmlAttributeComponent {
+      constructor(..._args) {
+        super(..._args);
+        _defineProperty(this, "xmlKeys", {
+          id: "w:id",
+          author: "w:author",
+          date: "w:date",
+          verticalMerge: "w:vMerge",
+          verticalMergeOriginal: "w:vMergeOrig"
+        });
+      }
+    };
+    CellMerge = class extends XmlComponent {
+      constructor(options) {
+        super("w:cellMerge");
+        this.root.push(new CellMergeAttributes(options));
+      }
+    };
     buildMarginChildren = ({ marginUnitType = WidthType.DXA, top, left, bottom, right }) => [
       {
         name: "w:top",
@@ -5922,6 +6045,156 @@ var init_dist = __esm({
         name: "w:tblCellMar",
         children
       });
+    };
+    createCellMargin = (options) => {
+      const children = buildMarginChildren(options);
+      if (children.length === 0) return;
+      return new BuilderElement({
+        name: "w:tcMar",
+        children
+      });
+    };
+    TableCellBorders = class extends IgnoreIfEmptyXmlComponent {
+      constructor(options) {
+        super("w:tcBorders");
+        if (options.top) this.root.push(createBorderElement("w:top", options.top));
+        if (options.start) this.root.push(createBorderElement("w:start", options.start));
+        if (options.left) this.root.push(createBorderElement("w:left", options.left));
+        if (options.bottom) this.root.push(createBorderElement("w:bottom", options.bottom));
+        if (options.end) this.root.push(createBorderElement("w:end", options.end));
+        if (options.right) this.root.push(createBorderElement("w:right", options.right));
+        if (options.diagonalDown) this.root.push(createBorderElement("w:tl2br", options.diagonalDown));
+        if (options.diagonalUp) this.root.push(createBorderElement("w:tr2bl", options.diagonalUp));
+      }
+    };
+    GridSpanAttributes = class extends XmlAttributeComponent {
+      constructor(..._args) {
+        super(..._args);
+        _defineProperty(this, "xmlKeys", { val: "w:val" });
+      }
+    };
+    GridSpan = class extends XmlComponent {
+      constructor(value) {
+        super("w:gridSpan");
+        this.root.push(new GridSpanAttributes({ val: decimalNumber(value) }));
+      }
+    };
+    VerticalMergeType = {
+      /**
+      * Cell that is merged with upper one.
+      * This cell continues a vertical merge started by a cell above it.
+      */
+      CONTINUE: "continue",
+      /**
+      * Cell that is starting the vertical merge.
+      * This cell begins a new vertical merge region.
+      */
+      RESTART: "restart"
+    };
+    VerticalMergeAttributes = class extends XmlAttributeComponent {
+      constructor(..._args2) {
+        super(..._args2);
+        _defineProperty(this, "xmlKeys", { val: "w:val" });
+      }
+    };
+    VerticalMerge = class extends XmlComponent {
+      constructor(value) {
+        super("w:vMerge");
+        this.root.push(new VerticalMergeAttributes({ val: value }));
+      }
+    };
+    TDirectionAttributes = class extends XmlAttributeComponent {
+      constructor(..._args3) {
+        super(..._args3);
+        _defineProperty(this, "xmlKeys", { val: "w:val" });
+      }
+    };
+    TDirection = class extends XmlComponent {
+      constructor(value) {
+        super("w:textDirection");
+        this.root.push(new TDirectionAttributes({ val: value }));
+      }
+    };
+    TableCellProperties = class extends IgnoreIfEmptyXmlComponent {
+      constructor(options) {
+        super("w:tcPr", options.includeIfEmpty);
+        _defineProperty(this, "hasWidth", void 0);
+        _defineProperty(this, "hasColumnWidth", false);
+        this.hasWidth = options.width !== void 0;
+        if (options.width) this.root.push(createTableWidthElement("w:tcW", options.width));
+        if (options.columnSpan) this.root.push(new GridSpan(options.columnSpan));
+        if (options.verticalMerge) this.root.push(new VerticalMerge(options.verticalMerge));
+        else if (options.rowSpan && options.rowSpan > 1) this.root.push(new VerticalMerge(VerticalMergeType.RESTART));
+        if (options.borders) this.root.push(new TableCellBorders(options.borders));
+        if (options.shading) this.root.push(createShading(options.shading));
+        if (options.margins) {
+          const cellMargin = createCellMargin(options.margins);
+          if (cellMargin) this.root.push(cellMargin);
+        }
+        if (options.textDirection) this.root.push(new TDirection(options.textDirection));
+        if (options.verticalAlign) this.root.push(createVerticalAlign(options.verticalAlign));
+        if (options.insertion) this.root.push(new InsertedTableCell(options.insertion));
+        if (options.deletion) this.root.push(new DeletedTableCell(options.deletion));
+        if (options.cellMerge) this.root.push(new CellMerge(options.cellMerge));
+        if (options.revision) this.root.push(new TableCellPropertiesChange(options.revision));
+      }
+      /**
+      * Gives a cell without a width of its own the width of the table's columns it spans, in twips.
+      *
+      * @internal
+      */
+      setColumnWidth(twips) {
+        if (this.hasWidth) return;
+        this.root.splice(0, this.hasColumnWidth ? 1 : 0, createTableWidthElement("w:tcW", {
+          size: twips,
+          type: WidthType.DXA
+        }));
+        this.hasColumnWidth = true;
+      }
+    };
+    TableCellPropertiesChange = class extends XmlComponent {
+      constructor(options) {
+        super("w:tcPrChange");
+        this.root.push(new ChangeAttributes({
+          id: options.id,
+          author: options.author,
+          date: options.date
+        }));
+        this.root.push(new TableCellProperties(_objectSpread2(_objectSpread2({}, options), {}, { includeIfEmpty: true })));
+      }
+    };
+    TableCell = class extends XmlComponent {
+      constructor(options) {
+        super("w:tc");
+        _defineProperty(
+          this,
+          /**
+          * The options the cell was created with.
+          *
+          * Its borders and shading are declared with hex colors, as they were before they took colors of the document's
+          * theme, so that code reading them still compiles. A cell given a theme color has it here as it was given.
+          */
+          "options",
+          void 0
+        );
+        _defineProperty(this, "properties", void 0);
+        this.options = options;
+        this.properties = new TableCellProperties(options);
+        this.root.push(this.properties);
+        for (const child2 of options.children) this.root.push(child2);
+      }
+      /**
+      * Gives the cell, unless it has a width of its own, the width of the table's columns it spans, in twips.
+      *
+      * @internal
+      */
+      setColumnWidth(twips) {
+        this.properties.setColumnWidth(twips);
+      }
+      prepForXml(context) {
+        if (elementOf(this.root[this.root.length - 1]) !== "w:p") this.root.push(new Paragraph({}));
+        return super.prepForXml(context);
+      }
     };
     createOnOffOnlyElement = (name, value) => value ? new OnOffElement(name) : new StringValueElement(name, "off");
     CellSpacingType = {
@@ -6125,6 +6398,272 @@ var init_dist = __esm({
           date: options.date
         }));
         this.root.push(new TableProperties(_objectSpread2(_objectSpread2({}, options), {}, { includeIfEmpty: true })));
+      }
+    };
+    createTableRowHeight = (value, rule2) => new BuilderElement({
+      name: "w:trHeight",
+      attributes: {
+        value: {
+          key: "w:val",
+          value: twipsMeasureValue(value)
+        },
+        rule: {
+          key: "w:hRule",
+          value: rule2
+        }
+      }
+    });
+    TableRowProperties = class extends IgnoreIfEmptyXmlComponent {
+      constructor(options) {
+        super("w:trPr", options.includeIfEmpty);
+        if (options.cantSplit !== void 0) this.root.push(createOnOffOnlyElement("w:cantSplit", options.cantSplit));
+        if (options.tableHeader !== void 0) this.root.push(createOnOffOnlyElement("w:tblHeader", options.tableHeader));
+        if (options.height) this.root.push(createTableRowHeight(options.height.value, options.height.rule));
+        if (options.cellSpacing) this.root.push(createTableCellSpacing(options.cellSpacing));
+        if (options.insertion) this.root.push(new InsertedTableRow(options.insertion));
+        if (options.deletion) this.root.push(new DeletedTableRow(options.deletion));
+        if (options.revision) this.root.push(new TableRowPropertiesChange(options.revision));
+      }
+    };
+    TableRowPropertiesChange = class extends XmlComponent {
+      constructor(options) {
+        super("w:trPrChange");
+        this.root.push(new ChangeAttributes({
+          id: options.id,
+          author: options.author,
+          date: options.date
+        }));
+        this.root.push(new TableRowProperties(_objectSpread2(_objectSpread2({}, options), {}, { includeIfEmpty: true })));
+      }
+    };
+    childrenOf = (element, name) => {
+      const content = element[name];
+      return Array.isArray(content) ? content : [];
+    };
+    nameOf$2 = (element) => Object.keys(element)[0];
+    withKeepNext = (paragraph2, keepNext) => {
+      const children = childrenOf(paragraph2, "w:p");
+      const properties = children.find((child2) => nameOf$2(child2) === "w:pPr");
+      if (!properties) return { "w:p": [{ "w:pPr": [keepNext] }, ...children] };
+      const settings = childrenOf(properties, "w:pPr");
+      if (settings.some((setting) => nameOf$2(setting) === "w:keepNext")) return paragraph2;
+      const before = settings.filter((setting) => nameOf$2(setting) === "w:pStyle").length;
+      const newProperties = { "w:pPr": [
+        ...settings.slice(0, before),
+        keepNext,
+        ...settings.slice(before)
+      ] };
+      return { "w:p": children.map((child2) => child2 === properties ? newProperties : child2) };
+    };
+    TableRow = class extends XmlComponent {
+      constructor(options) {
+        super("w:tr");
+        _defineProperty(this, "options", void 0);
+        this.options = options;
+        this.root.push(new TableRowProperties(options));
+        for (const child2 of options.children) this.root.push(child2);
+      }
+      prepForXml(context) {
+        if (this.cells.length === 0) return;
+        const xml = super.prepForXml(context);
+        if (!xml || this.options.keepNext === void 0) return xml;
+        const keepNext = new OnOffElement("w:keepNext", this.options.keepNext).prepForXml(context);
+        return { "w:tr": childrenOf(xml, "w:tr").map((child2) => nameOf$2(child2) === "w:tc" ? { "w:tc": childrenOf(child2, "w:tc").map((content) => nameOf$2(content) === "w:p" ? withKeepNext(content, keepNext) : content) } : child2) };
+      }
+      get CellCount() {
+        return this.options.children.length;
+      }
+      get cells() {
+        return this.root.filter((xmlComponent) => elementOf(xmlComponent) === "w:tc");
+      }
+      addCellToIndex(cell, index) {
+        this.root.splice(index + 1, 0, cell);
+      }
+      addCellToColumnIndex(cell, columnIndex) {
+        const rootIndex = this.columnIndexToRootIndex(columnIndex, true);
+        this.addCellToIndex(cell, rootIndex - 1);
+      }
+      rootIndexToColumnIndex(rootIndex) {
+        if (rootIndex < 1 || rootIndex >= this.root.length) throw new Error(`cell 'rootIndex' should between 1 to ${this.root.length - 1}`);
+        let colIdx = 0;
+        for (let rootIdx = 1; rootIdx < rootIndex; rootIdx++) {
+          const cell = this.root[rootIdx];
+          colIdx += cell.options.columnSpan || 1;
+        }
+        return colIdx;
+      }
+      columnIndexToRootIndex(columnIndex, allowEndNewCell = false) {
+        if (columnIndex < 0) throw new Error(`cell 'columnIndex' should not less than zero`);
+        let colIdx = 0;
+        let rootIdx = 1;
+        while (colIdx <= columnIndex) {
+          if (rootIdx >= this.root.length) {
+            if (allowEndNewCell) return this.root.length;
+            else throw new Error(`cell 'columnIndex' should not great than ${colIdx - 1}`);
+          }
+          const cell = this.root[rootIdx];
+          rootIdx += 1;
+          colIdx += cell && cell.options.columnSpan || 1;
+        }
+        return rootIdx - 1;
+      }
+    };
+    Table = class Table2 extends FileChild {
+      constructor({ rows, width, columnWidths, columnWidthsRevision, margins, indent, float, layout, style, borders, alignment, visuallyRightToLeft, tableLook, cellSpacing, revision }) {
+        super("w:tbl");
+        _defineProperty(this, "rows", void 0);
+        _defineProperty(this, "width", void 0);
+        _defineProperty(this, "columnWidths", void 0);
+        _defineProperty(this, "columnWidthsRevision", void 0);
+        _defineProperty(
+          this,
+          /**
+          * Grid column widths in twips: the explicit `columnWidths`, or the widths derived
+          * from the table and cell widths (re-resolved against the actual page or parent
+          * cell every time the table is serialized).
+          */
+          "resolvedColumnWidths",
+          void 0
+        );
+        this.rows = rows;
+        this.width = width !== null && width !== void 0 ? width : { size: 100 };
+        this.columnWidths = columnWidths;
+        this.columnWidthsRevision = columnWidthsRevision;
+        rows.forEach((row, rowIndex) => {
+          if (rowIndex === rows.length - 1) return;
+          let columnIndex = 0;
+          row.cells.forEach((cell) => {
+            if (cell.options.rowSpan && cell.options.rowSpan > 1) {
+              const lastChild = cell.options.children[cell.options.children.length - 1];
+              const continueCell = new TableCell({
+                rowSpan: cell.options.rowSpan - 1,
+                columnSpan: cell.options.columnSpan,
+                width: cell.options.width,
+                borders: cell.options.borders,
+                shading: cell.options.shading,
+                margins: cell.options.margins,
+                textDirection: cell.options.textDirection,
+                verticalAlign: cell.options.verticalAlign,
+                children: lastChild instanceof Paragraph ? [new Paragraph(lastChild.Alignment)] : [],
+                verticalMerge: VerticalMergeType.CONTINUE
+              });
+              rows[rowIndex + 1].addCellToColumnIndex(continueCell, columnIndex);
+            }
+            columnIndex += cell.options.columnSpan || 1;
+          });
+        });
+        this.setCellWidths(DEFAULT_AVAILABLE_WIDTH);
+        this.resolvedColumnWidths = columnWidths !== null && columnWidths !== void 0 ? columnWidths : resolveColumnWidths({
+          rows,
+          width: this.width,
+          availableWidth: DEFAULT_AVAILABLE_WIDTH
+        });
+        this.root.push(new TableProperties({
+          borders: style ? borders : borders !== null && borders !== void 0 ? borders : {},
+          width: this.width,
+          indent,
+          float,
+          layout,
+          style,
+          alignment,
+          cellMargin: margins,
+          visuallyRightToLeft,
+          tableLook,
+          cellSpacing,
+          revision
+        }));
+        this.root.push(new TableGrid(this.resolvedColumnWidths, columnWidthsRevision));
+        for (const row of rows) this.root.push(row);
+      }
+      /**
+      * Widths of the grid columns in twips, as they will be written to `w:tblGrid`.
+      *
+      * These are the explicit `columnWidths` when given, otherwise the widths derived
+      * from the table and cell widths. Derived widths are resolved against the page (or
+      * the parent cell for nested tables) during serialization, so before that they
+      * reflect the default page size.
+      */
+      get ColumnWidths() {
+        return this.resolvedColumnWidths;
+      }
+      /**
+      * Width in twips, according to the grid, of a cell in one of this table's rows.
+      *
+      * Used by nested tables to resolve their own widths against the cell they sit in.
+      *
+      * @param row - A row of this table
+      * @param cell - A cell of that row
+      * @returns The summed width of the grid columns the cell spans, or undefined if the cell cannot be located on the grid
+      */
+      getCellWidth(row, cell) {
+        const { cells } = row;
+        const cellIndex = cells.indexOf(cell);
+        if (cellIndex === -1) return;
+        const start = cells.slice(0, cellIndex).reduce((column, previous) => column + (previous.options.columnSpan || 1), 0);
+        const columns = this.resolvedColumnWidths.slice(start, start + (cell.options.columnSpan || 1));
+        return columns.length === 0 ? void 0 : columns.reduce((sum, columnWidth) => sum + columnWidth, 0);
+      }
+      /**
+      * Resolves derived grid column widths against the width actually available to the
+      * table (the section's text width, or the parent cell for nested tables) before
+      * serializing.
+      */
+      prepForXml(context) {
+        this.setCellWidths(this.resolveAvailableWidth(context));
+        if (this.columnWidths === void 0) {
+          this.resolvedColumnWidths = resolveColumnWidths({
+            rows: this.rows,
+            width: this.width,
+            availableWidth: this.resolveAvailableWidth(context)
+          });
+          const gridIndex = this.root.findIndex((component) => component instanceof TableGrid);
+          this.root[gridIndex] = new TableGrid(this.resolvedColumnWidths, this.columnWidthsRevision);
+        }
+        return super.prepForXml(context);
+      }
+      /**
+      * Gives each cell without a width of its own the width of the `columnWidths` it spans, as Word sizes the columns of
+      * cells without a width to their content, whatever the grid says. When the table's width is wider than the columns
+      * add up to, they are scaled up to fill it, as Word and LibreOffice lay them out, so columns given as proportions
+      * keep them.
+      */
+      setCellWidths(availableWidth) {
+        var _resolvePreferredWidt;
+        if (this.columnWidths === void 0) return;
+        const total = this.columnWidths.reduce((sum, columnWidth) => sum + columnWidth, 0);
+        const tableWidth = (_resolvePreferredWidt = resolvePreferredWidth(this.width, availableWidth)) !== null && _resolvePreferredWidt !== void 0 ? _resolvePreferredWidt : 0;
+        const scale = total > 0 && tableWidth > total ? tableWidth / total : 1;
+        for (const row of this.rows) {
+          let column = 0;
+          for (const cell of row.cells) {
+            const span = cell.options.columnSpan || 1;
+            const spanned = this.columnWidths.slice(column, column + span);
+            const cellWidth = Math.round(spanned.reduce((sum, columnWidth) => sum + columnWidth, 0) * scale);
+            if (spanned.length === span && cellWidth > 0) cell.setColumnWidth(cellWidth);
+            column += span;
+          }
+        }
+      }
+      /**
+      * Finds the width in twips available to this table from the serialization context:
+      * the parent cell for a nested table, otherwise the text width of the section the
+      * table belongs to (the first section for headers, footers and other parts). Falls
+      * back to the default page when the context carries no document.
+      */
+      resolveAvailableWidth(context) {
+        var _context$file, _stack, _section$AvailableTex;
+        const { stack } = context;
+        const cell = stack[stack.length - 1];
+        const row = stack[stack.length - 2];
+        const parentTable = stack[stack.length - 3];
+        if (cell instanceof TableCell && row instanceof TableRow && parentTable instanceof Table2) {
+          const cellWidth = parentTable.getCellWidth(row, cell);
+          if (cellWidth !== void 0) return cellWidth;
+        }
+        const bodyIndex = stack.findIndex((component) => component instanceof Body);
+        const documentBody = (_context$file = context.file) === null || _context$file === void 0 || (_context$file = _context$file.Document) === null || _context$file === void 0 ? void 0 : _context$file.View.Body;
+        const section = bodyIndex >= 0 ? stack[bodyIndex].getSectionPropertiesFor((_stack = stack[bodyIndex + 1]) !== null && _stack !== void 0 ? _stack : this) : documentBody === null || documentBody === void 0 ? void 0 : documentBody.getSectionPropertiesFor();
+        return (_section$AvailableTex = section === null || section === void 0 ? void 0 : section.AvailableTextWidth) !== null && _section$AvailableTex !== void 0 ? _section$AvailableTex : DEFAULT_AVAILABLE_WIDTH;
       }
     };
     AppPropertiesAttributes = class extends XmlAttributeComponent {
@@ -19023,6 +19562,45 @@ function fromMarkdown(md) {
         out.push(block2);
         continue;
       }
+      if (t.type === "table_open") {
+        cursor.i++;
+        let head = [];
+        const rows = [];
+        let row = [];
+        let section = "head";
+        while (cursor.i < tokens.length && tokens[cursor.i].type !== "table_close") {
+          const tk = tokens[cursor.i];
+          if (tk.type === "thead_open" || tk.type === "tbody_open") {
+            section = tk.type === "thead_open" ? "head" : "body";
+            cursor.i++;
+            continue;
+          }
+          if (tk.type === "tr_open") {
+            row = [];
+            cursor.i++;
+            continue;
+          }
+          if (tk.type === "tr_close") {
+            if (section === "head") head = row;
+            else rows.push(row);
+            cursor.i++;
+            continue;
+          }
+          if (tk.type === "th_open" || tk.type === "td_open") {
+            const close = tk.type === "th_open" ? "th_close" : "td_close";
+            cursor.i++;
+            const inline2 = tokens[cursor.i];
+            cursor.i++;
+            if (tokens[cursor.i]?.type === close) cursor.i++;
+            row.push(parseInlines(inline2?.children ?? []));
+            continue;
+          }
+          cursor.i++;
+        }
+        if (tokens[cursor.i]?.type === "table_close") cursor.i++;
+        out.push({ type: "table", head, rows });
+        continue;
+      }
       if (t.type === "hr") {
         cursor.i++;
         out.push({ type: "rule" });
@@ -19091,6 +19669,7 @@ async function inlineToRuns(node, ctx) {
       return [
         new TextRun({
           text: node.value,
+          style: "VerbatimChar",
           font: MONO_FONT,
           size: CODE_SIZE,
           bold: ctx.bold,
@@ -19105,11 +19684,12 @@ async function inlineToRuns(node, ctx) {
     case "del":
       return inlinesToRuns(node.children, { ...ctx, strike: true });
     case "link": {
-      const children = await inlinesToRuns(node.children, ctx);
+      const linkCtx = { ...ctx, charStyle: "Hyperlink" };
+      const children = await inlinesToRuns(node.children, linkCtx);
       return [
         new ExternalHyperlink({
           link: node.href,
-          children: children.length ? children : [run(node.href, ctx)]
+          children: children.length ? children : [run(node.href, linkCtx)]
         })
       ];
     }
@@ -19125,6 +19705,7 @@ async function inlineToRuns(node, ctx) {
 function run(text2, ctx) {
   return new TextRun({
     text: text2,
+    style: ctx.charStyle,
     bold: ctx.bold,
     italics: ctx.italics,
     strike: ctx.strike,
@@ -19132,12 +19713,15 @@ function run(text2, ctx) {
   });
 }
 
+// src/assets/styles.xml.ts
+var stylesXml = `<?xml version="1.0" encoding="UTF-8"?><w:styles xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:docDefaults><w:rPrDefault><w:rPr><w:rFonts w:asciiTheme="minorHAnsi" w:eastAsiaTheme="minorEastAsia" w:hAnsiTheme="minorHAnsi" w:cstheme="minorBidi" /><w:sz w:val="24" /><w:szCs w:val="24" /><w:lang w:val="en-US" w:eastAsia="zh-CN" w:bidi="ar-SA" /></w:rPr></w:rPrDefault><w:pPrDefault><w:pPr><w:spacing w:after="200" /></w:pPr></w:pPrDefault></w:docDefaults><w:latentStyles w:defLockedState="0" w:defUIPriority="0" w:defSemiHidden="0" w:defUnhideWhenUsed="0" w:defQFormat="0" w:count="276" /><w:style w:type="paragraph" w:default="1" w:styleId="Normal"><w:name w:val="Normal" /><w:qFormat /></w:style><w:style w:type="paragraph" w:styleId="BodyText"><w:name w:val="Body Text" /><w:basedOn w:val="Normal" /><w:link w:val="BodyTextChar" /><w:qFormat /><w:pPr><w:spacing w:before="180" w:after="180" /></w:pPr></w:style><w:style w:type="paragraph" w:customStyle="1" w:styleId="FirstParagraph"><w:name w:val="First Paragraph" /><w:basedOn w:val="BodyText" /><w:next w:val="BodyText" /><w:qFormat /></w:style><w:style w:type="paragraph" w:customStyle="1" w:styleId="Compact"><w:name w:val="Compact" /><w:basedOn w:val="BodyText" /><w:qFormat /><w:pPr><w:spacing w:before="36" w:after="36" /></w:pPr></w:style><w:style w:type="paragraph" w:styleId="Title"><w:name w:val="Title" /><w:basedOn w:val="Normal" /><w:next w:val="BodyText" /><w:link w:val="TitleChar" /><w:uiPriority w:val="10" /><w:qFormat /><w:rsid w:val="00A10FD9" /><w:pPr><w:spacing w:after="80" w:line="240" w:lineRule="auto" /><w:contextualSpacing /><w:jc w:val="center" /></w:pPr><w:rPr><w:rFonts w:asciiTheme="majorHAnsi" w:eastAsiaTheme="majorEastAsia" w:hAnsiTheme="majorHAnsi" w:cstheme="majorBidi" /><w:sz w:val="56" /><w:szCs w:val="56" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="TitleChar"><w:name w:val="Title Char" /><w:basedOn w:val="DefaultParagraphFont" /><w:link w:val="Title" /><w:uiPriority w:val="10" /><w:rsid w:val="00A10FD9" /><w:rPr><w:rFonts w:asciiTheme="majorHAnsi" w:eastAsiaTheme="majorEastAsia" w:hAnsiTheme="majorHAnsi" w:cstheme="majorBidi" /><w:sz w:val="56" /><w:szCs w:val="56" /></w:rPr></w:style><w:style w:type="paragraph" w:styleId="Subtitle"><w:name w:val="Subtitle" /><w:basedOn w:val="Title" /><w:next w:val="BodyText" /><w:link w:val="SubtitleChar" /><w:uiPriority w:val="11" /><w:qFormat /><w:rsid w:val="00A10FD9" /><w:pPr><w:numPr><w:ilvl w:val="1" /></w:numPr></w:pPr><w:rPr><w:rFonts w:eastAsiaTheme="majorEastAsia" w:cstheme="majorBidi" /><w:spacing w:val="15" /><w:sz w:val="28" /><w:szCs w:val="28" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="SubtitleChar"><w:name w:val="Subtitle Char" /><w:basedOn w:val="DefaultParagraphFont" /><w:link w:val="Subtitle" /><w:uiPriority w:val="11" /><w:rsid w:val="00A10FD9" /><w:rPr><w:rFonts w:eastAsiaTheme="majorEastAsia" w:cstheme="majorBidi" /><w:color w:val="595959" w:themeColor="text1" w:themeTint="A6" /><w:spacing w:val="15" /><w:sz w:val="28" /><w:szCs w:val="28" /></w:rPr></w:style><w:style w:type="paragraph" w:customStyle="1" w:styleId="Author"><w:name w:val="Author" /><w:basedOn w:val="Title" /><w:next w:val="BodyText" /><w:qFormat /><w:pPr><w:keepNext /><w:keepLines /></w:pPr><w:rPr><w:sz w:val="24" /><w:szCs w:val="24" /></w:rPr></w:style><w:style w:type="paragraph" w:styleId="Date"><w:name w:val="Date" /><w:basedOn w:val="Title" /><w:next w:val="BodyText" /><w:qFormat /><w:pPr><w:keepNext /><w:keepLines /></w:pPr><w:rPr><w:sz w:val="24" /><w:szCs w:val="24" /></w:rPr></w:style><w:style w:type="paragraph" w:customStyle="1" w:styleId="AbstractTitle"><w:name w:val="Abstract Title" /><w:basedOn w:val="Normal" /><w:next w:val="Abstract" /><w:qFormat /><w:pPr><w:keepNext /><w:keepLines /><w:spacing w:before="300" w:after="0" /><w:jc w:val="center" /></w:pPr><w:rPr><w:b /><w:sz w:val="20" /><w:szCs w:val="20" /></w:rPr></w:style><w:style w:type="paragraph" w:customStyle="1" w:styleId="Abstract"><w:name w:val="Abstract" /><w:basedOn w:val="Normal" /><w:next w:val="BodyText" /><w:qFormat /><w:pPr><w:keepNext /><w:keepLines /><w:spacing w:before="100" w:after="300" /></w:pPr><w:rPr><w:sz w:val="20" /><w:szCs w:val="20" /></w:rPr></w:style><w:style w:type="paragraph" w:styleId="Bibliography"><w:name w:val="Bibliography" /><w:basedOn w:val="Normal" /><w:next w:val="Bibliography" /><w:qFormat /><w:pPr /><w:rPr /></w:style><w:style w:type="paragraph" w:styleId="Heading1"><w:name w:val="heading 1" /><w:basedOn w:val="Normal" /><w:next w:val="BodyText" /><w:link w:val="Heading1Char" /><w:uiPriority w:val="9" /><w:qFormat /><w:rsid w:val="00A10FD9" /><w:pPr><w:keepNext /><w:keepLines /><w:spacing w:before="360" w:after="80" /><w:outlineLvl w:val="0" /></w:pPr><w:rPr><w:rFonts w:asciiTheme="majorHAnsi" w:eastAsiaTheme="majorEastAsia" w:hAnsiTheme="majorHAnsi" w:cstheme="majorBidi" /><w:color w:val="0F4761" w:themeColor="accent1" w:themeShade="BF" /><w:sz w:val="40" /><w:szCs w:val="40" /></w:rPr></w:style><w:style w:type="paragraph" w:styleId="Heading2"><w:name w:val="heading 2" /><w:basedOn w:val="Normal" /><w:next w:val="BodyText" /><w:link w:val="Heading2Char" /><w:uiPriority w:val="9" /><w:semiHidden /><w:unhideWhenUsed /><w:qFormat /><w:rsid w:val="00A10FD9" /><w:pPr><w:keepNext /><w:keepLines /><w:spacing w:before="160" w:after="80" /><w:outlineLvl w:val="1" /></w:pPr><w:rPr><w:rFonts w:asciiTheme="majorHAnsi" w:eastAsiaTheme="majorEastAsia" w:hAnsiTheme="majorHAnsi" w:cstheme="majorBidi" /><w:color w:val="0F4761" w:themeColor="accent1" w:themeShade="BF" /><w:sz w:val="32" /><w:szCs w:val="32" /></w:rPr></w:style><w:style w:type="paragraph" w:styleId="Heading3"><w:name w:val="heading 3" /><w:basedOn w:val="Normal" /><w:next w:val="BodyText" /><w:link w:val="Heading3Char" /><w:uiPriority w:val="9" /><w:semiHidden /><w:unhideWhenUsed /><w:qFormat /><w:rsid w:val="00A10FD9" /><w:pPr><w:keepNext /><w:keepLines /><w:spacing w:before="160" w:after="80" /><w:outlineLvl w:val="2" /></w:pPr><w:rPr><w:rFonts w:eastAsiaTheme="majorEastAsia" w:cstheme="majorBidi" /><w:color w:val="0F4761" w:themeColor="accent1" w:themeShade="BF" /><w:sz w:val="28" /><w:szCs w:val="28" /></w:rPr></w:style><w:style w:type="paragraph" w:styleId="Heading4"><w:name w:val="heading 4" /><w:basedOn w:val="Normal" /><w:next w:val="BodyText" /><w:link w:val="Heading4Char" /><w:uiPriority w:val="9" /><w:semiHidden /><w:unhideWhenUsed /><w:qFormat /><w:rsid w:val="00A10FD9" /><w:pPr><w:keepNext /><w:keepLines /><w:spacing w:before="80" w:after="40" /><w:outlineLvl w:val="3" /></w:pPr><w:rPr><w:rFonts w:eastAsiaTheme="majorEastAsia" w:cstheme="majorBidi" /><w:i /><w:iCs /><w:color w:val="0F4761" w:themeColor="accent1" w:themeShade="BF" /></w:rPr></w:style><w:style w:type="paragraph" w:styleId="Heading5"><w:name w:val="heading 5" /><w:basedOn w:val="Normal" /><w:next w:val="BodyText" /><w:link w:val="Heading5Char" /><w:uiPriority w:val="9" /><w:semiHidden /><w:unhideWhenUsed /><w:qFormat /><w:rsid w:val="00A10FD9" /><w:pPr><w:keepNext /><w:keepLines /><w:spacing w:before="80" w:after="40" /><w:outlineLvl w:val="4" /></w:pPr><w:rPr><w:rFonts w:eastAsiaTheme="majorEastAsia" w:cstheme="majorBidi" /><w:color w:val="0F4761" w:themeColor="accent1" w:themeShade="BF" /></w:rPr></w:style><w:style w:type="paragraph" w:styleId="Heading6"><w:name w:val="heading 6" /><w:basedOn w:val="Normal" /><w:next w:val="BodyText" /><w:link w:val="Heading6Char" /><w:uiPriority w:val="9" /><w:semiHidden /><w:unhideWhenUsed /><w:qFormat /><w:rsid w:val="00A10FD9" /><w:pPr><w:keepNext /><w:keepLines /><w:spacing w:before="40" w:after="0" /><w:outlineLvl w:val="5" /></w:pPr><w:rPr><w:rFonts w:eastAsiaTheme="majorEastAsia" w:cstheme="majorBidi" /><w:i /><w:iCs /><w:color w:val="595959" w:themeColor="text1" w:themeTint="A6" /></w:rPr></w:style><w:style w:type="paragraph" w:styleId="Heading7"><w:name w:val="heading 7" /><w:basedOn w:val="Normal" /><w:next w:val="BodyText" /><w:link w:val="Heading7Char" /><w:uiPriority w:val="9" /><w:semiHidden /><w:unhideWhenUsed /><w:qFormat /><w:rsid w:val="00A10FD9" /><w:pPr><w:keepNext /><w:keepLines /><w:spacing w:before="40" w:after="0" /><w:outlineLvl w:val="6" /></w:pPr><w:rPr><w:rFonts w:eastAsiaTheme="majorEastAsia" w:cstheme="majorBidi" /><w:color w:val="595959" w:themeColor="text1" w:themeTint="A6" /></w:rPr></w:style><w:style w:type="paragraph" w:styleId="Heading8"><w:name w:val="heading 8" /><w:basedOn w:val="Normal" /><w:next w:val="BodyText" /><w:link w:val="Heading8Char" /><w:uiPriority w:val="9" /><w:semiHidden /><w:unhideWhenUsed /><w:qFormat /><w:rsid w:val="00A10FD9" /><w:pPr><w:keepNext /><w:keepLines /><w:spacing w:after="0" /><w:outlineLvl w:val="7" /></w:pPr><w:rPr><w:rFonts w:eastAsiaTheme="majorEastAsia" w:cstheme="majorBidi" /><w:i /><w:iCs /><w:color w:val="272727" w:themeColor="text1" w:themeTint="D8" /></w:rPr></w:style><w:style w:type="paragraph" w:styleId="Heading9"><w:name w:val="heading 9" /><w:basedOn w:val="Normal" /><w:next w:val="BodyText" /><w:link w:val="Heading9Char" /><w:uiPriority w:val="9" /><w:semiHidden /><w:unhideWhenUsed /><w:qFormat /><w:rsid w:val="00A10FD9" /><w:pPr><w:keepNext /><w:keepLines /><w:spacing w:after="0" /><w:outlineLvl w:val="8" /></w:pPr><w:rPr><w:rFonts w:eastAsiaTheme="majorEastAsia" w:cstheme="majorBidi" /><w:color w:val="272727" w:themeColor="text1" w:themeTint="D8" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="Heading1Char"><w:name w:val="Heading 1 Char" /><w:basedOn w:val="DefaultParagraphFont" /><w:link w:val="Heading1" /><w:uiPriority w:val="9" /><w:rsid w:val="00A10FD9" /><w:rPr><w:rFonts w:asciiTheme="majorHAnsi" w:eastAsiaTheme="majorEastAsia" w:hAnsiTheme="majorHAnsi" w:cstheme="majorBidi" /><w:color w:val="0F4761" w:themeColor="accent1" w:themeShade="BF" /><w:sz w:val="40" /><w:szCs w:val="40" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="Heading2Char"><w:name w:val="Heading 2 Char" /><w:basedOn w:val="DefaultParagraphFont" /><w:link w:val="Heading2" /><w:uiPriority w:val="9" /><w:semiHidden /><w:rsid w:val="00A10FD9" /><w:rPr><w:rFonts w:asciiTheme="majorHAnsi" w:eastAsiaTheme="majorEastAsia" w:hAnsiTheme="majorHAnsi" w:cstheme="majorBidi" /><w:color w:val="0F4761" w:themeColor="accent1" w:themeShade="BF" /><w:sz w:val="32" /><w:szCs w:val="32" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="Heading3Char"><w:name w:val="Heading 3 Char" /><w:basedOn w:val="DefaultParagraphFont" /><w:link w:val="Heading3" /><w:uiPriority w:val="9" /><w:semiHidden /><w:rsid w:val="00A10FD9" /><w:rPr><w:rFonts w:eastAsiaTheme="majorEastAsia" w:cstheme="majorBidi" /><w:color w:val="0F4761" w:themeColor="accent1" w:themeShade="BF" /><w:sz w:val="28" /><w:szCs w:val="28" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="Heading4Char"><w:name w:val="Heading 4 Char" /><w:basedOn w:val="DefaultParagraphFont" /><w:link w:val="Heading4" /><w:uiPriority w:val="9" /><w:semiHidden /><w:rsid w:val="00A10FD9" /><w:rPr><w:rFonts w:eastAsiaTheme="majorEastAsia" w:cstheme="majorBidi" /><w:i /><w:iCs /><w:color w:val="0F4761" w:themeColor="accent1" w:themeShade="BF" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="Heading5Char"><w:name w:val="Heading 5 Char" /><w:basedOn w:val="DefaultParagraphFont" /><w:link w:val="Heading5" /><w:uiPriority w:val="9" /><w:semiHidden /><w:rsid w:val="00A10FD9" /><w:rPr><w:rFonts w:eastAsiaTheme="majorEastAsia" w:cstheme="majorBidi" /><w:color w:val="0F4761" w:themeColor="accent1" w:themeShade="BF" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="Heading6Char"><w:name w:val="Heading 6 Char" /><w:basedOn w:val="DefaultParagraphFont" /><w:link w:val="Heading6" /><w:uiPriority w:val="9" /><w:semiHidden /><w:rsid w:val="00A10FD9" /><w:rPr><w:rFonts w:eastAsiaTheme="majorEastAsia" w:cstheme="majorBidi" /><w:i /><w:iCs /><w:color w:val="595959" w:themeColor="text1" w:themeTint="A6" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="Heading7Char"><w:name w:val="Heading 7 Char" /><w:basedOn w:val="DefaultParagraphFont" /><w:link w:val="Heading7" /><w:uiPriority w:val="9" /><w:semiHidden /><w:rsid w:val="00A10FD9" /><w:rPr><w:rFonts w:eastAsiaTheme="majorEastAsia" w:cstheme="majorBidi" /><w:color w:val="595959" w:themeColor="text1" w:themeTint="A6" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="Heading8Char"><w:name w:val="Heading 8 Char" /><w:basedOn w:val="DefaultParagraphFont" /><w:link w:val="Heading8" /><w:uiPriority w:val="9" /><w:semiHidden /><w:rsid w:val="00A10FD9" /><w:rPr><w:rFonts w:eastAsiaTheme="majorEastAsia" w:cstheme="majorBidi" /><w:i /><w:iCs /><w:color w:val="272727" w:themeColor="text1" w:themeTint="D8" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="Heading9Char"><w:name w:val="Heading 9 Char" /><w:basedOn w:val="DefaultParagraphFont" /><w:link w:val="Heading9" /><w:uiPriority w:val="9" /><w:semiHidden /><w:rsid w:val="00A10FD9" /><w:rPr><w:rFonts w:eastAsiaTheme="majorEastAsia" w:cstheme="majorBidi" /><w:color w:val="272727" w:themeColor="text1" w:themeTint="D8" /></w:rPr></w:style><w:style w:type="paragraph" w:styleId="BlockText"><w:name w:val="Block Text" /><w:basedOn w:val="BodyText" /><w:next w:val="BodyText" /><w:uiPriority w:val="9" /><w:unhideWhenUsed /><w:qFormat /><w:pPr><w:spacing w:before="100" w:after="100" /><w:ind w:firstLine="0" w:left="480" w:right="480" /></w:pPr></w:style><w:style w:type="paragraph" w:styleId="FootnoteText"><w:name w:val="Footnote Text" /><w:basedOn w:val="Normal" /><w:next w:val="FootnoteText" /><w:uiPriority w:val="9" /><w:unhideWhenUsed /><w:qFormat /></w:style><w:style w:type="paragraph" w:styleId="FootnoteBlockText"><w:name w:val="Footnote Block Text" /><w:basedOn w:val="FootnoteText" /><w:next w:val="FootnoteText" /><w:uiPriority w:val="9" /><w:unhideWhenUsed /><w:qFormat /><w:pPr><w:spacing w:before="100" w:after="100" /><w:ind w:firstLine="0" w:left="480" w:right="480" /></w:pPr></w:style><w:style w:type="character" w:default="1" w:styleId="DefaultParagraphFont"><w:name w:val="Default Paragraph Font" /><w:semiHidden /><w:unhideWhenUsed /></w:style><w:style w:type="table" w:default="1" w:styleId="Table"><w:name w:val="Table" /><w:basedOn w:val="TableNormal" /><w:qFormat /><w:tblPr><w:tblInd w:w="0" w:type="dxa" /><w:tblCellMar><w:top w:w="0" w:type="dxa" /><w:left w:w="108" w:type="dxa" /><w:bottom w:w="0" w:type="dxa" /><w:right w:w="108" w:type="dxa" /></w:tblCellMar></w:tblPr><w:tblStylePr w:type="firstRow"><w:tcPr><w:tcBorders><w:bottom w:val="single" /></w:tcBorders><w:vAlign w:val="bottom" /></w:tcPr></w:tblStylePr></w:style><w:style w:type="paragraph" w:customStyle="1" w:styleId="DefinitionTerm"><w:name w:val="Definition Term" /><w:basedOn w:val="Normal" /><w:next w:val="Definition" /><w:pPr><w:keepNext /><w:keepLines /><w:spacing w:after="0" /></w:pPr><w:rPr><w:b /></w:rPr></w:style><w:style w:type="paragraph" w:customStyle="1" w:styleId="Definition"><w:name w:val="Definition" /><w:basedOn w:val="Normal" /></w:style><w:style w:type="paragraph" w:styleId="Caption"><w:name w:val="Caption" /><w:basedOn w:val="Normal" /><w:link w:val="BodyTextChar" /><w:pPr><w:spacing w:before="0" w:after="120" /></w:pPr><w:rPr><w:i /></w:rPr></w:style><w:style w:type="paragraph" w:customStyle="1" w:styleId="TableCaption"><w:name w:val="Table Caption" /><w:basedOn w:val="Caption" /><w:pPr><w:keepNext /></w:pPr></w:style><w:style w:type="paragraph" w:customStyle="1" w:styleId="ImageCaption"><w:name w:val="Image Caption" /><w:basedOn w:val="Caption" /></w:style><w:style w:type="paragraph" w:customStyle="1" w:styleId="Figure"><w:name w:val="Figure" /><w:basedOn w:val="Normal" /></w:style><w:style w:type="paragraph" w:customStyle="1" w:styleId="CaptionedFigure"><w:name w:val="Captioned Figure" /><w:basedOn w:val="Figure" /><w:pPr><w:keepNext /></w:pPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="BodyTextChar"><w:name w:val="Body Text Char" /><w:basedOn w:val="DefaultParagraphFont" /><w:link w:val="BodyText" /></w:style><w:style w:type="character" w:customStyle="1" w:styleId="VerbatimChar"><w:name w:val="Verbatim Char" /><w:basedOn w:val="BodyTextChar" /><w:rPr><w:rFonts w:ascii="Consolas" w:hAnsi="Consolas" /><w:sz w:val="22" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="SectionNumber"><w:name w:val="Section Number" /><w:basedOn w:val="BodyTextChar" /></w:style><w:style w:type="character" w:styleId="FootnoteReference"><w:name w:val="Footnote Reference" /><w:basedOn w:val="BodyTextChar" /><w:rPr><w:vertAlign w:val="superscript" /></w:rPr></w:style><w:style w:type="character" w:styleId="Hyperlink"><w:name w:val="Hyperlink" /><w:basedOn w:val="BodyTextChar" /><w:rPr><w:color w:val="4F81BD" w:themeColor="accent1" /></w:rPr></w:style><w:style w:type="paragraph" w:styleId="TOCHeading"><w:name w:val="TOC Heading" /><w:basedOn w:val="Heading1" /><w:next w:val="BodyText" /><w:uiPriority w:val="39" /><w:unhideWhenUsed /><w:qFormat /><w:pPr><w:spacing w:before="240" w:line="259" w:lineRule="auto" /><w:outlineLvl w:val="9" /></w:pPr><w:rPr><w:rFonts w:asciiTheme="majorHAnsi" w:eastAsiaTheme="majorEastAsia" w:hAnsiTheme="majorHAnsi" w:cstheme="majorBidi" /><w:b w:val="0" /><w:bCs w:val="0" /><w:color w:val="365F91" w:themeColor="accent1" w:themeShade="BF" /></w:rPr></w:style><w:style w:type="paragraph" w:customStyle="1" w:styleId="SourceCode"><w:name w:val="Source Code" /><w:basedOn w:val="Normal" /><w:link w:val="VerbatimChar" /><w:pPr><w:wordWrap w:val="off" /></w:pPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="KeywordTok"><w:name w:val="KeywordTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:b /><w:color w:val="007020" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="DataTypeTok"><w:name w:val="DataTypeTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:color w:val="902000" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="DecValTok"><w:name w:val="DecValTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:color w:val="40a070" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="BaseNTok"><w:name w:val="BaseNTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:color w:val="40a070" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="FloatTok"><w:name w:val="FloatTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:color w:val="40a070" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="ConstantTok"><w:name w:val="ConstantTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:color w:val="880000" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="CharTok"><w:name w:val="CharTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:color w:val="4070a0" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="SpecialCharTok"><w:name w:val="SpecialCharTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:color w:val="4070a0" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="StringTok"><w:name w:val="StringTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:color w:val="4070a0" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="VerbatimStringTok"><w:name w:val="VerbatimStringTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:color w:val="4070a0" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="SpecialStringTok"><w:name w:val="SpecialStringTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:color w:val="bb6688" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="ImportTok"><w:name w:val="ImportTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:b /><w:color w:val="008000" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="CommentTok"><w:name w:val="CommentTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:i /><w:color w:val="60a0b0" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="DocumentationTok"><w:name w:val="DocumentationTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:i /><w:color w:val="ba2121" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="AnnotationTok"><w:name w:val="AnnotationTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:b /><w:i /><w:color w:val="60a0b0" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="CommentVarTok"><w:name w:val="CommentVarTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:b /><w:i /><w:color w:val="60a0b0" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="OtherTok"><w:name w:val="OtherTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:color w:val="007020" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="FunctionTok"><w:name w:val="FunctionTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:color w:val="06287e" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="VariableTok"><w:name w:val="VariableTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:color w:val="19177c" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="ControlFlowTok"><w:name w:val="ControlFlowTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:b /><w:color w:val="007020" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="OperatorTok"><w:name w:val="OperatorTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:color w:val="666666" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="BuiltInTok"><w:name w:val="BuiltInTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:color w:val="008000" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="ExtensionTok"><w:name w:val="ExtensionTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr /></w:style><w:style w:type="character" w:customStyle="1" w:styleId="PreprocessorTok"><w:name w:val="PreprocessorTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:color w:val="bc7a00" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="AttributeTok"><w:name w:val="AttributeTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:color w:val="7d9029" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="RegionMarkerTok"><w:name w:val="RegionMarkerTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr /></w:style><w:style w:type="character" w:customStyle="1" w:styleId="InformationTok"><w:name w:val="InformationTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:b /><w:i /><w:color w:val="60a0b0" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="WarningTok"><w:name w:val="WarningTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:b /><w:i /><w:color w:val="60a0b0" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="AlertTok"><w:name w:val="AlertTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:b /><w:color w:val="ff0000" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="ErrorTok"><w:name w:val="ErrorTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:b /><w:color w:val="ff0000" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="NormalTok"><w:name w:val="NormalTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr /></w:style></w:styles>`;
+
 // src/to-docx.ts
 var INDENT_STEP = 720;
 var BULLET_CHARS = ["\u2022", "\u25E6", "\u25AA", "\xB7"];
 var MONO_FONT2 = "Consolas";
 function createContext(loadImage2) {
-  return { loadImage: loadImage2, numbering: [], listSeq: 0, quoteDepth: 0 };
+  return { loadImage: loadImage2, numbering: [], listSeq: 0, quoteDepth: 0, firstPara: true };
 }
 function inlineCtx(ctx) {
   return { loadImage: ctx.loadImage };
@@ -19152,7 +19736,9 @@ function quoteProps(depth) {
   };
 }
 function para(children, ctx, extra = {}) {
-  return new Paragraph({ ...quoteProps(ctx.quoteDepth), ...extra, children });
+  const quote = quoteProps(ctx.quoteDepth);
+  const style = ctx.quoteDepth > 0 && !extra.style ? { style: "BlockText" } : {};
+  return new Paragraph({ ...style, ...quote, ...extra, children });
 }
 function listDefinition(ordered, start, ref) {
   const levels = Array.from({ length: 9 }, (_, i) => ({
@@ -19188,7 +19774,7 @@ async function renderItem(blocks, ctx, level, ref) {
   }
   for (const child2 of blocks) {
     if (!numbered && child2.type !== "list") {
-      const children2 = child2.type === "paragraph" ? await inlinesToRuns(child2.children, inlineCtx(ctx)) : await renderBlocksToRuns([child2], ctx);
+      const children2 = await blockToRuns(child2, ctx);
       out.push(para(children2, ctx, { numbering: { reference: ref, level } }));
       numbered = true;
       continue;
@@ -19197,21 +19783,15 @@ async function renderItem(blocks, ctx, level, ref) {
       out.push(...await renderList(child2, ctx, Math.min(level + 1, 8)));
       continue;
     }
-    const children = child2.type === "paragraph" ? await inlinesToRuns(child2.children, inlineCtx(ctx)) : await renderBlocksToRuns([child2], ctx);
+    const children = await blockToRuns(child2, ctx);
     out.push(para(children, ctx, { indent: { left: INDENT_STEP * (level + 1) } }));
   }
   return out;
 }
-async function renderBlocksToRuns(blocks, ctx) {
-  const runs = [];
-  for (const b of blocks) {
-    if (b.type === "paragraph") {
-      runs.push(...await inlinesToRuns(b.children, inlineCtx(ctx)));
-    } else if (b.type === "code") {
-      runs.push(...codeRuns(b.value));
-    }
-  }
-  return runs;
+async function blockToRuns(block2, ctx) {
+  if (block2.type === "paragraph") return inlinesToRuns(block2.children, inlineCtx(ctx));
+  if (block2.type === "code") return codeRuns(block2.value);
+  return [];
 }
 function codeRuns(value) {
   const lines = value.split("\n");
@@ -19228,29 +19808,61 @@ function rule() {
     children: []
   });
 }
+async function renderTable(block2, ctx) {
+  const rows = [];
+  const buildRow = async (cells, header) => {
+    const children = [];
+    for (const cell of cells) {
+      const runs = await inlinesToRuns(cell, { ...inlineCtx(ctx), bold: header || void 0 });
+      children.push(new TableCell({ children: [new Paragraph({ style: "Compact", children: runs })] }));
+    }
+    return new TableRow({ tableHeader: header, children });
+  };
+  rows.push(await buildRow(block2.head, true));
+  for (const row of block2.rows) rows.push(await buildRow(row, false));
+  return new Table({
+    style: "Table",
+    width: { size: 100, type: WidthType.PERCENTAGE },
+    rows
+  });
+}
 async function renderBlock(block2, ctx) {
   switch (block2.type) {
     case "heading": {
-      const level = `HEADING_${block2.level}`;
       const children = await inlinesToRuns(block2.children, inlineCtx(ctx));
-      return [para(children, ctx, { heading: HeadingLevel[level] })];
+      ctx.firstPara = true;
+      return [para(children, ctx, { style: `Heading${block2.level}` })];
     }
     case "paragraph": {
       const children = await inlinesToRuns(block2.children, inlineCtx(ctx));
-      return children.length ? [para(children, ctx)] : [];
+      if (!children.length) return [];
+      const style = ctx.quoteDepth > 0 ? "BlockText" : ctx.firstPara ? "FirstParagraph" : "BodyText";
+      ctx.firstPara = false;
+      return [para(children, ctx, { style })];
     }
-    case "list":
-      return renderList(block2, ctx, 0);
+    case "list": {
+      const list2 = await renderList(block2, ctx, 0);
+      ctx.firstPara = true;
+      return list2;
+    }
     case "quote": {
       ctx.quoteDepth += 1;
       const inner = await renderBlocks(block2.children, ctx);
       ctx.quoteDepth -= 1;
+      ctx.firstPara = true;
       return inner;
     }
     case "rule":
+      ctx.firstPara = true;
       return [rule()];
-    case "code":
-      return [para(codeRuns(block2.value), ctx)];
+    case "code": {
+      ctx.firstPara = true;
+      return [para(codeRuns(block2.value), ctx, { style: "SourceCode" })];
+    }
+    case "table": {
+      ctx.firstPara = true;
+      return [await renderTable(block2, ctx)];
+    }
     default:
       return [];
   }
@@ -19265,6 +19877,7 @@ async function renderBlocks(blocks, ctx) {
 async function buildDocument(ast, ctx) {
   const children = await renderBlocks(ast.children, ctx);
   return new File({
+    externalStyles: stylesXml,
     ...ctx.numbering.length ? { numbering: { config: ctx.numbering } } : {},
     sections: [{ properties: {}, children }]
   });

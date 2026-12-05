@@ -20,6 +20,7 @@
 | `src/to-docx.ts` | `src/Text/Pandoc/Writers/Docx/OpenXML.hs` | 块级元素分派（`blockToOpenXML'`）、段落属性推导（`getParaProps`）、列表项首块编号与续块缩进（`listItemToOpenXML`）、列表层级缩进 720 twips（`mkLvl`） |
 | `src/inline.ts` | `src/Text/Pandoc/Writers/Docx/OpenXML.hs` | 行内元素类型分派（`inlineToOpenXML'`）与行内样式叠加顺序 |
 | `src/image.ts` | `src/Text/Pandoc/Writers/Docx/OpenXML.hs` | 图片尺寸推导（`desiredSizeInPoints`） |
+| `src/assets/styles.xml.ts` | `data/docx/word/styles.xml`（pandoc 3.14 发布包） | **整份样式表数据资产**（81 个样式定义），原样收录、仅去掉元素间空白 |
 
 上述改编处均已在源码内以注释标注：
 
@@ -27,10 +28,19 @@
 // 改编自 pandoc src/Text/Pandoc/Writers/Docx/OpenXML.hs 的 <函数名>
 ```
 
+### 样式表数据资产（`src/assets/styles.xml.ts`）
+
+- **来源**：pandoc 3.14 的安装包内 `data/docx/word/styles.xml`（从 pandoc 实际生成的 .docx 中提取，27,078 字节 / 81 个 `w:style`）。
+- **处理**：只做了 `>\s+<` 的空白折叠，样式定义、styleId、顺序均未改动。
+- **用途**：作为生成文档的**基底样式表**（`Document({ externalStyles })`）。docx 库会按 `w:styleId` 去重并保留后者，因此同 id 的 pandoc 样式**覆盖** docx 默认样式，不会产生重复 styleId。
+- **许可**：随 pandoc 一并按 GPL-2.0-or-later 分发；版权行为 `Copyright (C) 2006-2024 John MacFarlane and contributors`。
+
 ### 未改编的部分
 
 `src/ast.ts`、`src/from-md.ts`、`src/index.ts`、`src/plugin.ts` 及全部测试为**独立实现**，
 依据 Markdown 语法与 OOXML（ECMA-376）公开规范编写，未参考 Pandoc 代码。
+
+> 注：`src/to-docx.ts` 的表格渲染（`renderTable`）改编自 `Table.hs` 的 `tableToOpenXML`（表头加粗、整表套 `Table` 样式）。
 
 ---
 
