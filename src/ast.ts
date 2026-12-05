@@ -1,0 +1,115 @@
+/**
+ * 中间表示（AST）：Markdown 块级 / 行内节点。
+ *
+ * 本文件为独立实现，未改编自 pandoc。
+ */
+
+/** 行内节点 */
+export interface TextNode {
+  type: 'text'
+  value: string
+}
+
+export interface StrongNode {
+  type: 'strong'
+  children: Inline[]
+}
+
+export interface EmphNode {
+  type: 'emph'
+  children: Inline[]
+}
+
+export interface DelNode {
+  type: 'del'
+  children: Inline[]
+}
+
+export interface CodeNode {
+  type: 'code'
+  value: string
+}
+
+export interface LinkNode {
+  type: 'link'
+  href: string
+  title?: string
+  children: Inline[]
+}
+
+export interface ImageNode {
+  type: 'image'
+  src: string
+  alt: string
+  title?: string
+  /** 期望宽度（像素，96dpi）；缺省按原图尺寸 */
+  width?: number
+  /** 期望高度（像素）；只给宽度时按原图比例算 */
+  height?: number
+}
+
+export interface BreakNode {
+  type: 'break'
+}
+
+export type Inline =
+  | TextNode
+  | StrongNode
+  | EmphNode
+  | DelNode
+  | CodeNode
+  | LinkNode
+  | ImageNode
+  | BreakNode
+
+/** 块级节点 */
+export interface HeadingBlock {
+  type: 'heading'
+  level: 1 | 2 | 3 | 4 | 5 | 6
+  children: Inline[]
+}
+
+export interface ParagraphBlock {
+  type: 'paragraph'
+  children: Inline[]
+}
+
+export interface ListItem {
+  children: Block[]
+}
+
+export interface ListBlock {
+  type: 'list'
+  ordered: boolean
+  /** 有序列表起始编号（无序列表恒为 1） */
+  start: number
+  items: ListItem[]
+}
+
+export interface QuoteBlock {
+  type: 'quote'
+  children: Block[]
+}
+
+export interface RuleBlock {
+  type: 'rule'
+}
+
+export interface CodeBlock {
+  type: 'code'
+  value: string
+  lang?: string
+}
+
+export type Block =
+  | HeadingBlock
+  | ParagraphBlock
+  | ListBlock
+  | QuoteBlock
+  | RuleBlock
+  | CodeBlock
+
+export interface MdDocument {
+  type: 'document'
+  children: Block[]
+}

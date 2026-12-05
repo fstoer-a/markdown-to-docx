@@ -1,0 +1,46 @@
+{
+  "name": "markdown-to-docx",
+  "version": "0.1.0",
+  "description": "Markdown → .docx converter, packaged as a 子皿 (zimin) plugin. GPL-2.0-or-later.",
+  "type": "module",
+  "main": "./dist/src/index.js",
+  "types": "./dist/src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/src/index.d.ts",
+      "default": "./dist/src/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "plugin.json",
+    "main.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node scripts/build-plugin.mjs",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "author": "fstoer",
+  "license": "GPL-2.0-or-later",
+  "keywords": [
+    "markdown",
+    "docx",
+    "ooxml",
+    "zimin-plugin"
+  ],
+  "dependencies": {
+    "docx": "^9.16.2",
+    "markdown-it": "^14.1.0"
+  },
+  "devDependencies": {
+    "@types/markdown-it": "^14.1.2",
+    "@types/node": "^22.10.5",
+    "esbuild": "^0.24.2",
+    "jszip": "^3.10.1",
+    "typescript": "^5.7.3",
+    "vitest": "^2.1.9"
+  }
+}
