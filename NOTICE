@@ -1,0 +1,63 @@
+markdown-to-docx
+Copyright (C) 2026 fstoer
+
+本文件按 GNU GPL v2 的惯例，单独记录版权与衍生来源声明；
+许可证全文见同目录的 LICENSE（标准 GPL-2.0 全文，未作修改）。
+
+======================================================================
+一、本项目
+======================================================================
+
+  markdown-to-docx —— Markdown 转 Word (.docx)，打包为子皿（zimin）插件
+  Copyright (C) 2026 fstoer
+  Licensed under the GNU General Public License, version 2 or later.
+
+======================================================================
+二、衍生来源：Pandoc
+======================================================================
+
+  本项目是 Pandoc 的 docx writer 的衍生作品（derivative work）。
+
+  Pandoc
+  Copyright (C) 2006-2026 John MacFarlane and contributors
+  Licensed under the GNU General Public License, version 2 or later.
+  源码：https://github.com/jgm/pandoc
+
+  改编点（逐处在源码内以注释标注）：
+
+    src/to-docx.ts   ← src/Text/Pandoc/Writers/Docx/OpenXML.hs
+                       （blockToOpenXML' 块分派、getParaProps、listItemToOpenXML、mkLvl）
+    src/inline.ts    ← src/Text/Pandoc/Writers/Docx/OpenXML.hs
+                       （inlineToOpenXML' 行内分派与样式叠加）
+    src/image.ts     ← src/Text/Pandoc/Writers/Docx/OpenXML.hs
+                       （desiredSizeInPoints 尺寸推导）
+    src/table.ts     ← src/Text/Pandoc/Writers/Docx/Table.hs
+                       （tableToOpenXML 列宽推导与表格结构）
+    src/assets/styles.xml.ts
+                     ← data/docx/word/styles.xml
+                       （Pandoc 3.14 的样式表数据资产，81 个样式）
+
+  未改编部分（独立实现，依据 Markdown 规范与 OOXML/ECMA-376 公开标准）：
+    src/ast.ts、src/from-md.ts、src/index.ts、src/plugin.ts、全部测试、脚注实现。
+
+======================================================================
+三、运行时依赖（均与 GPL-2.0-or-later 兼容）
+======================================================================
+
+  markdown-it           MIT
+  markdown-it-footnote  MIT
+  docx                  MIT
+  jszip                 MIT / GPL-3.0 双许可（按 MIT 使用）
+
+======================================================================
+四、源码可获得性（GPL-2.0 第 3 节）
+======================================================================
+
+  完整源码永久公开于：
+
+    https://github.com/fstoer-a/markdown-to-docx
+
+  任何获得含本插件的二进制（子皿安装包 / APK）的人，均有权从上述地址
+  获取对应版本的完整源码。历史版本见仓库的 Tags。
+
+  修改本项目时不得移除本文件与 LICENSE。

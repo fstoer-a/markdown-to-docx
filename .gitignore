@@ -1,4 +1,8 @@
-node_modules/
+﻿node_modules/
 dist/
 *.log
 .vitest/
+
+# 构建产物：main.js / main.cjs 由 scripts/build-plugin.mjs 生成，不入库
+main.js
+main.cjs
