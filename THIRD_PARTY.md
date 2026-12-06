@@ -44,6 +44,9 @@
 > 注：表格渲染已独立成 `src/table.ts`（列宽 + 对齐），改编自 `Table.hs` 的 `tableToOpenXML`；
 > `src/from-md.ts` 的脚注 token 处理与 `src/to-docx.ts` 的脚注编号（按正文首次引用顺序从 1 递增）为**独立实现**，
 > 只使用了 docx 的 `FootnoteReferenceRun` 与 `footnotes` 选项，未翻译 pandoc 的脚注代码。
+>
+> `src/math.ts`（MathML → OMML）与 `src/md-math.ts`（`$…$` / `$$…$$` 语法）同为**独立实现**：
+> 只用 KaTeX 产出的 MathML 与 docx 的 Math* API，未使用 Pandoc 的 `TeX/Reader.hs`（其公式是完整 LaTeX 解析器，非数据资产）。
 
 ---
 
@@ -52,6 +55,8 @@
 | 依赖 | 许可 | 用途 |
 |---|---|---|
 | markdown-it | MIT | Markdown 解析（提供 token 流） |
+| markdown-it-footnote | MIT | 脚注 token（`footnote_ref` / `footnote_block`） |
+| katex | MIT | TeX → MathML（`output: 'mathml'`）；MathML → OMML 的映射由本项目自写 |
 | docx | MIT | 生成 OOXML（.docx）包 |
 | jszip（docx 的间接依赖） | MIT / GPL-3.0 双许可（按 MIT 使用） | zip 打包 |
 

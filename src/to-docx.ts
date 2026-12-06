@@ -29,6 +29,7 @@ import { inlinesToRuns, type InlineContext } from './inline.js'
 import type { ImageLoader } from './image.js'
 import { stylesXml } from './assets/styles.xml.js'
 import { renderTable, PAGE_CONTENT_WIDTH } from './table.js'
+import { createMath } from './math.js'
 
 /** 列表缩进单位：Word 里一级 = 720 twips（0.5 英寸），与 pandoc 的 mkLvl 一致 */
 const INDENT_STEP = 720
@@ -213,6 +214,11 @@ export async function renderBlock(block: Block, ctx: RenderContext): Promise<Fil
     case 'code': {
       ctx.firstPara = true
       return [para(codeRuns(block.value), ctx, { style: 'SourceCode' })]
+    }
+    case 'mathBlock': {
+      // 块级公式：独立段落 + 居中（docx 9.16.2 无 m:oMathPara 支持，按规格退化）
+      ctx.firstPara = true
+      return [para([createMath(block.value, true)], ctx, { alignment: AlignmentType.CENTER })]
     }
     case 'table': {
       ctx.firstPara = true

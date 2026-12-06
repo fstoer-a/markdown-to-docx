@@ -14,6 +14,7 @@ import {
 } from 'docx'
 import type { Inline } from './ast.js'
 import type { ImageLoader } from './image.js'
+import { createMath } from './math.js'
 
 export interface InlineContext {
   loadImage: ImageLoader
@@ -87,6 +88,9 @@ export async function inlineToRuns(
         }),
       ]
     }
+    case 'mathInline':
+      // 行内公式：KaTeX → MathML → OMML，失败时降级为原始 TeX
+      return [createMath(node.value)]
     case 'footnoteRef':
       // 脚注引用：id 已在 from-md 里按正文出现顺序重编号（从 1 开始）
       return [new FootnoteReferenceRun(node.id)]

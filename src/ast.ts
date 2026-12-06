@@ -58,6 +58,12 @@ export interface FootnoteRefNode {
   id: number
 }
 
+/** 行内公式：value 是原始 LaTeX */
+export interface MathInlineNode {
+  type: 'mathInline'
+  value: string
+}
+
 export type Inline =
   | TextNode
   | StrongNode
@@ -68,6 +74,7 @@ export type Inline =
   | ImageNode
   | BreakNode
   | FootnoteRefNode
+  | MathInlineNode
 
 /** 列对齐（null = Markdown 分隔行没指定） */
 export type ColumnAlign = 'left' | 'center' | 'right' | null
@@ -111,6 +118,12 @@ export interface CodeBlock {
   lang?: string
 }
 
+/** 块级公式：value 是原始 LaTeX */
+export interface MathBlock {
+  type: 'mathBlock'
+  value: string
+}
+
 /** 表格：表头行 + 数据行，单元格是行内节点数组 */
 export interface TableBlock {
   type: 'table'
@@ -133,6 +146,7 @@ export type Block =
   | QuoteBlock
   | RuleBlock
   | CodeBlock
+  | MathBlock
   | TableBlock
 
 export interface MdDocument {

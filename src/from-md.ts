@@ -6,6 +6,7 @@
  */
 import MarkdownIt from 'markdown-it'
 import footnotePlugin from 'markdown-it-footnote'
+import { mathPlugin } from './md-math.js'
 import type Token from 'markdown-it/lib/token.mjs'
 import type {
   Block,
@@ -103,6 +104,10 @@ function parseRange(
         nodes.push({ type: 'image', src, alt, title, ...size })
         break
       }
+      case 'math_inline': {
+        nodes.push({ type: 'mathInline', value: t.content })
+        break
+      }
       case 'footnote_ref': {
         const mdId = Number((t.meta as { id?: number } | null)?.id ?? -1)
         nodes.push({ type: 'footnoteRef', id: footnoteSeq(mdId, state) })
@@ -142,7 +147,9 @@ function parseImageSize(title?: string): { width?: number; height?: number } {
 
 /** markdown-it token 流 → 块级 AST */
 export function fromMarkdown(md: string): MdDocument {
-  const parser = new MarkdownIt({ html: false, linkify: false, breaks: false }).use(footnotePlugin)
+  const parser = new MarkdownIt({ html: false, linkify: false, breaks: false })
+    .use(footnotePlugin)
+    .use(mathPlugin)
   const tokens = parser.parse(md, {})
   const cursor = { i: 0 }
   const state = createFootnoteState()
@@ -240,6 +247,12 @@ export function fromMarkdown(md: string): MdDocument {
         while (aligns.length < head.length) aligns.push(null)
         const table: TableBlock = { type: 'table', head, rows, aligns }
         out.push(table)
+        continue
+      }
+
+      if (t.type === 'math_block') {
+        cursor.i++
+        out.push({ type: 'mathBlock', value: t.content.trim() })
         continue
       }
 
