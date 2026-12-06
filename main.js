@@ -243,7 +243,7 @@ function _asyncToGenerator(n) {
     });
   };
 }
-var __commonJSMin, BaseXmlComponent, isXmlComponent, elementOf, EMPTY_OBJECT, addChild, XmlComponent, IgnoreIfEmptyXmlComponent, XmlAttributeComponent, NextAttributeComponent, Attributes, _excluded$4, PREDEFINED_ENTITIES, ENTITY_REFERENCE, decodeEntities, isWhitespace, DECLARATION_ATTRIBUTE, parseDeclarationAttributes, parseXml, parseStartTag, ESCAPES, escapeAll, escapeText2, escapeValue, writeText, write, stringifyXmlable, stringifyAttributes, stringifyNode, stringifyElement, convertToXmlComponent, ImportedXmlComponentAttributes, ImportedXmlComponent, ImportedRootElementAttributes, InitializableXmlComponent, decimalNumber, unsignedDecimalNumber, hexBinary, uCharHexNumber, universalMeasureValue, TWIPS_PER_UNIT, universalMeasureToTwips, positiveUniversalMeasureValue, hexColorValue, signedTwipsMeasureValue, hpsMeasureValue, twipsMeasureValue, percentageValue, measurementOrPercentValue, eighthPointMeasureValue, pointMeasureValue, dateTimeValue, OnOffElement, HpsMeasureElement, EmptyElement, StringValueElement, createStringElement, NumberValueElement, StringContainer, BuilderElement, AlignmentType, createAlignment, COLOR_OOXML_NAMES, OFFICE_COLORS, OFFICE_SYSTEM_COLORS, rgbColorValue, themeColorValues, createRgbColor, createColor, createColorScheme, THEME_COLOR_NAMES, THEME_COLOR_SUGGESTIONS, changeValue, themeColorChange, toHsl, toHex, applyChange, hexByte, checkColor, colorValues, OFFICE_THEME_COLORS, ColorAttributeComponent, ColorElement, createColorElement, COLOR_ATTRIBUTES, createBorderElement, BorderStyle, Border, ThematicBreak, createIndent, createBreak, FieldCharacterType, createFieldChar, createBegin, dirtyWithoutPageNumbers, BeginDirtyWithoutPageNumbers, createBeginDirtyWithoutPageNumbers, isDirtyWithoutPageNumbers, createSeparate, createEnd, SpaceType, TextAttributes, Page, NumberOfPages, NumberOfPagesSection, CurrentSection, createShading, ShadingType, ChangeAttributes, DeletionTrackChange, InsertionTrackChange, createEastAsianLayout, EmphasisMarkType, createEmphasisMark, urlAlphabet, customAlphabet, nanoid, paddedWords, bytesOfWords, rotateLeft, rotateRight, SHA1_INITIAL_HASH, SHA1_ROUND_CONSTANTS, sha1Schedule, sha1, SHA256_ROUND_CONSTANTS, SHA256_INITIAL_HASH, sha256Schedule, sha256, convertInchesToTwip, uniqueNumericIdCreator, abstractNumUniqueNumericIdGen, concreteNumUniqueNumericIdGen, docPropertiesUniqueNumericIdGen, docPropertiesUniqueNumericId, bookmarkUniqueNumericIdGen, bookmarkUniqueNumericId, fitTextUniqueNumericIdGen, fitTextUniqueNumericId, uniqueId, hashedId, generateUuidPart, uniqueUuid, encodeUtf8, createFitText, CharacterSpacing, Color, Highlight, createLanguageComponent, createRunFonts, createVerticalAlignRun, createSuperScript, createSubScript, UnderlineType, createUnderline, RunProperties, ParagraphRunProperties, RunPropertiesChange, Text, PageNumber, pageNumberFieldOf, Run, TextRun, HorizontalPositionRelativeFrom, VerticalPositionRelativeFrom, createSimplePos, createAlign, createPositionOffset, createHorizontalPosition, createVerticalPosition, ExtentsAttributes, Extents, OffsetAttributes, Offset, FormAttributes, Form, createNoFill, createSolidRgbColor, createSchemeColor, createSolidFill$1, LineCap, CompoundLine, PenAlignment, createOutline, AdjustmentValues, PresetGeometryAttributes, PresetGeometry, ShapePropertiesAttributes, ShapeProperties, createBodyProperties, createNonVisualShapeProperties, createTextBoxContent, createWpsTextBox, createWpsShape, GraphicDataAttributes, createSvgBlip, createExtention, createExtentionList, createBlip, SourceRectangleAttributes, cropValue, SourceRectangle, FillRectangle, Stretch, BlipFill, PicLocksAttributes, PicLocks, ChildNonVisualProperties, NonVisualPropertiesAttributes, NonVisualProperties, NonVisualPicProperties, PicAttributes, Pic, createGroupTransform, createNonVisualGroupProperties, createWpgGroup, GraphicData, GraphicAttributes, Graphic, TextWrappingType, TextWrappingSide, createWrapNone, createWrapSquare, WRAP_POLYGON_SIZE, createPoint, createWrapPolygon, createPolygonWrap, createWrapTight, createWrapThrough, createWrapTopAndBottom, TargetModeType, createRelationship, createHyperlinkClick, DECORATIVE_EXTENSION_URI, createDecorativeExtensionList, DrawingLink, DocProperties, createEffectExtent, MAX_EXTENT, EMUS_PER_PIXEL$1, checkExtent, createExtent, GraphicFrameLockAttributes, GraphicFrameLocks, createGraphicFrameProperties, AnchorAttributes, Anchor, createInline, Drawing, convertDataURIToBinary, standardizeData, SIGNATURES, imageTypeOf, createImageData, createRegularImageData, createDeletion, ImageRun, LARGEST_ROMAN, LARGEST_LETTERS, ROMAN, roman, letters, ordinal, numberWriterOf, PLAIN_FORMATS, CASE_FORMATS, isNumberPicture, inNumberPicture, inCapitals, numberFieldOf, prefixesPageNumbers, resultFrom, placeIn, fillFields, sectionPropertiesIn, endsSection, partPageCountsOf, fillBodyFields, fillPartFields, fillSequenceFields, FieldInstruction, StructuredDocumentTagContent, beginOf, writtenTables, HeadingBookmarkIds, nameOf$4, childrenOf$1, childOf$2, attributeOf, numberAttributeOf, BLOCK_CONTAINERS, blocksOf, TEXT_CONTAINERS, textOfRunContent, textOf$1, bookmarkMarksOf, bookmarksOf, paragraphDetailsOf, stylesOf, parseRange, isWithin, headingLevelOf, styleOutlineLevelOf, headingLevels, outlineLevelOf, levelIn, titleRunsOf, numberRunsOf, numberTabStopOf, entryStyleOf, contentOf, bookmark, fillTablesOfContents, IDENTIFIER, sequenceOf, sequenceFieldOf, isSequenceField, identifiersIn, identifiersInCommentsOf, sequenceNumbering, nameOf$3, textElement, FORMATTED, estimates, fillSequenceNumbers, fillPageNumbers, fillPartPageNumbers, RelationshipsAttributes, Relationships, CommentAttributes, RootCommentsAttributes, Comment, commentIdToParaId, Comments, CommentsExtendedAttributes, CommentExAttributes, CommentEx, CommentsExtended, CommentIdAttributes, CommentId, CommentsIdsAttributes, CommentsIds, EndnoteReference, Tab, PageBreakBefore, LineRuleType, createSpacing, createParagraphStyle, TabStopType, createTabStopItem, createTabStop, NumberProperties, IndentLevel, NumberId, FileChild, HyperlinkAttributes, ConcreteHyperlink, InternalHyperlink, ExternalHyperlink, BookmarkStartAttributes, BookmarkEndAttributes, Bookmark, BookmarkStart, BookmarkEnd, createOutlineLevel, PageReferenceFieldInstruction, PageReference, MAX_ANCHOR_LENGTH, externalHyperlinkTarget, listKey, createFontRelationship, createFont, createEmbeddedFont, createFontTable, FACES, FontWrapper, createWordWrap, createFrameProperties, currentRestartedLists, restartedListIds, RIGHT_TO_LEFT_ALIGNMENTS, ParagraphProperties, ParagraphPropertiesChange, Paragraph, VerticalAlignTable, VerticalAlignSection, createVerticalAlign, createColumns, createDocumentGrid, HeaderFooterReferenceType, HeaderFooterType, createHeaderFooterReference, createLineNumberType, createNoteProperties, createFootnoteProperties, createEndnoteProperties, PageBordersAttributes, PageBorders, createPageMargin, PageNumberSeparator, createPageNumberType, PageOrientation, createPageSize, PageTextDirectionAttributes, PageTextDirection, createSectionType, sectionMarginDefaults, sectionPageSizeDefaults, SectionProperties, SectionPropertiesChange, Body, WidthType, createTableWidthElement, DEFAULT_AVAILABLE_WIDTH, columnSpanOf, resolvePreferredWidth, resolveTableWidth, countGridColumns, resolveColumnWidths, createGridCol, TableGrid, TableGridChangeAttributes, TableGridChange, InsertedTableRow, DeletedTableRow, InsertedTableCell, DeletedTableCell, CellMergeAttributes, CellMerge, buildMarginChildren, createTableCellMargin, createCellMargin, TableCellBorders, GridSpanAttributes, GridSpan, VerticalMergeType, VerticalMergeAttributes, VerticalMerge, TDirectionAttributes, TDirection, TableCellProperties, TableCellPropertiesChange, TableCell, createOnOffOnlyElement, CellSpacingType, createTableCellSpacing, NONE_BORDER, DEFAULT_BORDER, TableBorders, RelativeHorizontalPosition, RelativeVerticalPosition, createTableFloatProperties, createTableLayout, createTableLook, createTableOverlap, INLINE_ALIGNMENTS, TableProperties, TablePropertiesChange, createTableRowHeight, TableRowProperties, TableRowPropertiesChange, childrenOf, nameOf$2, withKeepNext, TableRow, Table, AppPropertiesAttributes, AppProperties, ContentTypeAttributes, createDefault, createOverride, ContentTypes, DocumentAttributeNamespaces, DocumentAttributes, CoreProperties, TimestampElementProperties, TimestampElement, CustomPropertiesAttributes, CustomPropertyAttributes, CustomProperty, CustomPropertyValue, CustomProperties, createSourcesProperties, EVENT_ELEMENTS, createMacroEvents, DocumentBackground, Document, DocumentWrapper, ContinuationSeperator, ContinuationSeperatorRun, Seperator, SeperatorRun, FirstNoteParagraph, EndnoteAttributes, EndnoteRefRun, EndnoteType, Endnote, EndnotesAttributes, Endnotes, EndnotesWrapper, FooterAttributes, Footer$1, FooterWrapper, FootnoteAttributes, FootnoteRef, FootnoteRefRun, FootnoteType, Footnote, FootnotesAttributes, FootNotes, FootnotesWrapper, HeaderAttributes, Header$1, HeaderWrapper, sequentialMediaPaths, Media, LevelFormat, LevelAttributes, NumberFormat$1, LevelText, levelAlignment, LevelJc, Suffix, IsLegalNumberingStyle, LevelBase, Level, MultiLevelType, AbstractNumberingAttributes, AbstractNumbering, AbstractNumId, NumAttributes, ConcreteNumbering, LevelOverrideAttributes, LevelOverride, StartOverrideAttributes, StartOverride, Numbering, PackageParts, createCompatibilitySetting, Compatibility, PROTECTION_PASSWORD_SPIN_COUNT, MAX_PASSWORD_LENGTH, INITIAL_CODES, ENCRYPTION_MATRIX, rotateLeft15, legacyPasswordKey, hashProtectionPassword, randomSalt, DocumentProtectionAttributes, toBase64, DocumentProtection, SettingsAttributes, Settings, ComponentAttributes, Name, UiPriority, StyleAttributes, Style, StyleForParagraph, StyleForCharacter, HeadingStyle, TitleStyle, Heading1Style, Heading2Style, Heading3Style, Heading4Style, Heading5Style, Heading6Style, StrongStyle, ListParagraph, CaptionStyle, BibliographyStyle, tableOfContentsStyles, isDefaultTableOfContentsStyle, TableOfContentsStyle, FootnoteText, FootnoteReferenceStyle, FootnoteTextChar, EndnoteText, EndnoteReferenceStyle, EndnoteTextChar, HyperlinkStyle, LineNumberStyle, NormalTableStyle, nameOf$1, attributesOf, styleIdOf, styleNameOf, isParagraphStyle, isDefaultParagraphStyle, markedAsDefault, Styles, ParagraphPropertiesDefaults, RunPropertiesDefaults, DocumentDefaults, ExternalStylesFactory, tableOfContentsLevelIndentOf, createTableOfContentsStyles, createDefaultStyles, DefaultStylesFactory, OFFICE_FONTS, OFFICE_SCRIPT_FONTS, createTextFont, themeLatinFont, themeScriptFonts, createFontCollection, createFontScheme, createStyleColor, createSolidFill, createGradientFill, createLine, createEffectStyle, createShadow, createFormatScheme, Theme, relationshipsPathOf, sourceOfRelationships, folderOf, resolveTarget, relativeTarget, isSamePart, u8, u16, i32, fleb, fdeb, clim, freb, _a2, fl, revfl, _b, fd, revfd, rev, x, i, hMap, flt, i, i, i, i, fdt, i, flm, flrm, fdm, fdrm, max, bits, bits16, shft, slc, ec, err, inflt, wbits, wbits16, hTree, ln, lc, clen, wfblk, wblk, deo, et, dflt, crct, crc, dopt, mrg, b2, b4, b8, wbytes, fltn, te, td, dutf8, slzh, zh, z64hs, exfl, wzh, wzf, bytesOf$2, zipFiles, MAX_DEFLATE_RATIO, wrongSize, unzipFiles, binaryStringOf, unsupported, OUTPUTS, zipOutput, COLOR_NAMES, DEFAULT_SYSTEM_COLORS, THEME_TYPES, localName$1, childElements, child, attribute2, decode$1, relatedPart, themePathOf, colorValue, readColors, readThemeColorValues, COMPOUND_FILE_SIGNATURE, File, obfuscatedStartOffset, obfuscatedEndOffset, guidSize, obfuscate, Formatter, TAG$2, ID$2, createBookmarkNumbering, TAG$1, ID$1, createDrawingNumbering, TAG, ID, createFitTextNumbering, PLACEHOLDER, replacePlaceholders, findPlaceholders, ImageReplacer, NumberingReplacer, formatter$4, xmlifyPart, xmlifyPackagePart, xmlifyPackageParts, _excluded, Compiler, import_events, Stream, PrettifyType, convertPrettifyType, mimeTypeOf, Packer, bookmarkIdOf, findBookmarkIds, renumberBookmarksAvoiding, formatter$3, decodeUtf8, toJson, createTextElementContents, patchSpaceAttribute, getFirstLevelElements, checkPlaceholderDelimiters, appendContentType, appendContentTypeOverride, removeContentTypeOverride, getIdFromRelationshipId, getNextRelationshipIndex, appendRelationship, createRelationshipFile, CORE_PROPERTIES_RELATIONSHIP_TYPE, CORE_PROPERTIES_CONTENT_TYPE, PACKAGE_RELATIONSHIPS_PATH, CORE_PROPERTIES_PATH, NAMESPACES, ELEMENTS, textOf, localName, prefixOf, decode3, readPart, corePropertiesPathOf, patchCoreProperties, DRAWINGS, ID_ELEMENTS, REFERENCE_ELEMENTS, idOf$1, findDrawingIds, ownIdsOf, renumberDrawingsAvoiding, PatchType, DRAWING_PROPERTIES, findDrawings, altTextOf, CONTENT_TYPES$1, relationshipsIn, RELATIONSHIPS_NAMESPACE, relationshipPrefixesIn, relationshipIdsIn, contentsOf, createTemplatePackage, patchDrawings, fitTextIdOf, findFitTextIds, renumberFitTextAvoiding, isStream, isZipArchive, isBlob, readStream, bytesOf$1, loadZip, formatter$2, DOCUMENT_PATH$1, FOOTNOTES, ENDNOTES, formatElement$1, findIds, withMark, patchNotesOfKind, patchNotes, formatter$1, DOCUMENT_PATH, NUMBERING_PATH, NUMBERING_CONTENT_TYPE, NUMBERING_RELATIONSHIP, BULLET_REFERENCE, BULLET_NUM_ID, formatElement, highestOf, patchNumbering, PARSED, DOCUMENT, IMPORT, ZIP, readPackage, readImportedDocuments, rootOf, fillTemplatePageNumbers, RUN_CONTAINERS, runsIn, elementAtPath, renderParagraphNode, renderRunNode, buildNodePath, TokenNotFoundError, findRunElementPathWithToken, splitRunElement, ReplaceMode, replaceTokenInParagraphElement, patchTextElement, elementsToWrapper, traverse, findLocationOfText, SPLIT_TOKEN, replacer, formatChildren, replaceOccurrenceInParagraph, propertiesOfContentControl, isShowingPlaceholder, runPropertiesOfContentControl, PLAIN_TEXT_RUN_CONTENT, isPlainText, fillContentControl, NOT_IN_TRACKED_CHANGES, NOT_IN_CONTAINER, liftOutOfContainers, withRunPropertiesOnRuns, withRunProperties, RUN_PROPERTY_ORDER, runPropertyRank, childElementsOf, highestIdIn, isInsideElementAtPath, withoutNestedParagraphs, goToElementFromPath, goToParentElementFromPath, getLastElementIndexFromPath, formatter, STYLES_PATH, REFERENCES, idOf, nameOf, childOf$1, sizeIn, normalSizeOf, formatDefaultStyles, patchStyles, EMPTY, patchTableRows, findRowsToRepeat, rowHolding, isInside, hasRows, fieldsIn, copyOf, ATTRIBUTES_TO_REMOVE, ELEMENTS_TO_REMOVE, withoutIds, isUtf16, readThemeColors, findSpacedPlaceholder, trimInText, paragraphsIn, trimInParagraph, trimPlaceholders, shapeTypeIdOf, findShapeTypeIds, removeShapeTypesIn, assertValidPatch, imageReplacer, UTF16LE, UTF16BE, PATCHED_PART_ROOTS, compareByteArrays, patchDocument, isSearched, patchDetector, escapeRegExp, placeholderPattern;
+var __commonJSMin, BaseXmlComponent, isXmlComponent, elementOf, EMPTY_OBJECT, addChild, XmlComponent, IgnoreIfEmptyXmlComponent, XmlAttributeComponent, NextAttributeComponent, Attributes, _excluded$4, PREDEFINED_ENTITIES, ENTITY_REFERENCE, decodeEntities, isWhitespace, DECLARATION_ATTRIBUTE, parseDeclarationAttributes, parseXml, parseStartTag, ESCAPES, escapeAll, escapeText2, escapeValue, writeText, write, stringifyXmlable, stringifyAttributes, stringifyNode, stringifyElement, convertToXmlComponent, ImportedXmlComponentAttributes, ImportedXmlComponent, ImportedRootElementAttributes, InitializableXmlComponent, decimalNumber, unsignedDecimalNumber, hexBinary, uCharHexNumber, universalMeasureValue, TWIPS_PER_UNIT, universalMeasureToTwips, positiveUniversalMeasureValue, hexColorValue, signedTwipsMeasureValue, hpsMeasureValue, twipsMeasureValue, percentageValue, measurementOrPercentValue, eighthPointMeasureValue, pointMeasureValue, dateTimeValue, OnOffElement, HpsMeasureElement, EmptyElement, StringValueElement, createStringElement, NumberValueElement, StringContainer, BuilderElement, AlignmentType, createAlignment, COLOR_OOXML_NAMES, OFFICE_COLORS, OFFICE_SYSTEM_COLORS, rgbColorValue, themeColorValues, createRgbColor, createColor, createColorScheme, THEME_COLOR_NAMES, THEME_COLOR_SUGGESTIONS, changeValue, themeColorChange, toHsl, toHex, applyChange, hexByte, checkColor, colorValues, OFFICE_THEME_COLORS, ColorAttributeComponent, ColorElement, createColorElement, COLOR_ATTRIBUTES, createBorderElement, BorderStyle, Border, ThematicBreak, createIndent, createBreak, FieldCharacterType, createFieldChar, createBegin, dirtyWithoutPageNumbers, BeginDirtyWithoutPageNumbers, createBeginDirtyWithoutPageNumbers, isDirtyWithoutPageNumbers, createSeparate, createEnd, SpaceType, TextAttributes, Page, NumberOfPages, NumberOfPagesSection, CurrentSection, createShading, ShadingType, ChangeAttributes, DeletionTrackChange, InsertionTrackChange, createEastAsianLayout, EmphasisMarkType, createEmphasisMark, urlAlphabet, customAlphabet, nanoid, paddedWords, bytesOfWords, rotateLeft, rotateRight, SHA1_INITIAL_HASH, SHA1_ROUND_CONSTANTS, sha1Schedule, sha1, SHA256_ROUND_CONSTANTS, SHA256_INITIAL_HASH, sha256Schedule, sha256, convertInchesToTwip, uniqueNumericIdCreator, abstractNumUniqueNumericIdGen, concreteNumUniqueNumericIdGen, docPropertiesUniqueNumericIdGen, docPropertiesUniqueNumericId, bookmarkUniqueNumericIdGen, bookmarkUniqueNumericId, fitTextUniqueNumericIdGen, fitTextUniqueNumericId, uniqueId, hashedId, generateUuidPart, uniqueUuid, encodeUtf8, createFitText, CharacterSpacing, Color, Highlight, createLanguageComponent, createRunFonts, createVerticalAlignRun, createSuperScript, createSubScript, UnderlineType, createUnderline, RunProperties, ParagraphRunProperties, RunPropertiesChange, Text, PageNumber, pageNumberFieldOf, Run, TextRun, HorizontalPositionRelativeFrom, VerticalPositionRelativeFrom, createSimplePos, createAlign, createPositionOffset, createHorizontalPosition, createVerticalPosition, ExtentsAttributes, Extents, OffsetAttributes, Offset, FormAttributes, Form, createNoFill, createSolidRgbColor, createSchemeColor, createSolidFill$1, LineCap, CompoundLine, PenAlignment, createOutline, AdjustmentValues, PresetGeometryAttributes, PresetGeometry, ShapePropertiesAttributes, ShapeProperties, createBodyProperties, createNonVisualShapeProperties, createTextBoxContent, createWpsTextBox, createWpsShape, GraphicDataAttributes, createSvgBlip, createExtention, createExtentionList, createBlip, SourceRectangleAttributes, cropValue, SourceRectangle, FillRectangle, Stretch, BlipFill, PicLocksAttributes, PicLocks, ChildNonVisualProperties, NonVisualPropertiesAttributes, NonVisualProperties, NonVisualPicProperties, PicAttributes, Pic, createGroupTransform, createNonVisualGroupProperties, createWpgGroup, GraphicData, GraphicAttributes, Graphic, TextWrappingType, TextWrappingSide, createWrapNone, createWrapSquare, WRAP_POLYGON_SIZE, createPoint, createWrapPolygon, createPolygonWrap, createWrapTight, createWrapThrough, createWrapTopAndBottom, TargetModeType, createRelationship, createHyperlinkClick, DECORATIVE_EXTENSION_URI, createDecorativeExtensionList, DrawingLink, DocProperties, createEffectExtent, MAX_EXTENT, EMUS_PER_PIXEL$1, checkExtent, createExtent, GraphicFrameLockAttributes, GraphicFrameLocks, createGraphicFrameProperties, AnchorAttributes, Anchor, createInline, Drawing, convertDataURIToBinary, standardizeData, SIGNATURES, imageTypeOf, createImageData, createRegularImageData, createDeletion, ImageRun, LARGEST_ROMAN, LARGEST_LETTERS, ROMAN, roman, letters, ordinal, numberWriterOf, PLAIN_FORMATS, CASE_FORMATS, isNumberPicture, inNumberPicture, inCapitals, numberFieldOf, prefixesPageNumbers, resultFrom, placeIn, fillFields, sectionPropertiesIn, endsSection, partPageCountsOf, fillBodyFields, fillPartFields, fillSequenceFields, FieldInstruction, StructuredDocumentTagContent, beginOf, writtenTables, HeadingBookmarkIds, nameOf$4, childrenOf$1, childOf$2, attributeOf, numberAttributeOf, BLOCK_CONTAINERS, blocksOf, TEXT_CONTAINERS, textOfRunContent, textOf$1, bookmarkMarksOf, bookmarksOf, paragraphDetailsOf, stylesOf, parseRange2, isWithin, headingLevelOf, styleOutlineLevelOf, headingLevels, outlineLevelOf, levelIn, titleRunsOf, numberRunsOf, numberTabStopOf, entryStyleOf, contentOf, bookmark, fillTablesOfContents, IDENTIFIER, sequenceOf, sequenceFieldOf, isSequenceField, identifiersIn, identifiersInCommentsOf, sequenceNumbering, nameOf$3, textElement, FORMATTED, estimates, fillSequenceNumbers, fillPageNumbers, fillPartPageNumbers, RelationshipsAttributes, Relationships, CommentAttributes, RootCommentsAttributes, Comment, commentIdToParaId, Comments, CommentsExtendedAttributes, CommentExAttributes, CommentEx, CommentsExtended, CommentIdAttributes, CommentId, CommentsIdsAttributes, CommentsIds, EndnoteReference, Tab, PageBreakBefore, LineRuleType, createSpacing, createParagraphStyle, TabStopType, createTabStopItem, createTabStop, NumberProperties, IndentLevel, NumberId, FileChild, HyperlinkAttributes, ConcreteHyperlink, InternalHyperlink, ExternalHyperlink, BookmarkStartAttributes, BookmarkEndAttributes, Bookmark, BookmarkStart, BookmarkEnd, createOutlineLevel, PageReferenceFieldInstruction, PageReference, MAX_ANCHOR_LENGTH, externalHyperlinkTarget, listKey, createFontRelationship, createFont, createEmbeddedFont, createFontTable, FACES, FontWrapper, createWordWrap, createFrameProperties, currentRestartedLists, restartedListIds, RIGHT_TO_LEFT_ALIGNMENTS, ParagraphProperties, ParagraphPropertiesChange, Paragraph, VerticalAlignTable, VerticalAlignSection, createVerticalAlign, createColumns, createDocumentGrid, HeaderFooterReferenceType, HeaderFooterType, createHeaderFooterReference, createLineNumberType, createNoteProperties, createFootnoteProperties, createEndnoteProperties, PageBordersAttributes, PageBorders, createPageMargin, PageNumberSeparator, createPageNumberType, PageOrientation, createPageSize, PageTextDirectionAttributes, PageTextDirection, createSectionType, sectionMarginDefaults, sectionPageSizeDefaults, SectionProperties, SectionPropertiesChange, Body, WidthType, createTableWidthElement, DEFAULT_AVAILABLE_WIDTH, columnSpanOf, resolvePreferredWidth, resolveTableWidth, countGridColumns, resolveColumnWidths, createGridCol, TableGrid, TableGridChangeAttributes, TableGridChange, InsertedTableRow, DeletedTableRow, InsertedTableCell, DeletedTableCell, CellMergeAttributes, CellMerge, buildMarginChildren, createTableCellMargin, createCellMargin, TableCellBorders, GridSpanAttributes, GridSpan, VerticalMergeType, VerticalMergeAttributes, VerticalMerge, TDirectionAttributes, TDirection, TableCellProperties, TableCellPropertiesChange, TableCell, createOnOffOnlyElement, CellSpacingType, createTableCellSpacing, NONE_BORDER, DEFAULT_BORDER, TableBorders, RelativeHorizontalPosition, RelativeVerticalPosition, createTableFloatProperties, createTableLayout, createTableLook, createTableOverlap, INLINE_ALIGNMENTS, TableProperties, TablePropertiesChange, createTableRowHeight, TableRowProperties, TableRowPropertiesChange, childrenOf, nameOf$2, withKeepNext, TableRow, Table, AppPropertiesAttributes, AppProperties, ContentTypeAttributes, createDefault, createOverride, ContentTypes, DocumentAttributeNamespaces, DocumentAttributes, CoreProperties, TimestampElementProperties, TimestampElement, CustomPropertiesAttributes, CustomPropertyAttributes, CustomProperty, CustomPropertyValue, CustomProperties, createSourcesProperties, EVENT_ELEMENTS, createMacroEvents, DocumentBackground, Document, DocumentWrapper, ContinuationSeperator, ContinuationSeperatorRun, Seperator, SeperatorRun, FirstNoteParagraph, EndnoteAttributes, EndnoteRefRun, EndnoteType, Endnote, EndnotesAttributes, Endnotes, EndnotesWrapper, FooterAttributes, Footer$1, FooterWrapper, FootnoteAttributes, FootnoteRef, FootnoteRefRun, FootnoteType, Footnote, FootnotesAttributes, FootNotes, FootnotesWrapper, HeaderAttributes, Header$1, HeaderWrapper, sequentialMediaPaths, Media, LevelFormat, LevelAttributes, NumberFormat$1, LevelText, levelAlignment, LevelJc, Suffix, IsLegalNumberingStyle, LevelBase, Level, MultiLevelType, AbstractNumberingAttributes, AbstractNumbering, AbstractNumId, NumAttributes, ConcreteNumbering, LevelOverrideAttributes, LevelOverride, StartOverrideAttributes, StartOverride, Numbering, PackageParts, createCompatibilitySetting, Compatibility, PROTECTION_PASSWORD_SPIN_COUNT, MAX_PASSWORD_LENGTH, INITIAL_CODES, ENCRYPTION_MATRIX, rotateLeft15, legacyPasswordKey, hashProtectionPassword, randomSalt, DocumentProtectionAttributes, toBase64, DocumentProtection, SettingsAttributes, Settings, ComponentAttributes, Name, UiPriority, StyleAttributes, Style, StyleForParagraph, StyleForCharacter, HeadingStyle, TitleStyle, Heading1Style, Heading2Style, Heading3Style, Heading4Style, Heading5Style, Heading6Style, StrongStyle, ListParagraph, CaptionStyle, BibliographyStyle, tableOfContentsStyles, isDefaultTableOfContentsStyle, TableOfContentsStyle, FootnoteText, FootnoteReferenceStyle, FootnoteTextChar, EndnoteText, EndnoteReferenceStyle, EndnoteTextChar, HyperlinkStyle, LineNumberStyle, NormalTableStyle, nameOf$1, attributesOf, styleIdOf, styleNameOf, isParagraphStyle, isDefaultParagraphStyle, markedAsDefault, Styles, ParagraphPropertiesDefaults, RunPropertiesDefaults, DocumentDefaults, ExternalStylesFactory, tableOfContentsLevelIndentOf, createTableOfContentsStyles, createDefaultStyles, DefaultStylesFactory, OFFICE_FONTS, OFFICE_SCRIPT_FONTS, createTextFont, themeLatinFont, themeScriptFonts, createFontCollection, createFontScheme, createStyleColor, createSolidFill, createGradientFill, createLine, createEffectStyle, createShadow, createFormatScheme, Theme, relationshipsPathOf, sourceOfRelationships, folderOf, resolveTarget, relativeTarget, isSamePart, u8, u16, i32, fleb, fdeb, clim, freb, _a2, fl, revfl, _b, fd, revfd, rev, x, i, hMap, flt, i, i, i, i, fdt, i, flm, flrm, fdm, fdrm, max, bits, bits16, shft, slc, ec, err, inflt, wbits, wbits16, hTree, ln, lc, clen, wfblk, wblk, deo, et, dflt, crct, crc, dopt, mrg, b2, b4, b8, wbytes, fltn, te, td, dutf8, slzh, zh, z64hs, exfl, wzh, wzf, bytesOf$2, zipFiles, MAX_DEFLATE_RATIO, wrongSize, unzipFiles, binaryStringOf, unsupported, OUTPUTS, zipOutput, COLOR_NAMES, DEFAULT_SYSTEM_COLORS, THEME_TYPES, localName$1, childElements, child, attribute2, decode$1, relatedPart, themePathOf, colorValue, readColors, readThemeColorValues, COMPOUND_FILE_SIGNATURE, File, FootNoteReferenceRunAttributes, FootnoteReference, FootnoteReferenceRun, obfuscatedStartOffset, obfuscatedEndOffset, guidSize, obfuscate, Formatter, TAG$2, ID$2, createBookmarkNumbering, TAG$1, ID$1, createDrawingNumbering, TAG, ID, createFitTextNumbering, PLACEHOLDER, replacePlaceholders, findPlaceholders, ImageReplacer, NumberingReplacer, formatter$4, xmlifyPart, xmlifyPackagePart, xmlifyPackageParts, _excluded, Compiler, import_events, Stream, PrettifyType, convertPrettifyType, mimeTypeOf, Packer, bookmarkIdOf, findBookmarkIds, renumberBookmarksAvoiding, formatter$3, decodeUtf8, toJson, createTextElementContents, patchSpaceAttribute, getFirstLevelElements, checkPlaceholderDelimiters, appendContentType, appendContentTypeOverride, removeContentTypeOverride, getIdFromRelationshipId, getNextRelationshipIndex, appendRelationship, createRelationshipFile, CORE_PROPERTIES_RELATIONSHIP_TYPE, CORE_PROPERTIES_CONTENT_TYPE, PACKAGE_RELATIONSHIPS_PATH, CORE_PROPERTIES_PATH, NAMESPACES, ELEMENTS, textOf, localName, prefixOf, decode3, readPart, corePropertiesPathOf, patchCoreProperties, DRAWINGS, ID_ELEMENTS, REFERENCE_ELEMENTS, idOf$1, findDrawingIds, ownIdsOf, renumberDrawingsAvoiding, PatchType, DRAWING_PROPERTIES, findDrawings, altTextOf, CONTENT_TYPES$1, relationshipsIn, RELATIONSHIPS_NAMESPACE, relationshipPrefixesIn, relationshipIdsIn, contentsOf, createTemplatePackage, patchDrawings, fitTextIdOf, findFitTextIds, renumberFitTextAvoiding, isStream, isZipArchive, isBlob, readStream, bytesOf$1, loadZip, formatter$2, DOCUMENT_PATH$1, FOOTNOTES, ENDNOTES, formatElement$1, findIds, withMark, patchNotesOfKind, patchNotes, formatter$1, DOCUMENT_PATH, NUMBERING_PATH, NUMBERING_CONTENT_TYPE, NUMBERING_RELATIONSHIP, BULLET_REFERENCE, BULLET_NUM_ID, formatElement, highestOf, patchNumbering, PARSED, DOCUMENT, IMPORT, ZIP, readPackage, readImportedDocuments, rootOf, fillTemplatePageNumbers, RUN_CONTAINERS, runsIn, elementAtPath, renderParagraphNode, renderRunNode, buildNodePath, TokenNotFoundError, findRunElementPathWithToken, splitRunElement, ReplaceMode, replaceTokenInParagraphElement, patchTextElement, elementsToWrapper, traverse, findLocationOfText, SPLIT_TOKEN, replacer, formatChildren, replaceOccurrenceInParagraph, propertiesOfContentControl, isShowingPlaceholder, runPropertiesOfContentControl, PLAIN_TEXT_RUN_CONTENT, isPlainText, fillContentControl, NOT_IN_TRACKED_CHANGES, NOT_IN_CONTAINER, liftOutOfContainers, withRunPropertiesOnRuns, withRunProperties, RUN_PROPERTY_ORDER, runPropertyRank, childElementsOf, highestIdIn, isInsideElementAtPath, withoutNestedParagraphs, goToElementFromPath, goToParentElementFromPath, getLastElementIndexFromPath, formatter, STYLES_PATH, REFERENCES, idOf, nameOf, childOf$1, sizeIn, normalSizeOf, formatDefaultStyles, patchStyles, EMPTY, patchTableRows, findRowsToRepeat, rowHolding, isInside, hasRows, fieldsIn, copyOf, ATTRIBUTES_TO_REMOVE, ELEMENTS_TO_REMOVE, withoutIds, isUtf16, readThemeColors, findSpacedPlaceholder, trimInText, paragraphsIn, trimInParagraph, trimPlaceholders, shapeTypeIdOf, findShapeTypeIds, removeShapeTypesIn, assertValidPatch, imageReplacer, UTF16LE, UTF16BE, PATCHED_PART_ROOTS, compareByteArrays, patchDocument, isSearched, patchDetector, escapeRegExp, placeholderPattern;
 var init_dist = __esm({
   "node_modules/docx/dist/index.mjs"() {
     __commonJSMin = (cb, mod) => () => (mod || (cb((mod = { exports: {} }).exports, mod, mod.exports), cb = null), mod.exports);
@@ -3852,7 +3852,7 @@ var init_dist = __esm({
         outlineLevel: numberAttributeOf(childOf$2(childOf$2(style, "w:pPr"), "w:outlineLvl"), "w:val")
       }]));
     };
-    parseRange = (range) => {
+    parseRange2 = (range) => {
       const match2 = /^\s*(\d+)\s*-\s*(\d+)\s*$/.exec(range);
       return match2 ? [Number(match2[1]), Number(match2[2])] : void 0;
     };
@@ -3897,7 +3897,7 @@ var init_dist = __esm({
       const listed = stylesWithLevels.find((style) => names.includes(style.styleName.toLowerCase()));
       if (listed) return listed.level;
       const namesItsEntries = Boolean(headingStyleRange) || stylesWithLevels.length > 0 || Boolean(useAppliedParagraphOutlineLevel) || Boolean(properties.tcFieldIdentifier) || Boolean(properties.tcFieldLevelRange) || Boolean(properties.captionLabel) || Boolean(properties.captionLabelIncludingNumbers);
-      const headingRange = headingStyleRange ? parseRange(headingStyleRange) : namesItsEntries ? void 0 : [1, 9];
+      const headingRange = headingStyleRange ? parseRange2(headingStyleRange) : namesItsEntries ? void 0 : [1, 9];
       const heading2 = headingLevelOf(paragraph2.styleId, styles);
       if (headingRange && heading2 !== void 0 && isWithin(heading2, headingRange)) return heading2;
       const outlineLevel = useAppliedParagraphOutlineLevel ? outlineLevelOf(paragraph2, styles) : void 0;
@@ -3924,7 +3924,7 @@ var init_dist = __esm({
     };
     contentOf = ({ properties, beginDirty, textWidth, tabLeader }, entries, styles, context) => {
       var _parseRange;
-      const withoutPageNumbers = properties.pageNumbersEntryLevelsRange ? (_parseRange = parseRange(properties.pageNumbersEntryLevelsRange)) !== null && _parseRange !== void 0 ? _parseRange : [1, 9] : void 0;
+      const withoutPageNumbers = properties.pageNumbersEntryLevelsRange ? (_parseRange = parseRange2(properties.pageNumbersEntryLevelsRange)) !== null && _parseRange !== void 0 ? _parseRange : [1, 9] : void 0;
       const content = new StructuredDocumentTagContent();
       entries.forEach((entry, index) => {
         var _entry$listNumber;
@@ -6509,7 +6509,7 @@ var init_dist = __esm({
       }
     };
     Table = class Table2 extends FileChild {
-      constructor({ rows, width, columnWidths, columnWidthsRevision, margins, indent, float, layout, style, borders, alignment, visuallyRightToLeft, tableLook, cellSpacing, revision }) {
+      constructor({ rows, width, columnWidths: columnWidths2, columnWidthsRevision, margins, indent, float, layout, style, borders, alignment, visuallyRightToLeft, tableLook, cellSpacing, revision }) {
         super("w:tbl");
         _defineProperty(this, "rows", void 0);
         _defineProperty(this, "width", void 0);
@@ -6527,7 +6527,7 @@ var init_dist = __esm({
         );
         this.rows = rows;
         this.width = width !== null && width !== void 0 ? width : { size: 100 };
-        this.columnWidths = columnWidths;
+        this.columnWidths = columnWidths2;
         this.columnWidthsRevision = columnWidthsRevision;
         rows.forEach((row, rowIndex) => {
           if (rowIndex === rows.length - 1) return;
@@ -6553,7 +6553,7 @@ var init_dist = __esm({
           });
         });
         this.setCellWidths(DEFAULT_AVAILABLE_WIDTH);
-        this.resolvedColumnWidths = columnWidths !== null && columnWidths !== void 0 ? columnWidths : resolveColumnWidths({
+        this.resolvedColumnWidths = columnWidths2 !== null && columnWidths2 !== void 0 ? columnWidths2 : resolveColumnWidths({
           rows,
           width: this.width,
           availableWidth: DEFAULT_AVAILABLE_WIDTH
@@ -10857,6 +10857,48 @@ var init_dist = __esm({
       */
       get Bibliography() {
         return this.bibliography;
+      }
+    };
+    FootNoteReferenceRunAttributes = class extends XmlAttributeComponent {
+      constructor(..._args) {
+        super(..._args);
+        _defineProperty(this, "xmlKeys", { id: "w:id" });
+      }
+    };
+    FootnoteReference = class extends XmlComponent {
+      constructor(id) {
+        super("w:footnoteReference");
+        this.root.push(new FootNoteReferenceRunAttributes({ id }));
+      }
+    };
+    FootnoteReferenceRun = class extends Run {
+      /**
+      * Creates a new footnote reference run.
+      *
+      * @param footnote - The id of one of the document's `footnotes`, or the footnote's content, for a footnote of the
+      * run's own. Word has footnotes only in a document's body, so a run with its footnote's content is left out of
+      * headers, footers, comments and notes
+      */
+      constructor(footnote) {
+        super({ style: "FootnoteReference" });
+        _defineProperty(this, "footnote", void 0);
+        if (typeof footnote === "number") this.root.push(new FootnoteReference(footnote));
+        else this.footnote = footnote;
+      }
+      /**
+      * Formats the run, with its own footnote added to the document's footnotes, and referred to by the id it has there.
+      */
+      prepForXml(context) {
+        var _context$file;
+        if (this.footnote === void 0) return super.prepForXml(context);
+        const id = (_context$file = context.file) === null || _context$file === void 0 ? void 0 : _context$file.FootNotes.View.idOf(this, this.footnote, context);
+        if (id === void 0) return;
+        this.root.push(new FootnoteReference(id));
+        try {
+          return super.prepForXml(context);
+        } finally {
+          this.root.pop();
+        }
       }
     };
     obfuscatedStartOffset = 0;
@@ -19449,78 +19491,353 @@ MarkdownIt.prototype.renderInline = function(src, env) {
 };
 var lib_default = MarkdownIt;
 
-// src/from-md.ts
-function parseInlines(tokens) {
-  const out = [];
-  let i = 0;
-  const walk = (stop) => {
-    while (i < tokens.length) {
-      const t = tokens[i];
-      if (t.type === stop) return;
-      i++;
-      switch (t.type) {
-        case "text":
-          out.push({ type: "text", value: t.content });
-          break;
-        case "code_inline":
-          out.push({ type: "code", value: t.content });
-          break;
-        case "softbreak":
-          out.push({ type: "text", value: " " });
-          break;
-        case "hardbreak":
-          out.push({ type: "break" });
-          break;
-        case "strong_open":
-          out.push({ type: "strong", children: collect("strong_close") });
-          break;
-        case "em_open":
-          out.push({ type: "emph", children: collect("em_close") });
-          break;
-        case "s_open":
-          out.push({ type: "del", children: collect("s_close") });
-          break;
-        case "link_open": {
-          const href = t.attrGet("href") ?? "";
-          const title = t.attrGet("title") ?? void 0;
-          out.push({ type: "link", href, title, children: collect("link_close") });
-          break;
-        }
-        case "image": {
-          const src = t.attrGet("src") ?? "";
-          const alt = t.content || t.attrGet("alt") || "";
-          const title = t.attrGet("title") ?? void 0;
-          const size = parseImageSize(title);
-          out.push({ type: "image", src, alt, title, ...size });
-          break;
-        }
-        case "html_inline":
-        case "html_block":
-          break;
-        default:
-          break;
+// node_modules/markdown-it-footnote/index.mjs
+function render_footnote_anchor_name(tokens, idx, options, env) {
+  const n = Number(tokens[idx].meta.id + 1).toString();
+  let prefix = "";
+  if (typeof env.docId === "string") prefix = `-${env.docId}-`;
+  return prefix + n;
+}
+function render_footnote_caption(tokens, idx) {
+  let n = Number(tokens[idx].meta.id + 1).toString();
+  if (tokens[idx].meta.subId > 0) n += `:${tokens[idx].meta.subId}`;
+  return `[${n}]`;
+}
+function render_footnote_ref(tokens, idx, options, env, slf) {
+  const id = slf.rules.footnote_anchor_name(tokens, idx, options, env, slf);
+  const caption = slf.rules.footnote_caption(tokens, idx, options, env, slf);
+  let refid = id;
+  if (tokens[idx].meta.subId > 0) refid += `:${tokens[idx].meta.subId}`;
+  return `<sup class="footnote-ref"><a href="#fn${id}" id="fnref${refid}">${caption}</a></sup>`;
+}
+function render_footnote_block_open(tokens, idx, options) {
+  return (options.xhtmlOut ? '<hr class="footnotes-sep" />\n' : '<hr class="footnotes-sep">\n') + '<section class="footnotes">\n<ol class="footnotes-list">\n';
+}
+function render_footnote_block_close() {
+  return "</ol>\n</section>\n";
+}
+function render_footnote_open(tokens, idx, options, env, slf) {
+  let id = slf.rules.footnote_anchor_name(tokens, idx, options, env, slf);
+  if (tokens[idx].meta.subId > 0) id += `:${tokens[idx].meta.subId}`;
+  return `<li id="fn${id}" class="footnote-item">`;
+}
+function render_footnote_close() {
+  return "</li>\n";
+}
+function render_footnote_anchor(tokens, idx, options, env, slf) {
+  let id = slf.rules.footnote_anchor_name(tokens, idx, options, env, slf);
+  if (tokens[idx].meta.subId > 0) id += `:${tokens[idx].meta.subId}`;
+  return ` <a href="#fnref${id}" class="footnote-backref">\u21A9\uFE0E</a>`;
+}
+function footnote_plugin(md) {
+  const parseLinkLabel2 = md.helpers.parseLinkLabel;
+  const isSpace2 = md.utils.isSpace;
+  md.renderer.rules.footnote_ref = render_footnote_ref;
+  md.renderer.rules.footnote_block_open = render_footnote_block_open;
+  md.renderer.rules.footnote_block_close = render_footnote_block_close;
+  md.renderer.rules.footnote_open = render_footnote_open;
+  md.renderer.rules.footnote_close = render_footnote_close;
+  md.renderer.rules.footnote_anchor = render_footnote_anchor;
+  md.renderer.rules.footnote_caption = render_footnote_caption;
+  md.renderer.rules.footnote_anchor_name = render_footnote_anchor_name;
+  function footnote_def(state, startLine, endLine, silent) {
+    const start = state.bMarks[startLine] + state.tShift[startLine];
+    const max2 = state.eMarks[startLine];
+    if (start + 4 > max2) return false;
+    if (state.src.charCodeAt(start) !== 91) return false;
+    if (state.src.charCodeAt(start + 1) !== 94) return false;
+    let pos;
+    for (pos = start + 2; pos < max2; pos++) {
+      if (state.src.charCodeAt(pos) === 32) return false;
+      if (state.src.charCodeAt(pos) === 93) {
+        break;
       }
     }
-  };
-  const collect = (closeType) => {
-    const saved = out.length;
-    const local = [];
-    const start = out.length;
-    walk(closeType);
-    local.push(...out.splice(start, out.length - start));
-    return local;
-  };
-  walk("");
-  return out;
+    if (pos === start + 2) return false;
+    if (pos + 1 >= max2 || state.src.charCodeAt(++pos) !== 58) return false;
+    if (silent) return true;
+    pos++;
+    if (!state.env.footnotes) state.env.footnotes = {};
+    if (!state.env.footnotes.refs) state.env.footnotes.refs = {};
+    const label = state.src.slice(start + 2, pos - 2);
+    state.env.footnotes.refs[`:${label}`] = -1;
+    const token_fref_o = new state.Token("footnote_reference_open", "", 1);
+    token_fref_o.meta = { label };
+    token_fref_o.level = state.level++;
+    state.tokens.push(token_fref_o);
+    const oldBMark = state.bMarks[startLine];
+    const oldTShift = state.tShift[startLine];
+    const oldSCount = state.sCount[startLine];
+    const oldParentType = state.parentType;
+    const posAfterColon = pos;
+    const initial = state.sCount[startLine] + pos - (state.bMarks[startLine] + state.tShift[startLine]);
+    let offset = initial;
+    while (pos < max2) {
+      const ch = state.src.charCodeAt(pos);
+      if (isSpace2(ch)) {
+        if (ch === 9) {
+          offset += 4 - offset % 4;
+        } else {
+          offset++;
+        }
+      } else {
+        break;
+      }
+      pos++;
+    }
+    state.tShift[startLine] = pos - posAfterColon;
+    state.sCount[startLine] = offset - initial;
+    state.bMarks[startLine] = posAfterColon;
+    state.blkIndent += 4;
+    state.parentType = "footnote";
+    if (state.sCount[startLine] < state.blkIndent) {
+      state.sCount[startLine] += state.blkIndent;
+    }
+    state.md.block.tokenize(state, startLine, endLine, true);
+    state.parentType = oldParentType;
+    state.blkIndent -= 4;
+    state.tShift[startLine] = oldTShift;
+    state.sCount[startLine] = oldSCount;
+    state.bMarks[startLine] = oldBMark;
+    const token_fref_c = new state.Token("footnote_reference_close", "", -1);
+    token_fref_c.level = --state.level;
+    state.tokens.push(token_fref_c);
+    return true;
+  }
+  function footnote_inline(state, silent) {
+    const max2 = state.posMax;
+    const start = state.pos;
+    if (start + 2 >= max2) return false;
+    if (state.src.charCodeAt(start) !== 94) return false;
+    if (state.src.charCodeAt(start + 1) !== 91) return false;
+    const labelStart = start + 2;
+    const labelEnd = parseLinkLabel2(state, start + 1);
+    if (labelEnd < 0) return false;
+    if (!silent) {
+      if (!state.env.footnotes) state.env.footnotes = {};
+      if (!state.env.footnotes.list) state.env.footnotes.list = [];
+      const footnoteId = state.env.footnotes.list.length;
+      const tokens = [];
+      state.md.inline.parse(
+        state.src.slice(labelStart, labelEnd),
+        state.md,
+        state.env,
+        tokens
+      );
+      const token = state.push("footnote_ref", "", 0);
+      token.meta = { id: footnoteId };
+      state.env.footnotes.list[footnoteId] = {
+        content: state.src.slice(labelStart, labelEnd),
+        tokens
+      };
+    }
+    state.pos = labelEnd + 1;
+    state.posMax = max2;
+    return true;
+  }
+  function footnote_ref(state, silent) {
+    const max2 = state.posMax;
+    const start = state.pos;
+    if (start + 3 > max2) return false;
+    if (!state.env.footnotes || !state.env.footnotes.refs) return false;
+    if (state.src.charCodeAt(start) !== 91) return false;
+    if (state.src.charCodeAt(start + 1) !== 94) return false;
+    let pos;
+    for (pos = start + 2; pos < max2; pos++) {
+      if (state.src.charCodeAt(pos) === 32) return false;
+      if (state.src.charCodeAt(pos) === 10) return false;
+      if (state.src.charCodeAt(pos) === 93) {
+        break;
+      }
+    }
+    if (pos === start + 2) return false;
+    if (pos >= max2) return false;
+    pos++;
+    const label = state.src.slice(start + 2, pos - 1);
+    if (typeof state.env.footnotes.refs[`:${label}`] === "undefined") return false;
+    if (!silent) {
+      if (!state.env.footnotes.list) state.env.footnotes.list = [];
+      let footnoteId;
+      if (state.env.footnotes.refs[`:${label}`] < 0) {
+        footnoteId = state.env.footnotes.list.length;
+        state.env.footnotes.list[footnoteId] = { label, count: 0 };
+        state.env.footnotes.refs[`:${label}`] = footnoteId;
+      } else {
+        footnoteId = state.env.footnotes.refs[`:${label}`];
+      }
+      const footnoteSubId = state.env.footnotes.list[footnoteId].count;
+      state.env.footnotes.list[footnoteId].count++;
+      const token = state.push("footnote_ref", "", 0);
+      token.meta = { id: footnoteId, subId: footnoteSubId, label };
+    }
+    state.pos = pos;
+    state.posMax = max2;
+    return true;
+  }
+  function footnote_tail(state) {
+    let tokens;
+    let current;
+    let currentLabel;
+    let insideRef = false;
+    const refTokens = {};
+    if (!state.env.footnotes) {
+      return;
+    }
+    state.tokens = state.tokens.filter(function(tok) {
+      if (tok.type === "footnote_reference_open") {
+        insideRef = true;
+        current = [];
+        currentLabel = tok.meta.label;
+        return false;
+      }
+      if (tok.type === "footnote_reference_close") {
+        insideRef = false;
+        refTokens[":" + currentLabel] = current;
+        return false;
+      }
+      if (insideRef) {
+        current.push(tok);
+      }
+      return !insideRef;
+    });
+    if (!state.env.footnotes.list) {
+      return;
+    }
+    const list2 = state.env.footnotes.list;
+    state.tokens.push(new state.Token("footnote_block_open", "", 1));
+    for (let i = 0, l = list2.length; i < l; i++) {
+      const token_fo = new state.Token("footnote_open", "", 1);
+      token_fo.meta = { id: i, label: list2[i].label };
+      state.tokens.push(token_fo);
+      if (list2[i].tokens) {
+        tokens = [];
+        const token_po = new state.Token("paragraph_open", "p", 1);
+        token_po.block = true;
+        tokens.push(token_po);
+        const token_i = new state.Token("inline", "", 0);
+        token_i.children = list2[i].tokens;
+        token_i.content = list2[i].content;
+        tokens.push(token_i);
+        const token_pc = new state.Token("paragraph_close", "p", -1);
+        token_pc.block = true;
+        tokens.push(token_pc);
+      } else if (list2[i].label) {
+        tokens = refTokens[`:${list2[i].label}`];
+      }
+      if (tokens) state.tokens = state.tokens.concat(tokens);
+      let lastParagraph;
+      if (state.tokens[state.tokens.length - 1].type === "paragraph_close") {
+        lastParagraph = state.tokens.pop();
+      } else {
+        lastParagraph = null;
+      }
+      const t = list2[i].count > 0 ? list2[i].count : 1;
+      for (let j = 0; j < t; j++) {
+        const token_a = new state.Token("footnote_anchor", "", 0);
+        token_a.meta = { id: i, subId: j, label: list2[i].label };
+        state.tokens.push(token_a);
+      }
+      if (lastParagraph) {
+        state.tokens.push(lastParagraph);
+      }
+      state.tokens.push(new state.Token("footnote_close", "", -1));
+    }
+    state.tokens.push(new state.Token("footnote_block_close", "", -1));
+  }
+  md.block.ruler.before("reference", "footnote_def", footnote_def, { alt: ["paragraph", "reference"] });
+  md.inline.ruler.after("image", "footnote_inline", footnote_inline);
+  md.inline.ruler.after("footnote_inline", "footnote_ref", footnote_ref);
+  md.core.ruler.after("inline", "footnote_tail", footnote_tail);
+}
+
+// src/from-md.ts
+function createFootnoteState() {
+  return { seqOf: /* @__PURE__ */ new Map(), order: [] };
+}
+function footnoteSeq(mdId, state) {
+  const found = state.seqOf.get(mdId);
+  if (found !== void 0) return found;
+  const seq = state.order.length + 1;
+  state.seqOf.set(mdId, seq);
+  state.order.push({ seq, mdId });
+  return seq;
+}
+function alignOf(token) {
+  const style = token.attrGet("style") ?? "";
+  if (style.includes("center")) return "center";
+  if (style.includes("right")) return "right";
+  if (style.includes("left")) return "left";
+  return null;
+}
+function parseRange(tokens, start, stop, state) {
+  const nodes = [];
+  let i = start;
+  while (i < tokens.length) {
+    const t = tokens[i];
+    if (stop !== null && t.type === stop) return { nodes, next: i + 1 };
+    i++;
+    switch (t.type) {
+      case "text":
+        nodes.push({ type: "text", value: t.content });
+        break;
+      case "code_inline":
+        nodes.push({ type: "code", value: t.content });
+        break;
+      case "softbreak":
+        nodes.push({ type: "text", value: " " });
+        break;
+      case "hardbreak":
+        nodes.push({ type: "break" });
+        break;
+      case "strong_open":
+      case "em_open":
+      case "s_open": {
+        const close = { strong_open: "strong_close", em_open: "em_close", s_open: "s_close" }[t.type];
+        const inner = parseRange(tokens, i, close, state);
+        const kind = { strong_open: "strong", em_open: "emph", s_open: "del" }[t.type];
+        nodes.push({ type: kind, children: inner.nodes });
+        i = inner.next;
+        break;
+      }
+      case "link_open": {
+        const href = t.attrGet("href") ?? "";
+        const title = t.attrGet("title") ?? void 0;
+        const inner = parseRange(tokens, i, "link_close", state);
+        nodes.push({ type: "link", href, title, children: inner.nodes });
+        i = inner.next;
+        break;
+      }
+      case "image": {
+        const src = t.attrGet("src") ?? "";
+        const alt = t.content || t.attrGet("alt") || "";
+        const title = t.attrGet("title") ?? void 0;
+        const size = parseImageSize(title);
+        nodes.push({ type: "image", src, alt, title, ...size });
+        break;
+      }
+      case "footnote_ref": {
+        const mdId = Number(t.meta?.id ?? -1);
+        nodes.push({ type: "footnoteRef", id: footnoteSeq(mdId, state) });
+        break;
+      }
+      case "html_inline":
+      case "html_block":
+      case "footnote_anchor":
+        break;
+      default:
+        break;
+    }
+  }
+  return { nodes, next: i };
+}
+function parseInlines(tokens, state) {
+  return parseRange(tokens ?? [], 0, null, state ?? createFootnoteState()).nodes;
 }
 function parseImageSize(title) {
   if (!title) return {};
   const m = /^\s*(\d+)(?:\s*[x×]\s*(\d+))?\s*(?:px)?\s*$/i.exec(title);
   if (m) {
-    return {
-      width: Number(m[1]),
-      height: m[2] ? Number(m[2]) : void 0
-    };
+    return { width: Number(m[1]), height: m[2] ? Number(m[2]) : void 0 };
   }
   const w = /width\s*=\s*(\d+)/i.exec(title);
   const h = /height\s*=\s*(\d+)/i.exec(title);
@@ -19530,9 +19847,11 @@ function parseImageSize(title) {
   };
 }
 function fromMarkdown(md) {
-  const parser = new lib_default({ html: false, linkify: false, breaks: false });
+  const parser = new lib_default({ html: false, linkify: false, breaks: false }).use(footnote_plugin);
   const tokens = parser.parse(md, {});
   const cursor = { i: 0 };
+  const state = createFootnoteState();
+  const defs = /* @__PURE__ */ new Map();
   const parseBlocks = (stop) => {
     const out = [];
     while (cursor.i < tokens.length) {
@@ -19544,7 +19863,7 @@ function fromMarkdown(md) {
         cursor.i++;
         if (tokens[cursor.i]?.type === "heading_close") cursor.i++;
         const level = Number(t.tag.slice(1));
-        out.push({ type: "heading", level, children: parseInlines(inline2?.children ?? []) });
+        out.push({ type: "heading", level, children: parseInlines(inline2?.children ?? [], state) });
         continue;
       }
       if (t.type === "paragraph_open") {
@@ -19552,7 +19871,7 @@ function fromMarkdown(md) {
         const inline2 = tokens[cursor.i];
         cursor.i++;
         if (tokens[cursor.i]?.type === "paragraph_close") cursor.i++;
-        out.push({ type: "paragraph", children: parseInlines(inline2?.children ?? []) });
+        out.push({ type: "paragraph", children: parseInlines(inline2?.children ?? [], state) });
         continue;
       }
       if (t.type === "fence" || t.type === "code_block") {
@@ -19562,10 +19881,28 @@ function fromMarkdown(md) {
         out.push(block2);
         continue;
       }
+      if (t.type === "footnote_block_open") {
+        cursor.i++;
+        while (cursor.i < tokens.length && tokens[cursor.i].type !== "footnote_block_close") {
+          const open = tokens[cursor.i];
+          if (open.type !== "footnote_open") {
+            cursor.i++;
+            continue;
+          }
+          const mdId = Number(open.meta?.id ?? -1);
+          cursor.i++;
+          const blocks = parseBlocks((x) => x.type === "footnote_close");
+          if (tokens[cursor.i]?.type === "footnote_close") cursor.i++;
+          defs.set(mdId, blocks);
+        }
+        if (tokens[cursor.i]?.type === "footnote_block_close") cursor.i++;
+        continue;
+      }
       if (t.type === "table_open") {
         cursor.i++;
         let head = [];
         const rows = [];
+        const aligns = [];
         let row = [];
         let section = "head";
         while (cursor.i < tokens.length && tokens[cursor.i].type !== "table_close") {
@@ -19588,17 +19925,20 @@ function fromMarkdown(md) {
           }
           if (tk.type === "th_open" || tk.type === "td_open") {
             const close = tk.type === "th_open" ? "th_close" : "td_close";
+            if (tk.type === "th_open") aligns.push(alignOf(tk));
             cursor.i++;
             const inline2 = tokens[cursor.i];
             cursor.i++;
             if (tokens[cursor.i]?.type === close) cursor.i++;
-            row.push(parseInlines(inline2?.children ?? []));
+            row.push(parseInlines(inline2?.children ?? [], state));
             continue;
           }
           cursor.i++;
         }
         if (tokens[cursor.i]?.type === "table_close") cursor.i++;
-        out.push({ type: "table", head, rows });
+        while (aligns.length < head.length) aligns.push(null);
+        const table2 = { type: "table", head, rows, aligns };
+        out.push(table2);
         continue;
       }
       if (t.type === "hr") {
@@ -19608,9 +19948,9 @@ function fromMarkdown(md) {
       }
       if (t.type === "blockquote_open") {
         cursor.i++;
-        const children = parseBlocks((x) => x.type === "blockquote_close");
+        const children2 = parseBlocks((x) => x.type === "blockquote_close");
         cursor.i++;
-        out.push({ type: "quote", children });
+        out.push({ type: "quote", children: children2 });
         continue;
       }
       if (t.type === "bullet_list_open" || t.type === "ordered_list_open") {
@@ -19627,11 +19967,11 @@ function fromMarkdown(md) {
             continue;
           }
           cursor.i++;
-          const children = parseBlocks(
+          const children2 = parseBlocks(
             (x) => x.type === "list_item_close" || x.type === closeType
           );
           if (tokens[cursor.i]?.type === "list_item_close") cursor.i++;
-          items.push({ children });
+          items.push({ children: children2 });
         }
         if (tokens[cursor.i]?.type === closeType) cursor.i++;
         const block2 = { type: "list", ordered, start, items };
@@ -19642,7 +19982,12 @@ function fromMarkdown(md) {
     }
     return out;
   };
-  return { type: "document", children: parseBlocks(() => false) };
+  const children = parseBlocks(() => false);
+  const footnotes = state.order.map(({ seq, mdId }) => ({
+    id: seq,
+    blocks: defs.get(mdId) ?? []
+  }));
+  return { type: "document", children, footnotes };
 }
 
 // src/to-docx.ts
@@ -19693,6 +20038,8 @@ async function inlineToRuns(node, ctx) {
         })
       ];
     }
+    case "footnoteRef":
+      return [new FootnoteReferenceRun(node.id)];
     case "image": {
       const image2 = await ctx.loadImage(node);
       if (!image2) return [run(node.alt ? `[\u56FE\u7247: ${node.alt}]` : "[\u56FE\u7247]", ctx)];
@@ -19715,6 +20062,88 @@ function run(text2, ctx) {
 
 // src/assets/styles.xml.ts
 var stylesXml = `<?xml version="1.0" encoding="UTF-8"?><w:styles xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:docDefaults><w:rPrDefault><w:rPr><w:rFonts w:asciiTheme="minorHAnsi" w:eastAsiaTheme="minorEastAsia" w:hAnsiTheme="minorHAnsi" w:cstheme="minorBidi" /><w:sz w:val="24" /><w:szCs w:val="24" /><w:lang w:val="en-US" w:eastAsia="zh-CN" w:bidi="ar-SA" /></w:rPr></w:rPrDefault><w:pPrDefault><w:pPr><w:spacing w:after="200" /></w:pPr></w:pPrDefault></w:docDefaults><w:latentStyles w:defLockedState="0" w:defUIPriority="0" w:defSemiHidden="0" w:defUnhideWhenUsed="0" w:defQFormat="0" w:count="276" /><w:style w:type="paragraph" w:default="1" w:styleId="Normal"><w:name w:val="Normal" /><w:qFormat /></w:style><w:style w:type="paragraph" w:styleId="BodyText"><w:name w:val="Body Text" /><w:basedOn w:val="Normal" /><w:link w:val="BodyTextChar" /><w:qFormat /><w:pPr><w:spacing w:before="180" w:after="180" /></w:pPr></w:style><w:style w:type="paragraph" w:customStyle="1" w:styleId="FirstParagraph"><w:name w:val="First Paragraph" /><w:basedOn w:val="BodyText" /><w:next w:val="BodyText" /><w:qFormat /></w:style><w:style w:type="paragraph" w:customStyle="1" w:styleId="Compact"><w:name w:val="Compact" /><w:basedOn w:val="BodyText" /><w:qFormat /><w:pPr><w:spacing w:before="36" w:after="36" /></w:pPr></w:style><w:style w:type="paragraph" w:styleId="Title"><w:name w:val="Title" /><w:basedOn w:val="Normal" /><w:next w:val="BodyText" /><w:link w:val="TitleChar" /><w:uiPriority w:val="10" /><w:qFormat /><w:rsid w:val="00A10FD9" /><w:pPr><w:spacing w:after="80" w:line="240" w:lineRule="auto" /><w:contextualSpacing /><w:jc w:val="center" /></w:pPr><w:rPr><w:rFonts w:asciiTheme="majorHAnsi" w:eastAsiaTheme="majorEastAsia" w:hAnsiTheme="majorHAnsi" w:cstheme="majorBidi" /><w:sz w:val="56" /><w:szCs w:val="56" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="TitleChar"><w:name w:val="Title Char" /><w:basedOn w:val="DefaultParagraphFont" /><w:link w:val="Title" /><w:uiPriority w:val="10" /><w:rsid w:val="00A10FD9" /><w:rPr><w:rFonts w:asciiTheme="majorHAnsi" w:eastAsiaTheme="majorEastAsia" w:hAnsiTheme="majorHAnsi" w:cstheme="majorBidi" /><w:sz w:val="56" /><w:szCs w:val="56" /></w:rPr></w:style><w:style w:type="paragraph" w:styleId="Subtitle"><w:name w:val="Subtitle" /><w:basedOn w:val="Title" /><w:next w:val="BodyText" /><w:link w:val="SubtitleChar" /><w:uiPriority w:val="11" /><w:qFormat /><w:rsid w:val="00A10FD9" /><w:pPr><w:numPr><w:ilvl w:val="1" /></w:numPr></w:pPr><w:rPr><w:rFonts w:eastAsiaTheme="majorEastAsia" w:cstheme="majorBidi" /><w:spacing w:val="15" /><w:sz w:val="28" /><w:szCs w:val="28" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="SubtitleChar"><w:name w:val="Subtitle Char" /><w:basedOn w:val="DefaultParagraphFont" /><w:link w:val="Subtitle" /><w:uiPriority w:val="11" /><w:rsid w:val="00A10FD9" /><w:rPr><w:rFonts w:eastAsiaTheme="majorEastAsia" w:cstheme="majorBidi" /><w:color w:val="595959" w:themeColor="text1" w:themeTint="A6" /><w:spacing w:val="15" /><w:sz w:val="28" /><w:szCs w:val="28" /></w:rPr></w:style><w:style w:type="paragraph" w:customStyle="1" w:styleId="Author"><w:name w:val="Author" /><w:basedOn w:val="Title" /><w:next w:val="BodyText" /><w:qFormat /><w:pPr><w:keepNext /><w:keepLines /></w:pPr><w:rPr><w:sz w:val="24" /><w:szCs w:val="24" /></w:rPr></w:style><w:style w:type="paragraph" w:styleId="Date"><w:name w:val="Date" /><w:basedOn w:val="Title" /><w:next w:val="BodyText" /><w:qFormat /><w:pPr><w:keepNext /><w:keepLines /></w:pPr><w:rPr><w:sz w:val="24" /><w:szCs w:val="24" /></w:rPr></w:style><w:style w:type="paragraph" w:customStyle="1" w:styleId="AbstractTitle"><w:name w:val="Abstract Title" /><w:basedOn w:val="Normal" /><w:next w:val="Abstract" /><w:qFormat /><w:pPr><w:keepNext /><w:keepLines /><w:spacing w:before="300" w:after="0" /><w:jc w:val="center" /></w:pPr><w:rPr><w:b /><w:sz w:val="20" /><w:szCs w:val="20" /></w:rPr></w:style><w:style w:type="paragraph" w:customStyle="1" w:styleId="Abstract"><w:name w:val="Abstract" /><w:basedOn w:val="Normal" /><w:next w:val="BodyText" /><w:qFormat /><w:pPr><w:keepNext /><w:keepLines /><w:spacing w:before="100" w:after="300" /></w:pPr><w:rPr><w:sz w:val="20" /><w:szCs w:val="20" /></w:rPr></w:style><w:style w:type="paragraph" w:styleId="Bibliography"><w:name w:val="Bibliography" /><w:basedOn w:val="Normal" /><w:next w:val="Bibliography" /><w:qFormat /><w:pPr /><w:rPr /></w:style><w:style w:type="paragraph" w:styleId="Heading1"><w:name w:val="heading 1" /><w:basedOn w:val="Normal" /><w:next w:val="BodyText" /><w:link w:val="Heading1Char" /><w:uiPriority w:val="9" /><w:qFormat /><w:rsid w:val="00A10FD9" /><w:pPr><w:keepNext /><w:keepLines /><w:spacing w:before="360" w:after="80" /><w:outlineLvl w:val="0" /></w:pPr><w:rPr><w:rFonts w:asciiTheme="majorHAnsi" w:eastAsiaTheme="majorEastAsia" w:hAnsiTheme="majorHAnsi" w:cstheme="majorBidi" /><w:color w:val="0F4761" w:themeColor="accent1" w:themeShade="BF" /><w:sz w:val="40" /><w:szCs w:val="40" /></w:rPr></w:style><w:style w:type="paragraph" w:styleId="Heading2"><w:name w:val="heading 2" /><w:basedOn w:val="Normal" /><w:next w:val="BodyText" /><w:link w:val="Heading2Char" /><w:uiPriority w:val="9" /><w:semiHidden /><w:unhideWhenUsed /><w:qFormat /><w:rsid w:val="00A10FD9" /><w:pPr><w:keepNext /><w:keepLines /><w:spacing w:before="160" w:after="80" /><w:outlineLvl w:val="1" /></w:pPr><w:rPr><w:rFonts w:asciiTheme="majorHAnsi" w:eastAsiaTheme="majorEastAsia" w:hAnsiTheme="majorHAnsi" w:cstheme="majorBidi" /><w:color w:val="0F4761" w:themeColor="accent1" w:themeShade="BF" /><w:sz w:val="32" /><w:szCs w:val="32" /></w:rPr></w:style><w:style w:type="paragraph" w:styleId="Heading3"><w:name w:val="heading 3" /><w:basedOn w:val="Normal" /><w:next w:val="BodyText" /><w:link w:val="Heading3Char" /><w:uiPriority w:val="9" /><w:semiHidden /><w:unhideWhenUsed /><w:qFormat /><w:rsid w:val="00A10FD9" /><w:pPr><w:keepNext /><w:keepLines /><w:spacing w:before="160" w:after="80" /><w:outlineLvl w:val="2" /></w:pPr><w:rPr><w:rFonts w:eastAsiaTheme="majorEastAsia" w:cstheme="majorBidi" /><w:color w:val="0F4761" w:themeColor="accent1" w:themeShade="BF" /><w:sz w:val="28" /><w:szCs w:val="28" /></w:rPr></w:style><w:style w:type="paragraph" w:styleId="Heading4"><w:name w:val="heading 4" /><w:basedOn w:val="Normal" /><w:next w:val="BodyText" /><w:link w:val="Heading4Char" /><w:uiPriority w:val="9" /><w:semiHidden /><w:unhideWhenUsed /><w:qFormat /><w:rsid w:val="00A10FD9" /><w:pPr><w:keepNext /><w:keepLines /><w:spacing w:before="80" w:after="40" /><w:outlineLvl w:val="3" /></w:pPr><w:rPr><w:rFonts w:eastAsiaTheme="majorEastAsia" w:cstheme="majorBidi" /><w:i /><w:iCs /><w:color w:val="0F4761" w:themeColor="accent1" w:themeShade="BF" /></w:rPr></w:style><w:style w:type="paragraph" w:styleId="Heading5"><w:name w:val="heading 5" /><w:basedOn w:val="Normal" /><w:next w:val="BodyText" /><w:link w:val="Heading5Char" /><w:uiPriority w:val="9" /><w:semiHidden /><w:unhideWhenUsed /><w:qFormat /><w:rsid w:val="00A10FD9" /><w:pPr><w:keepNext /><w:keepLines /><w:spacing w:before="80" w:after="40" /><w:outlineLvl w:val="4" /></w:pPr><w:rPr><w:rFonts w:eastAsiaTheme="majorEastAsia" w:cstheme="majorBidi" /><w:color w:val="0F4761" w:themeColor="accent1" w:themeShade="BF" /></w:rPr></w:style><w:style w:type="paragraph" w:styleId="Heading6"><w:name w:val="heading 6" /><w:basedOn w:val="Normal" /><w:next w:val="BodyText" /><w:link w:val="Heading6Char" /><w:uiPriority w:val="9" /><w:semiHidden /><w:unhideWhenUsed /><w:qFormat /><w:rsid w:val="00A10FD9" /><w:pPr><w:keepNext /><w:keepLines /><w:spacing w:before="40" w:after="0" /><w:outlineLvl w:val="5" /></w:pPr><w:rPr><w:rFonts w:eastAsiaTheme="majorEastAsia" w:cstheme="majorBidi" /><w:i /><w:iCs /><w:color w:val="595959" w:themeColor="text1" w:themeTint="A6" /></w:rPr></w:style><w:style w:type="paragraph" w:styleId="Heading7"><w:name w:val="heading 7" /><w:basedOn w:val="Normal" /><w:next w:val="BodyText" /><w:link w:val="Heading7Char" /><w:uiPriority w:val="9" /><w:semiHidden /><w:unhideWhenUsed /><w:qFormat /><w:rsid w:val="00A10FD9" /><w:pPr><w:keepNext /><w:keepLines /><w:spacing w:before="40" w:after="0" /><w:outlineLvl w:val="6" /></w:pPr><w:rPr><w:rFonts w:eastAsiaTheme="majorEastAsia" w:cstheme="majorBidi" /><w:color w:val="595959" w:themeColor="text1" w:themeTint="A6" /></w:rPr></w:style><w:style w:type="paragraph" w:styleId="Heading8"><w:name w:val="heading 8" /><w:basedOn w:val="Normal" /><w:next w:val="BodyText" /><w:link w:val="Heading8Char" /><w:uiPriority w:val="9" /><w:semiHidden /><w:unhideWhenUsed /><w:qFormat /><w:rsid w:val="00A10FD9" /><w:pPr><w:keepNext /><w:keepLines /><w:spacing w:after="0" /><w:outlineLvl w:val="7" /></w:pPr><w:rPr><w:rFonts w:eastAsiaTheme="majorEastAsia" w:cstheme="majorBidi" /><w:i /><w:iCs /><w:color w:val="272727" w:themeColor="text1" w:themeTint="D8" /></w:rPr></w:style><w:style w:type="paragraph" w:styleId="Heading9"><w:name w:val="heading 9" /><w:basedOn w:val="Normal" /><w:next w:val="BodyText" /><w:link w:val="Heading9Char" /><w:uiPriority w:val="9" /><w:semiHidden /><w:unhideWhenUsed /><w:qFormat /><w:rsid w:val="00A10FD9" /><w:pPr><w:keepNext /><w:keepLines /><w:spacing w:after="0" /><w:outlineLvl w:val="8" /></w:pPr><w:rPr><w:rFonts w:eastAsiaTheme="majorEastAsia" w:cstheme="majorBidi" /><w:color w:val="272727" w:themeColor="text1" w:themeTint="D8" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="Heading1Char"><w:name w:val="Heading 1 Char" /><w:basedOn w:val="DefaultParagraphFont" /><w:link w:val="Heading1" /><w:uiPriority w:val="9" /><w:rsid w:val="00A10FD9" /><w:rPr><w:rFonts w:asciiTheme="majorHAnsi" w:eastAsiaTheme="majorEastAsia" w:hAnsiTheme="majorHAnsi" w:cstheme="majorBidi" /><w:color w:val="0F4761" w:themeColor="accent1" w:themeShade="BF" /><w:sz w:val="40" /><w:szCs w:val="40" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="Heading2Char"><w:name w:val="Heading 2 Char" /><w:basedOn w:val="DefaultParagraphFont" /><w:link w:val="Heading2" /><w:uiPriority w:val="9" /><w:semiHidden /><w:rsid w:val="00A10FD9" /><w:rPr><w:rFonts w:asciiTheme="majorHAnsi" w:eastAsiaTheme="majorEastAsia" w:hAnsiTheme="majorHAnsi" w:cstheme="majorBidi" /><w:color w:val="0F4761" w:themeColor="accent1" w:themeShade="BF" /><w:sz w:val="32" /><w:szCs w:val="32" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="Heading3Char"><w:name w:val="Heading 3 Char" /><w:basedOn w:val="DefaultParagraphFont" /><w:link w:val="Heading3" /><w:uiPriority w:val="9" /><w:semiHidden /><w:rsid w:val="00A10FD9" /><w:rPr><w:rFonts w:eastAsiaTheme="majorEastAsia" w:cstheme="majorBidi" /><w:color w:val="0F4761" w:themeColor="accent1" w:themeShade="BF" /><w:sz w:val="28" /><w:szCs w:val="28" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="Heading4Char"><w:name w:val="Heading 4 Char" /><w:basedOn w:val="DefaultParagraphFont" /><w:link w:val="Heading4" /><w:uiPriority w:val="9" /><w:semiHidden /><w:rsid w:val="00A10FD9" /><w:rPr><w:rFonts w:eastAsiaTheme="majorEastAsia" w:cstheme="majorBidi" /><w:i /><w:iCs /><w:color w:val="0F4761" w:themeColor="accent1" w:themeShade="BF" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="Heading5Char"><w:name w:val="Heading 5 Char" /><w:basedOn w:val="DefaultParagraphFont" /><w:link w:val="Heading5" /><w:uiPriority w:val="9" /><w:semiHidden /><w:rsid w:val="00A10FD9" /><w:rPr><w:rFonts w:eastAsiaTheme="majorEastAsia" w:cstheme="majorBidi" /><w:color w:val="0F4761" w:themeColor="accent1" w:themeShade="BF" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="Heading6Char"><w:name w:val="Heading 6 Char" /><w:basedOn w:val="DefaultParagraphFont" /><w:link w:val="Heading6" /><w:uiPriority w:val="9" /><w:semiHidden /><w:rsid w:val="00A10FD9" /><w:rPr><w:rFonts w:eastAsiaTheme="majorEastAsia" w:cstheme="majorBidi" /><w:i /><w:iCs /><w:color w:val="595959" w:themeColor="text1" w:themeTint="A6" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="Heading7Char"><w:name w:val="Heading 7 Char" /><w:basedOn w:val="DefaultParagraphFont" /><w:link w:val="Heading7" /><w:uiPriority w:val="9" /><w:semiHidden /><w:rsid w:val="00A10FD9" /><w:rPr><w:rFonts w:eastAsiaTheme="majorEastAsia" w:cstheme="majorBidi" /><w:color w:val="595959" w:themeColor="text1" w:themeTint="A6" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="Heading8Char"><w:name w:val="Heading 8 Char" /><w:basedOn w:val="DefaultParagraphFont" /><w:link w:val="Heading8" /><w:uiPriority w:val="9" /><w:semiHidden /><w:rsid w:val="00A10FD9" /><w:rPr><w:rFonts w:eastAsiaTheme="majorEastAsia" w:cstheme="majorBidi" /><w:i /><w:iCs /><w:color w:val="272727" w:themeColor="text1" w:themeTint="D8" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="Heading9Char"><w:name w:val="Heading 9 Char" /><w:basedOn w:val="DefaultParagraphFont" /><w:link w:val="Heading9" /><w:uiPriority w:val="9" /><w:semiHidden /><w:rsid w:val="00A10FD9" /><w:rPr><w:rFonts w:eastAsiaTheme="majorEastAsia" w:cstheme="majorBidi" /><w:color w:val="272727" w:themeColor="text1" w:themeTint="D8" /></w:rPr></w:style><w:style w:type="paragraph" w:styleId="BlockText"><w:name w:val="Block Text" /><w:basedOn w:val="BodyText" /><w:next w:val="BodyText" /><w:uiPriority w:val="9" /><w:unhideWhenUsed /><w:qFormat /><w:pPr><w:spacing w:before="100" w:after="100" /><w:ind w:firstLine="0" w:left="480" w:right="480" /></w:pPr></w:style><w:style w:type="paragraph" w:styleId="FootnoteText"><w:name w:val="Footnote Text" /><w:basedOn w:val="Normal" /><w:next w:val="FootnoteText" /><w:uiPriority w:val="9" /><w:unhideWhenUsed /><w:qFormat /></w:style><w:style w:type="paragraph" w:styleId="FootnoteBlockText"><w:name w:val="Footnote Block Text" /><w:basedOn w:val="FootnoteText" /><w:next w:val="FootnoteText" /><w:uiPriority w:val="9" /><w:unhideWhenUsed /><w:qFormat /><w:pPr><w:spacing w:before="100" w:after="100" /><w:ind w:firstLine="0" w:left="480" w:right="480" /></w:pPr></w:style><w:style w:type="character" w:default="1" w:styleId="DefaultParagraphFont"><w:name w:val="Default Paragraph Font" /><w:semiHidden /><w:unhideWhenUsed /></w:style><w:style w:type="table" w:default="1" w:styleId="Table"><w:name w:val="Table" /><w:basedOn w:val="TableNormal" /><w:qFormat /><w:tblPr><w:tblInd w:w="0" w:type="dxa" /><w:tblCellMar><w:top w:w="0" w:type="dxa" /><w:left w:w="108" w:type="dxa" /><w:bottom w:w="0" w:type="dxa" /><w:right w:w="108" w:type="dxa" /></w:tblCellMar></w:tblPr><w:tblStylePr w:type="firstRow"><w:tcPr><w:tcBorders><w:bottom w:val="single" /></w:tcBorders><w:vAlign w:val="bottom" /></w:tcPr></w:tblStylePr></w:style><w:style w:type="paragraph" w:customStyle="1" w:styleId="DefinitionTerm"><w:name w:val="Definition Term" /><w:basedOn w:val="Normal" /><w:next w:val="Definition" /><w:pPr><w:keepNext /><w:keepLines /><w:spacing w:after="0" /></w:pPr><w:rPr><w:b /></w:rPr></w:style><w:style w:type="paragraph" w:customStyle="1" w:styleId="Definition"><w:name w:val="Definition" /><w:basedOn w:val="Normal" /></w:style><w:style w:type="paragraph" w:styleId="Caption"><w:name w:val="Caption" /><w:basedOn w:val="Normal" /><w:link w:val="BodyTextChar" /><w:pPr><w:spacing w:before="0" w:after="120" /></w:pPr><w:rPr><w:i /></w:rPr></w:style><w:style w:type="paragraph" w:customStyle="1" w:styleId="TableCaption"><w:name w:val="Table Caption" /><w:basedOn w:val="Caption" /><w:pPr><w:keepNext /></w:pPr></w:style><w:style w:type="paragraph" w:customStyle="1" w:styleId="ImageCaption"><w:name w:val="Image Caption" /><w:basedOn w:val="Caption" /></w:style><w:style w:type="paragraph" w:customStyle="1" w:styleId="Figure"><w:name w:val="Figure" /><w:basedOn w:val="Normal" /></w:style><w:style w:type="paragraph" w:customStyle="1" w:styleId="CaptionedFigure"><w:name w:val="Captioned Figure" /><w:basedOn w:val="Figure" /><w:pPr><w:keepNext /></w:pPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="BodyTextChar"><w:name w:val="Body Text Char" /><w:basedOn w:val="DefaultParagraphFont" /><w:link w:val="BodyText" /></w:style><w:style w:type="character" w:customStyle="1" w:styleId="VerbatimChar"><w:name w:val="Verbatim Char" /><w:basedOn w:val="BodyTextChar" /><w:rPr><w:rFonts w:ascii="Consolas" w:hAnsi="Consolas" /><w:sz w:val="22" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="SectionNumber"><w:name w:val="Section Number" /><w:basedOn w:val="BodyTextChar" /></w:style><w:style w:type="character" w:styleId="FootnoteReference"><w:name w:val="Footnote Reference" /><w:basedOn w:val="BodyTextChar" /><w:rPr><w:vertAlign w:val="superscript" /></w:rPr></w:style><w:style w:type="character" w:styleId="Hyperlink"><w:name w:val="Hyperlink" /><w:basedOn w:val="BodyTextChar" /><w:rPr><w:color w:val="4F81BD" w:themeColor="accent1" /></w:rPr></w:style><w:style w:type="paragraph" w:styleId="TOCHeading"><w:name w:val="TOC Heading" /><w:basedOn w:val="Heading1" /><w:next w:val="BodyText" /><w:uiPriority w:val="39" /><w:unhideWhenUsed /><w:qFormat /><w:pPr><w:spacing w:before="240" w:line="259" w:lineRule="auto" /><w:outlineLvl w:val="9" /></w:pPr><w:rPr><w:rFonts w:asciiTheme="majorHAnsi" w:eastAsiaTheme="majorEastAsia" w:hAnsiTheme="majorHAnsi" w:cstheme="majorBidi" /><w:b w:val="0" /><w:bCs w:val="0" /><w:color w:val="365F91" w:themeColor="accent1" w:themeShade="BF" /></w:rPr></w:style><w:style w:type="paragraph" w:customStyle="1" w:styleId="SourceCode"><w:name w:val="Source Code" /><w:basedOn w:val="Normal" /><w:link w:val="VerbatimChar" /><w:pPr><w:wordWrap w:val="off" /></w:pPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="KeywordTok"><w:name w:val="KeywordTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:b /><w:color w:val="007020" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="DataTypeTok"><w:name w:val="DataTypeTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:color w:val="902000" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="DecValTok"><w:name w:val="DecValTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:color w:val="40a070" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="BaseNTok"><w:name w:val="BaseNTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:color w:val="40a070" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="FloatTok"><w:name w:val="FloatTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:color w:val="40a070" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="ConstantTok"><w:name w:val="ConstantTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:color w:val="880000" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="CharTok"><w:name w:val="CharTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:color w:val="4070a0" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="SpecialCharTok"><w:name w:val="SpecialCharTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:color w:val="4070a0" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="StringTok"><w:name w:val="StringTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:color w:val="4070a0" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="VerbatimStringTok"><w:name w:val="VerbatimStringTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:color w:val="4070a0" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="SpecialStringTok"><w:name w:val="SpecialStringTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:color w:val="bb6688" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="ImportTok"><w:name w:val="ImportTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:b /><w:color w:val="008000" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="CommentTok"><w:name w:val="CommentTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:i /><w:color w:val="60a0b0" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="DocumentationTok"><w:name w:val="DocumentationTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:i /><w:color w:val="ba2121" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="AnnotationTok"><w:name w:val="AnnotationTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:b /><w:i /><w:color w:val="60a0b0" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="CommentVarTok"><w:name w:val="CommentVarTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:b /><w:i /><w:color w:val="60a0b0" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="OtherTok"><w:name w:val="OtherTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:color w:val="007020" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="FunctionTok"><w:name w:val="FunctionTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:color w:val="06287e" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="VariableTok"><w:name w:val="VariableTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:color w:val="19177c" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="ControlFlowTok"><w:name w:val="ControlFlowTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:b /><w:color w:val="007020" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="OperatorTok"><w:name w:val="OperatorTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:color w:val="666666" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="BuiltInTok"><w:name w:val="BuiltInTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:color w:val="008000" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="ExtensionTok"><w:name w:val="ExtensionTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr /></w:style><w:style w:type="character" w:customStyle="1" w:styleId="PreprocessorTok"><w:name w:val="PreprocessorTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:color w:val="bc7a00" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="AttributeTok"><w:name w:val="AttributeTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:color w:val="7d9029" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="RegionMarkerTok"><w:name w:val="RegionMarkerTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr /></w:style><w:style w:type="character" w:customStyle="1" w:styleId="InformationTok"><w:name w:val="InformationTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:b /><w:i /><w:color w:val="60a0b0" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="WarningTok"><w:name w:val="WarningTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:b /><w:i /><w:color w:val="60a0b0" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="AlertTok"><w:name w:val="AlertTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:b /><w:color w:val="ff0000" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="ErrorTok"><w:name w:val="ErrorTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr><w:b /><w:color w:val="ff0000" /></w:rPr></w:style><w:style w:type="character" w:customStyle="1" w:styleId="NormalTok"><w:name w:val="NormalTok" /><w:basedOn w:val="VerbatimChar" /><w:rPr /></w:style></w:styles>`;
+
+// src/table.ts
+init_dist();
+var PAGE_CONTENT_WIDTH = 9026;
+var MIN_COLUMN_WIDTH = 480;
+function displayWidth(nodes) {
+  let total = 0;
+  for (const node of nodes) {
+    if (node.type === "text") total += visualLength(node.value);
+    else if (node.type === "code") total += visualLength(node.value);
+    else if (node.type === "image") total += 4;
+    else if (node.type === "footnoteRef") total += 1;
+    else if ("children" in node) total += displayWidth(node.children);
+    else total += 1;
+  }
+  return total;
+}
+function visualLength(text2) {
+  let n = 0;
+  for (const ch of text2) n += ch.codePointAt(0) > 11904 ? 2 : 1;
+  return n;
+}
+function columnWidths(block2, total = PAGE_CONTENT_WIDTH) {
+  const cols = block2.head.length;
+  if (cols === 0) return [];
+  if (cols === 1) return [total];
+  const rows = [block2.head, ...block2.rows];
+  const weights = Array.from({ length: cols }, (_, c) => {
+    let max2 = 1;
+    for (const row of rows) {
+      const cell = row[c];
+      if (cell) max2 = Math.max(max2, displayWidth(cell));
+    }
+    return max2;
+  });
+  const sum = weights.reduce((a, b) => a + b, 0);
+  const widths = weights.map((w) => Math.max(MIN_COLUMN_WIDTH, Math.floor(total * w / sum)));
+  const diff = total - widths.reduce((a, b) => a + b, 0);
+  let widest = 0;
+  for (let i = 1; i < widths.length; i++) if (widths[i] > widths[widest]) widest = i;
+  widths[widest] += diff;
+  return widths;
+}
+function toAlignment(align) {
+  if (align === "center") return AlignmentType.CENTER;
+  if (align === "right") return AlignmentType.RIGHT;
+  if (align === "left") return AlignmentType.LEFT;
+  return void 0;
+}
+async function renderTable(block2, loadImage2) {
+  const cols = block2.head.length;
+  const widths = columnWidths(block2, PAGE_CONTENT_WIDTH);
+  while (widths.length < cols) widths.push(MIN_COLUMN_WIDTH);
+  const makeRow = async (cells, header) => {
+    const children = [];
+    for (let c = 0; c < cols; c++) {
+      const cell = cells[c] ?? [];
+      const runs = await inlinesToRuns(cell, { loadImage: loadImage2, bold: header || void 0 });
+      children.push(
+        new TableCell({
+          width: { size: widths[c] ?? MIN_COLUMN_WIDTH, type: WidthType.DXA },
+          children: [
+            new Paragraph({
+              style: "Compact",
+              alignment: toAlignment(header ? block2.aligns[c] ?? null : block2.aligns[c] ?? null),
+              children: runs
+            })
+          ]
+        })
+      );
+    }
+    return new TableRow({ tableHeader: header, children });
+  };
+  const rows = [await makeRow(block2.head, true)];
+  for (const row of block2.rows) rows.push(await makeRow(row, false));
+  return new Table({
+    style: "Table",
+    width: { size: PAGE_CONTENT_WIDTH, type: WidthType.DXA },
+    columnWidths: widths,
+    rows
+  });
+}
 
 // src/to-docx.ts
 var INDENT_STEP = 720;
@@ -19808,24 +20237,6 @@ function rule() {
     children: []
   });
 }
-async function renderTable(block2, ctx) {
-  const rows = [];
-  const buildRow = async (cells, header) => {
-    const children = [];
-    for (const cell of cells) {
-      const runs = await inlinesToRuns(cell, { ...inlineCtx(ctx), bold: header || void 0 });
-      children.push(new TableCell({ children: [new Paragraph({ style: "Compact", children: runs })] }));
-    }
-    return new TableRow({ tableHeader: header, children });
-  };
-  rows.push(await buildRow(block2.head, true));
-  for (const row of block2.rows) rows.push(await buildRow(row, false));
-  return new Table({
-    style: "Table",
-    width: { size: 100, type: WidthType.PERCENTAGE },
-    rows
-  });
-}
 async function renderBlock(block2, ctx) {
   switch (block2.type) {
     case "heading": {
@@ -19861,7 +20272,7 @@ async function renderBlock(block2, ctx) {
     }
     case "table": {
       ctx.firstPara = true;
-      return [await renderTable(block2, ctx)];
+      return [await renderTable(block2, ctx.loadImage)];
     }
     default:
       return [];
@@ -19876,10 +20287,32 @@ async function renderBlocks(blocks, ctx) {
 }
 async function buildDocument(ast, ctx) {
   const children = await renderBlocks(ast.children, ctx);
+  const footnotes = {};
+  for (const note of ast.footnotes ?? []) {
+    ctx.firstPara = true;
+    const parts = await renderBlocks(note.blocks, ctx);
+    const paras = parts.filter((part) => part instanceof Paragraph);
+    footnotes[String(note.id)] = {
+      children: (paras.length ? paras : [new Paragraph({ children: [] })]).map(
+        (p) => p.with({ style: "FootnoteText" })
+      )
+    };
+  }
   return new File({
     externalStyles: stylesXml,
+    ...Object.keys(footnotes).length ? { footnotes } : {},
     ...ctx.numbering.length ? { numbering: { config: ctx.numbering } } : {},
-    sections: [{ properties: {}, children }]
+    sections: [
+      {
+        properties: {
+          page: {
+            size: { width: PAGE_CONTENT_WIDTH + 2880, height: 16838 },
+            margin: { top: 1440, right: 1440, bottom: 1440, left: 1440 }
+          }
+        },
+        children
+      }
+    ]
   });
 }
 async function packDocx(doc) {

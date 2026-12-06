@@ -52,6 +52,12 @@ export interface BreakNode {
   type: 'break'
 }
 
+/** 脚注引用：id 是导出用的序号（从 1 开始，按正文出现顺序） */
+export interface FootnoteRefNode {
+  type: 'footnoteRef'
+  id: number
+}
+
 export type Inline =
   | TextNode
   | StrongNode
@@ -61,6 +67,10 @@ export type Inline =
   | LinkNode
   | ImageNode
   | BreakNode
+  | FootnoteRefNode
+
+/** 列对齐（null = Markdown 分隔行没指定） */
+export type ColumnAlign = 'left' | 'center' | 'right' | null
 
 /** 块级节点 */
 export interface HeadingBlock {
@@ -106,6 +116,14 @@ export interface TableBlock {
   type: 'table'
   head: Inline[][]
   rows: Inline[][][]
+  /** 每列对齐（长度与 head 一致） */
+  aligns: ColumnAlign[]
+}
+
+/** 脚注定义：id 与 FootnoteRefNode.id 对应 */
+export interface FootnoteItem {
+  id: number
+  blocks: Block[]
 }
 
 export type Block =
@@ -120,4 +138,6 @@ export type Block =
 export interface MdDocument {
   type: 'document'
   children: Block[]
+  /** 按正文首次引用顺序编号的脚注 */
+  footnotes?: FootnoteItem[]
 }

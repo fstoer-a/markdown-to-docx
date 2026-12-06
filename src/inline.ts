@@ -7,6 +7,7 @@
  */
 import {
   ExternalHyperlink,
+  FootnoteReferenceRun,
   ImageRun,
   TextRun,
   type ParagraphChild,
@@ -86,6 +87,9 @@ export async function inlineToRuns(
         }),
       ]
     }
+    case 'footnoteRef':
+      // 脚注引用：id 已在 from-md 里按正文出现顺序重编号（从 1 开始）
+      return [new FootnoteReferenceRun(node.id)]
     case 'image': {
       const image = await ctx.loadImage(node)
       if (!image) return [run(node.alt ? `[图片: ${node.alt}]` : '[图片]', ctx)]

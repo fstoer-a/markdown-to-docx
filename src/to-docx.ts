@@ -18,20 +18,17 @@ import {
   LevelFormat,
   Packer,
   Paragraph,
-  Table,
-  TableCell,
-  TableRow,
   TextRun,
-  WidthType,
   type FileChild,
   type IParagraphOptions,
   type NumberingDefinition,
   type ParagraphChild,
 } from 'docx'
-import type { Block, ListBlock, MdDocument, TableBlock } from './ast.js'
+import type { Block, ListBlock, MdDocument } from './ast.js'
 import { inlinesToRuns, type InlineContext } from './inline.js'
 import type { ImageLoader } from './image.js'
 import { stylesXml } from './assets/styles.xml.js'
+import { renderTable, PAGE_CONTENT_WIDTH } from './table.js'
 
 /** 列表缩进单位：Word 里一级 = 720 twips（0.5 英寸），与 pandoc 的 mkLvl 一致 */
 const INDENT_STEP = 720
@@ -181,29 +178,6 @@ function rule(): Paragraph {
 }
 
 /**
- * 表格：引用 pandoc 的 Table 样式。
- * 改编自 pandoc src/Text/Pandoc/Writers/Docx/Table.hs 的 tableToOpenXML（表头行加粗、整表套 Table 样式）。
- */
-async function renderTable(block: TableBlock, ctx: RenderContext): Promise<Table> {
-  const rows: TableRow[] = []
-  const buildRow = async (cells: import('./ast.js').Inline[][], header: boolean): Promise<TableRow> => {
-    const children: TableCell[] = []
-    for (const cell of cells) {
-      const runs = await inlinesToRuns(cell, { ...inlineCtx(ctx), bold: header || undefined })
-      children.push(new TableCell({ children: [new Paragraph({ style: 'Compact', children: runs })] }))
-    }
-    return new TableRow({ tableHeader: header, children })
-  }
-  rows.push(await buildRow(block.head, true))
-  for (const row of block.rows) rows.push(await buildRow(row, false))
-  return new Table({
-    style: 'Table',
-    width: { size: 100, type: WidthType.PERCENTAGE },
-    rows,
-  })
-}
-
-/**
  * 块级分派。
  * 改编自 pandoc src/Text/Pandoc/Writers/Docx/OpenXML.hs 的 blockToOpenXML'（按块类型分派）。
  */
@@ -242,7 +216,7 @@ export async function renderBlock(block: Block, ctx: RenderContext): Promise<Fil
     }
     case 'table': {
       ctx.firstPara = true
-      return [await renderTable(block, ctx)]
+      return [await renderTable(block, ctx.loadImage)]
     }
     default:
       return []
@@ -265,10 +239,33 @@ export async function renderBlocks(blocks: Block[], ctx: RenderContext): Promise
  */
 export async function buildDocument(ast: MdDocument, ctx: RenderContext): Promise<Document> {
   const children = await renderBlocks(ast.children, ctx)
+  // 脚注正文：与 pandoc 一致用 Footnote Text 样式；列表/表格类块只保留段落
+  const footnotes: Record<string, { children: Paragraph[] }> = {}
+  for (const note of ast.footnotes ?? []) {
+    ctx.firstPara = true
+    const parts = await renderBlocks(note.blocks, ctx)
+    const paras = parts.filter((part): part is Paragraph => part instanceof Paragraph)
+    footnotes[String(note.id)] = {
+      children: (paras.length ? paras : [new Paragraph({ children: [] })]).map((p) =>
+        p.with({ style: 'FootnoteText' }),
+      ),
+    }
+  }
   return new Document({
     externalStyles: stylesXml,
+    ...(Object.keys(footnotes).length ? { footnotes } : {}),
     ...(ctx.numbering.length ? { numbering: { config: ctx.numbering } } : {}),
-    sections: [{ properties: {}, children }],
+    sections: [
+      {
+        properties: {
+          page: {
+            size: { width: PAGE_CONTENT_WIDTH + 2880, height: 16838 },
+            margin: { top: 1440, right: 1440, bottom: 1440, left: 1440 },
+          },
+        },
+        children,
+      },
+    ],
   })
 }
 

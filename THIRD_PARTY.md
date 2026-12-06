@@ -21,6 +21,7 @@
 | `src/inline.ts` | `src/Text/Pandoc/Writers/Docx/OpenXML.hs` | 行内元素类型分派（`inlineToOpenXML'`）与行内样式叠加顺序 |
 | `src/image.ts` | `src/Text/Pandoc/Writers/Docx/OpenXML.hs` | 图片尺寸推导（`desiredSizeInPoints`） |
 | `src/assets/styles.xml.ts` | `data/docx/word/styles.xml`（pandoc 3.14 发布包） | **整份样式表数据资产**（81 个样式定义），原样收录、仅去掉元素间空白 |
+| `src/table.ts` | `src/Text/Pandoc/Writers/Docx/Table.hs` | 表格列宽按列内容相对长度分配（`tableToOpenXML`）、表头加粗、整表套 `Table` 样式 |
 
 上述改编处均已在源码内以注释标注：
 
@@ -40,7 +41,9 @@
 `src/ast.ts`、`src/from-md.ts`、`src/index.ts`、`src/plugin.ts` 及全部测试为**独立实现**，
 依据 Markdown 语法与 OOXML（ECMA-376）公开规范编写，未参考 Pandoc 代码。
 
-> 注：`src/to-docx.ts` 的表格渲染（`renderTable`）改编自 `Table.hs` 的 `tableToOpenXML`（表头加粗、整表套 `Table` 样式）。
+> 注：表格渲染已独立成 `src/table.ts`（列宽 + 对齐），改编自 `Table.hs` 的 `tableToOpenXML`；
+> `src/from-md.ts` 的脚注 token 处理与 `src/to-docx.ts` 的脚注编号（按正文首次引用顺序从 1 递增）为**独立实现**，
+> 只使用了 docx 的 `FootnoteReferenceRun` 与 `footnotes` 选项，未翻译 pandoc 的脚注代码。
 
 ---
 
