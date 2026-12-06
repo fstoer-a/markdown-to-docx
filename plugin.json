@@ -1,7 +1,7 @@
 {
   "id": "markdown-to-docx",
   "name": "Markdown → DOCX 导出",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "renderer",
   "main": "main.js",
   "description": "把 Markdown 转成 Word .docx（标题/段落/粗斜体/删除线/行内代码/链接/嵌套列表/图片/引用/分割线/表格/脚注）。衍生自 jgm/pandoc 的 docx writer，按 GPL-2.0-or-later 发布。",
