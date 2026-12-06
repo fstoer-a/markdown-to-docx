@@ -38,7 +38,8 @@ Copyright (C) 2026 fstoer
                        （Pandoc 3.14 的样式表数据资产，81 个样式）
 
   未改编部分（独立实现，依据 Markdown 规范与 OOXML/ECMA-376 公开标准）：
-    src/ast.ts、src/from-md.ts、src/index.ts、src/plugin.ts、全部测试、脚注实现。
+    src/ast.ts、src/from-md.ts、src/index.ts、src/plugin.ts、全部测试、脚注实现、
+    src/md-math.ts（行内/块级公式语法）、src/math.ts（KaTeX MathML 到 OMML 的映射）。
 
 ======================================================================
 三、运行时依赖（均与 GPL-2.0-or-later 兼容）
@@ -46,6 +47,7 @@ Copyright (C) 2026 fstoer
 
   markdown-it           MIT
   markdown-it-footnote  MIT
+  katex                 MIT（TeX 转 MathML；MathML 转 OMML 由本项目自写）
   docx                  MIT
   jszip                 MIT / GPL-3.0 双许可（按 MIT 使用）
 
